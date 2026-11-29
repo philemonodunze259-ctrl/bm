@@ -1,0 +1,23 @@
+{
+  "sources": [
+    {"name": "Christianity Today", "url": "https://www.christianitytoday.com/feed/", "enabled": true},
+    {"name": "Baptist Press", "url": "https://www.baptistpress.com/feed/", "enabled": true},
+    {"name": "The Gospel Coalition", "url": "https://www.thegospelcoalition.org/feed/", "enabled": true},
+    {"name": "The Christian Post", "url": "https://www.christianpost.com/rss", "enabled": true},
+    {"name": "Catholic News Agency", "url": "https://www.catholicnewsagency.com/rss/news.xml", "enabled": true},
+    {"name": "Vatican News", "url": "https://www.vaticannews.va/en.rss.xml", "enabled": true},
+    {"name": "Crux", "url": "https://cruxnow.com/feed", "enabled": true},
+    {"name": "Aleteia", "url": "https://aleteia.org/feed/", "enabled": true},
+    {"name": "Evangelical Focus", "url": "https://evangelicalfocus.com/rss", "enabled": true},
+    {"name": "Morning Star News", "url": "https://morningstarnews.org/feed/", "enabled": true},
+    {"name": "ChurchLeaders", "url": "https://churchleaders.com/feed", "enabled": true},
+    {"name": "Lifeway Research", "url": "https://research.lifeway.com/feed/", "enabled": true},
+    {"name": "Bible Gateway Blog", "url": "https://www.biblegateway.com/blog/feed/", "enabled": true},
+    {
+      "name": "Religion News Service",
+      "url": "https://religionnews.com/feed/",
+      "enabled": true,
+      "keywords": ["christian", "church", "bible", "pope", "catholic", "evangelical", "gospel", "jesus", "pastor", "vatican", "scripture", "bishop", "protestant", "orthodox", "baptist", "methodist", "anglican"]
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BibleMessage: Bible and Christian news</title>
+<meta name="description" content="BibleMessage gathers Bible and Christian news headlines from trusted publishers into one plain-text feed. Good tidings, gathered daily.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="application-name" content="BibleMessage">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BibleMessage">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BibleMessage">
+<meta property="og:title" content="BibleMessage: Good tidings, gathered daily">
+<meta property="og:description" content="Bible and Christian news from trusted publishers, in plain text.">
+<meta property="og:image" content="biblemessage-social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23000'/><path transform='translate(19.0 39.9)' fill='%23fff' fill-rule='evenodd' d='M27.9,0.0 27.9,20.2 35.4,20.2 35.4,8.9 39.3,13.1 42.1,16.4 44.7,19.3 44.8,19.3 50.8,12.7 54.5,8.9 54.6,8.9 54.6,20.2 62.0,20.2 62.0,0.0 53.3,0.0 48.3,5.6 45.0,9.2 44.9,9.2 43.8,8.0 40.0,3.5 36.7,0.0ZM0.0,0.0 0.0,20.2 19.5,20.2 20.7,20.2 22.7,19.7 24.2,19.0 25.3,18.3 26.3,17.1 26.7,16.3 27.0,15.5 27.0,14.8 27.0,13.5 26.6,12.3 25.8,11.3 25.3,10.8 24.6,10.3 23.5,9.8 22.3,9.6 22.2,9.5 23.0,9.2 23.6,8.9 24.6,8.3 25.2,7.7 25.8,6.7 26.0,5.9 26.1,4.7 25.9,3.5 25.6,2.9 25.2,2.2 24.2,1.3 23.0,0.7 22.1,0.4 20.7,0.1 19.4,0.0ZM7.1,12.2 8.1,12.2 17.1,12.2 17.7,12.2 18.4,12.6 18.9,13.1 19.1,13.6 19.1,14.3 18.9,14.9 18.4,15.4 17.8,15.7 17.2,15.9 7.2,15.9 7.1,15.8ZM7.1,4.6 7.2,4.6 16.7,4.6 17.3,4.8 17.9,5.2 18.2,5.8 18.3,6.5 18.1,7.0 17.6,7.5 16.9,7.8 16.4,8.0 7.2,8.0Z'/></svg>">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="BibleMessage" href="feeds/bible.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<style>
+:root{
+  --paper:#fff; --ink:#000; --soft:#595959; --line:#cfcfcf;
+  --font:"Archivo","Helvetica Neue",Arial,system-ui,sans-serif;
+  --gutter:clamp(1rem,4vw,2.5rem);
+  color-scheme:light;
+}
+:root[data-theme="dark"]{ --paper:#000; --ink:#fff; --soft:#a8a8a8; --line:#3a3a3a; color-scheme:dark; }
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){ --paper:#000; --ink:#fff; --soft:#a8a8a8; --line:#3a3a3a; color-scheme:dark; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.5 var(--font);font-stretch:100%;
+  padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--paper);padding:.6rem 1rem;z-index:9}
+.skip:focus{left:0}
+
+/* masthead */
+.top{display:flex;align-items:center;justify-content:center;gap:1rem;padding:1rem 0;border-bottom:2px solid var(--ink);width:calc(100% - 2*var(--gutter));max-width:calc(70rem - 2*var(--gutter));margin:0 auto}
+.logo{display:block;width:min(100%,20rem);height:auto;color:var(--ink)}
+button{font:inherit;font-weight:700;color:var(--ink);background:transparent;border:2px solid var(--ink);padding:.45rem .9rem;cursor:pointer;border-radius:0;min-height:2.75rem}
+button:hover{background:var(--ink);color:var(--paper)}
+button[hidden]{display:none}
+
+main{width:calc(100% - 2*var(--gutter));max-width:calc(70rem - 2*var(--gutter));margin:0 auto}
+
+/* intro */
+.intro{padding:clamp(1.75rem,6vw,3.5rem) 0 1.5rem}
+h1{margin:0;font-weight:800;font-stretch:125%;font-size:clamp(2rem,7.2vw,4.25rem);line-height:1;letter-spacing:-.025em;max-width:16ch}
+#status{margin:1rem 0 0;color:var(--soft);font-size:1rem}
+
+.legend{display:flex;align-items:center;gap:.5rem;margin:.25rem 0 0;font-size:.9rem;color:var(--soft)}
+.mark{width:1.1rem;height:.9rem;flex:none;color:var(--ink)}
+
+
+/* digest */
+.digest{margin:0 0 1.75rem;padding:1.1rem 0 .25rem;border-top:4px solid var(--ink)}
+.digest h2{margin:0 0 .5rem;font-weight:800;font-stretch:125%;font-size:1.05rem}
+.digest #digest-summary{margin:0;font-size:1.2rem;line-height:1.5;max-width:46rem}
+.verse{margin:1.25rem 0 0;padding:0 0 0 1rem;border-left:4px solid var(--ink);max-width:40rem}
+.verse blockquote{margin:0;font-weight:750;font-stretch:112%;font-size:clamp(1.2rem,3vw,1.6rem);line-height:1.3;letter-spacing:-.01em}
+.verse figcaption{margin-top:.4rem;font-size:.9rem;color:var(--soft);font-weight:600}
+.digest details{margin-top:1rem;font-size:.95rem}
+.digest summary{cursor:pointer;font-weight:700;min-height:2.75rem;display:flex;align-items:center}
+.digest ul{margin:.25rem 0 .5rem;padding-left:1.1rem}
+.digest li{margin:.35rem 0}
+.digest .note{font-size:.8rem;color:var(--soft);margin:.5rem 0 0}
+
+/* the ledger */
+.feed{margin-top:1.5rem}
+.day{margin:2.25rem 0 0;padding:.6rem 0 .5rem;border-top:4px solid var(--ink);font-weight:800;font-stretch:125%;font-size:1.05rem;letter-spacing:-.005em}
+.day:first-child{margin-top:0}
+.story{display:grid;grid-template-columns:7.5rem minmax(0,1fr);column-gap:1.5rem;padding:1.15rem 0;border-top:1px solid var(--line)}
+.day + .story{border-top:0}
+.meta{display:flex;flex-direction:column;gap:.15rem;font-size:.85rem;line-height:1.35;padding-top:.3rem}
+.meta time{font-weight:800;font-variant-numeric:tabular-nums;display:flex;align-items:center;gap:.4rem}
+.meta .src{color:var(--soft);font-weight:500}
+.body h2{margin:0;font-weight:750;font-stretch:112%;font-size:clamp(1.2rem,2.6vw,1.55rem);line-height:1.2;letter-spacing:-.012em}
+.body h2 a{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat}
+.body h2 a:hover,.body h2 a:focus-visible{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.body p{margin:.5rem 0 0;color:var(--soft);max-width:62ch;line-height:1.55}
+.empty{padding:2rem 0;max-width:46ch}
+.empty strong{display:block;font-size:1.25rem;margin-bottom:.4rem}
+
+@media (max-width:640px){
+  .story{grid-template-columns:1fr}
+  .meta{flex-direction:row;flex-wrap:wrap;gap:.2rem .6rem;padding:0 0 .35rem;align-items:center}
+}
+
+/* about page */
+.page{padding:clamp(1.5rem,5vw,3rem) 0 1rem;max-width:44rem}
+.page h2{font-weight:800;font-stretch:118%;font-size:1.4rem;letter-spacing:-.015em;margin:2.25rem 0 .5rem;padding-top:.7rem;border-top:3px solid var(--ink)}
+.page p,.page li{max-width:62ch}
+.page ul{padding-left:1.2rem}
+.page .lede{font-size:1.25rem;line-height:1.45}
+.plane-row{display:flex;gap:.9rem;align-items:flex-start}
+.plane-row .mark{width:2.2rem;height:1.76rem;margin-top:.3rem}
+
+@media print{.legend,.skip{display:none}}
+
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="plane" viewBox="0 0 100 80"><path fill="currentColor" d="M99.6,2.6 97.6,0.4 96.3,0.0 93.9,0.2 52.2,14.3 2.8,32.0 0.2,34.0 0.2,36.9 1.1,37.9 5.5,39.7 22.1,45.0 25.6,45.4 66.4,21.9 83.1,13.2 83.6,14.0 70.2,23.7 38.6,47.8 32.9,52.6 34.4,73.5 35.1,74.6 36.8,74.8 38.6,73.7 50.7,62.9 72.1,79.2 74.1,80.0 76.1,79.8 78.1,78.3 88.4,43.4 99.6,7.2 100.0,4.6Z"/></symbol>
+</svg>
+<a class="skip" href="#feed">Skip to the news</a>
+
+<header class="top">
+  <a class="brand" href="./" aria-label="BibleMessage home"><svg class="logo" viewBox="-60 -1550 17932 1937" role="img" aria-label="BibleMessage"><path fill="currentColor" d="M91.19999999999999 0H891.4799999999999C1259.6999999999998 0 1477.4399999999998 -178 1477.4399999999998 -422C1477.4399999999998 -632 1311.0 -776 1092.12 -783V-785C1289.34 -818 1420.4399999999998 -945 1420.4399999999998 -1118C1420.4399999999998 -1335 1215.24 -1490 827.6399999999999 -1490H91.19999999999999ZM551.76 -312V-606H802.56C917.6999999999999 -606 991.8 -548 991.8 -459C991.8 -370 917.6999999999999 -312 802.56 -312ZM551.76 -900V-1178H774.06C878.9399999999999 -1178 946.1999999999999 -1123 946.1999999999999 -1039C946.1999999999999 -955 878.9399999999999 -900 774.06 -900ZM1590.8039999999999 0H2046.8039999999999V-1056H1590.8039999999999ZM1817.6639999999998 -1126C1960.1639999999998 -1126 2060.484 -1206 2060.484 -1319C2060.484 -1431 1960.1639999999998 -1510 1817.6639999999998 -1510C1675.1639999999998 -1510 1574.8439999999998 -1431 1574.8439999999998 -1319C1574.8439999999998 -1206 1675.1639999999998 -1126 1817.6639999999998 -1126ZM3007.188 24C3322.968 24 3527.0280000000002 -194 3527.0280000000002 -530C3527.0280000000002 -853 3313.848 -1080 3011.748 -1080C2855.568 -1080 2751.828 -1029 2675.448 -918H2674.308V-1490H2218.308V0H2669.748V-164H2670.888C2725.608 -40 2847.5879999999997 24 3007.188 24ZM2871.5280000000002 -290C2747.268 -290 2658.348 -384 2658.348 -530C2658.348 -675 2747.268 -768 2871.5280000000002 -768C2995.788 -768 3066.468 -675 3066.468 -530C3066.468 -384 2995.788 -290 2871.5280000000002 -290ZM4108.932 -1490H3652.932V0H4108.932ZM4874.375999999999 24C5191.295999999999 24 5446.656 -129 5491.116 -345H5087.556C5062.476 -288 4989.516 -254 4892.616 -254C4760.375999999999 -254 4680.576 -320 4677.156 -432H5495.6759999999995V-539C5495.6759999999995 -856 5234.616 -1080 4865.255999999999 -1080C4495.896 -1080 4234.835999999999 -851 4234.835999999999 -528C4234.835999999999 -205 4499.316 24 4874.375999999999 24ZM4680.576 -656C4696.536 -743 4767.215999999999 -794 4877.795999999999 -794C4988.375999999999 -794 5059.056 -743 5075.016 -656ZM5610.179999999999 0H6075.299999999999V-576C6075.299999999999 -672 6066.179999999999 -863 6060.48 -1047C6115.2 -865 6172.2 -677 6207.539999999999 -576L6408.179999999999 0H6791.219999999999L6988.44 -576C7023.78 -681 7083.0599999999995 -878 7136.639999999999 -1065C7132.08 -876 7121.82 -676 7121.82 -576V0H7586.94V-1490H6876.719999999999L6726.24 -1024C6693.179999999999 -923 6643.0199999999995 -750 6599.699999999999 -597C6556.379999999999 -750 6505.08 -923 6472.0199999999995 -1024L6319.259999999999 -1490H5610.179999999999ZM8345.544 24C8662.464 24 8917.823999999999 -129 8962.284 -345H8558.724C8533.644 -288 8460.684 -254 8363.784 -254C8231.544 -254 8151.744 -320 8148.324 -432H8966.844V-539C8966.844 -856 8705.784 -1080 8336.423999999999 -1080C7967.063999999999 -1080 7706.003999999999 -851 7706.003999999999 -528C7706.003999999999 -205 7970.4839999999995 24 8345.544 24ZM8151.744 -656C8167.704 -743 8238.384 -794 8348.964 -794C8459.544 -794 8530.224 -743 8546.184 -656ZM9655.908 27C10016.148 27 10253.268 -129 10253.268 -353C10253.268 -511 10134.707999999999 -602 9881.627999999999 -639L9623.988 -677C9552.168 -688 9512.268 -712 9512.268 -745C9512.268 -784 9561.287999999999 -813 9649.068 -813C9736.848 -813 9804.107999999998 -766 9806.387999999999 -705H10221.347999999998C10214.508 -934 9994.488 -1077 9630.828 -1077C9270.588 -1077 9058.547999999999 -941 9058.547999999999 -723C9058.547999999999 -552 9188.508 -443 9430.187999999998 -409L9655.908 -377C9747.107999999998 -364 9790.428 -341 9790.428 -307C9790.428 -266 9739.127999999999 -239 9649.068 -239C9551.027999999998 -239 9490.607999999998 -282 9480.348 -345H9031.188C9055.127999999999 -122 9297.947999999999 27 9655.908 27ZM10935.492 27C11295.732 27 11532.851999999999 -129 11532.851999999999 -353C11532.851999999999 -511 11414.292 -602 11161.212 -639L10903.572 -677C10831.752 -688 10791.852 -712 10791.852 -745C10791.852 -784 10840.872 -813 10928.652 -813C11016.432 -813 11083.692 -766 11085.972 -705H11500.932C11494.092 -934 11274.072 -1077 10910.412 -1077C10550.172 -1077 10338.132 -941 10338.132 -723C10338.132 -552 10468.092 -443 10709.772 -409L10935.492 -377C11026.692 -364 11070.012 -341 11070.012 -307C11070.012 -266 11018.712 -239 10928.652 -239C10830.612 -239 10770.192 -282 10759.932 -345H10310.772C10334.712 -122 10577.532 27 10935.492 27ZM12016.715999999999 19C12170.615999999998 19 12283.475999999999 -22 12363.275999999998 -148H12367.836V0H12812.435999999998V-706C12812.435999999998 -946 12614.076 -1080 12242.435999999998 -1080C11873.076 -1080 11675.856 -946 11656.475999999999 -706H12073.715999999999C12081.695999999998 -768 12134.135999999999 -802 12224.195999999998 -802C12307.416 -802 12360.996 -772 12360.996 -726V-722C12360.996 -664 12281.195999999998 -642 12069.155999999999 -630C11809.235999999999 -615 11606.315999999999 -528 11606.315999999999 -292C11606.315999999999 -82 11775.035999999998 19 12016.715999999999 19ZM12164.916 -230C12087.395999999999 -230 12032.676 -262 12032.676 -316C12032.676 -370 12089.676 -406 12183.155999999999 -420C12267.516 -433 12319.955999999998 -444 12365.555999999999 -458V-374C12365.555999999999 -280 12262.955999999998 -230 12164.916 -230ZM13606.379999999997 432C14013.359999999997 432 14247.059999999998 278 14247.059999999998 -76V-1056H13793.339999999998V-914H13792.199999999997C13720.379999999997 -1019 13609.799999999997 -1080 13453.619999999997 -1080C13151.519999999999 -1080 12938.339999999998 -853 12938.339999999998 -542C12938.339999999998 -237 13142.399999999998 -16 13458.179999999998 -16C13615.499999999998 -16 13737.479999999998 -70 13793.339999999998 -195H13794.479999999998V-32C13794.479999999998 96 13732.919999999998 158 13606.379999999997 158C13507.199999999997 158 13444.499999999998 123 13428.539999999997 72H12997.619999999997C13035.239999999998 274 13205.099999999999 432 13606.379999999997 432ZM13593.839999999998 -322C13469.579999999998 -322 13398.899999999998 -411 13398.899999999998 -550C13398.899999999998 -688 13469.579999999998 -776 13593.839999999998 -776C13718.099999999999 -776 13807.019999999997 -688 13807.019999999997 -550C13807.019999999997 -411 13718.099999999999 -322 13593.839999999998 -322ZM15012.503999999997 24C15329.423999999997 24 15584.783999999998 -129 15629.243999999997 -345H15225.683999999997C15200.603999999998 -288 15127.643999999997 -254 15030.743999999997 -254C14898.503999999997 -254 14818.703999999998 -320 14815.283999999998 -432H15633.803999999998V-539C15633.803999999998 -856 15372.743999999997 -1080 15003.383999999998 -1080C14634.023999999998 -1080 14372.963999999998 -851 14372.963999999998 -528C14372.963999999998 -205 14637.443999999998 24 15012.503999999997 24ZM14818.703999999998 -656C14834.663999999997 -743 14905.343999999997 -794 15015.923999999997 -794C15126.503999999997 -794 15197.183999999997 -743 15213.143999999997 -656ZM17805.5,-1385.8 17771.3,-1423.5 17749.0,-1430.4 17707.9,-1427.0 16993.3,-1185.4 16146.9,-882.1 16102.3,-847.8 16102.3,-798.1 16117.7,-781.0 16193.1,-750.1 16477.6,-659.3 16537.5,-652.5 17236.6,-1055.1 17522.8,-1204.2 17531.4,-1190.5 17301.8,-1024.3 16760.3,-611.3 16662.6,-529.1 16688.3,-171.0 16700.3,-152.1 16729.5,-148.7 16760.3,-167.6 16967.6,-352.6 17334.3,-73.3 17368.6,-59.6 17402.9,-63.0 17437.1,-88.7 17613.6,-686.7 17805.5,-1307.0 17812.4,-1351.6Z"/></svg></a>
+</header>
+
+<main>
+  <div id="news-view">
+  <section class="intro">
+    <h1>Good tidings, gathered daily.</h1>
+    <p id="status" role="status" aria-live="polite">Loading the latest headlines.</p>
+  </section>
+
+  <section id="digest" class="digest" aria-labelledby="digest-h" hidden>
+    <h2 id="digest-h">In brief</h2>
+    <p id="digest-summary"></p>
+    <figure class="verse"><blockquote id="digest-verse"></blockquote><figcaption id="digest-ref"></figcaption></figure>
+    <details><summary>Drawn from these stories</summary><ul id="digest-src"></ul></details>
+    <p class="note" id="digest-note"></p>
+  </section>
+  <p class="legend"><svg class="mark" aria-hidden="true"><use href="#plane"/></svg> Sent in the last three hours</p>
+
+  <div id="feed" class="feed" aria-live="polite"></div>
+  </div>
+  <div id="about-view" class="page" hidden>
+    <h1 class="page-title">About BibleMessage</h1>
+    <p class="lede">BibleMessage is one plain page of Bible and Christian news. It gathers headlines from trusted publishers, sorts them by time, and sends you to the original story.</p>
+
+    <h2>The name and the mark</h2>
+    <div class="plane-row">
+      <svg class="mark" aria-hidden="true"><use href="#plane"/></svg>
+      <p>The paper plane in our logo is a message on its way. On the news page it sits beside any story sent in the last three hours, so you can see at a glance what just arrived. The name comes from the old word for gospel, good tidings, carried by a messenger.</p>
+    </div>
+
+    <h2>How it works</h2>
+    <ul>
+      <li>Once a day, an automated job reads the public RSS feeds of the publishers we list.</li>
+      <li>Duplicates are removed, and only a headline, a short excerpt, the publisher and the time are kept.</li>
+      <li>There are no images, no accounts and no tracking scripts on the news page.</li>
+      <li>Nothing is saved in your browser. The page follows your device's light or dark setting: black on white, or white on black.</li>
+    </ul>
+
+    <h2>Credit and ownership</h2>
+    <p>Headlines and excerpts belong to their publishers. BibleMessage links to the original article every time, and does not copy full stories. Publishers named here have not endorsed this site, and a listing is not an endorsement of every view they print.</p>
+
+    <h2>Suggest or remove a source</h2>
+    <p>Sources are listed in a single file, <strong>feeds.json</strong>, in the project. Publishers who would like to be removed can ask the site owner, and it will be done at the next update.</p>
+
+    <h2>Subscribe</h2>
+    <p>Prefer a reader app? Add the combined feed at <a href="feeds/bible.xml">feeds/bible.xml</a>.</p>
+  
+    <p><a href="#">Back to the news</a></p>
+  </div>
+</main>
+
+<script>
+(() => {
+  "use strict";
+  const MAX_STORIES = 26;   // the page never shows more than this
+  const NEW_HOURS = 3;
+  const $ = id => document.getElementById(id);
+  const feed = $("feed"), status = $("status");
+  let data = { items: [], sources: [], generated: null };
+  
+  /* ---------- helpers ---------- */
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const safeUrl = u => { try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : ""; } catch (e) { return ""; } };
+  const dayKey = d => d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
+  const clock = d => d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+  const ago = ms => {
+    const m = Math.max(1, Math.round(ms / 60000));
+    if (m < 60) return m + (m === 1 ? " minute" : " minutes");
+    const h = Math.round(m / 60);
+    if (h < 24) return h + (h === 1 ? " hour" : " hours");
+    const d = Math.round(h / 24);
+    return d + (d === 1 ? " day" : " days");
+  };
+  function dayLabel(d) {
+    const today = new Date(), y = new Date(); y.setDate(today.getDate() - 1);
+    if (dayKey(d) === dayKey(today)) return "Today";
+    if (dayKey(d) === dayKey(y)) return "Yesterday";
+    return d.toLocaleDateString([], { weekday: "long", month: "long", day: "numeric" });
+  }
+
+  /* ---------- render ---------- */
+  function filtered() { return data.items.slice(0, MAX_STORIES); }
+
+  function render() {
+    const list = filtered();
+    feed.replaceChildren();
+    if (!list.length) {
+      const box = el("div", "empty");
+      if (!data.items.length) {
+        box.append(el("strong", null, "No headlines yet."),
+          el("span", null, "The first update has not run. In GitHub, open Actions, choose Update news, and press Run workflow. Headlines appear here a minute later."));
+      } else {
+        box.append(el("strong", null, "No headlines to show."));
+      }
+      feed.append(box); return;
+    }
+    const now = Date.now();
+    let lastDay = null;
+    list.forEach(item => {
+      const d = new Date(item.date), key = dayKey(d);
+      if (key !== lastDay) { feed.append(el("h2", "day", dayLabel(d))); lastDay = key; }
+      const row = el("article", "story");
+      const meta = el("div", "meta");
+      const t = el("time", null);
+      t.dateTime = item.date;
+      if (now - d.getTime() < NEW_HOURS * 3600e3) {
+        const ns = "http://www.w3.org/2000/svg", s = document.createElementNS(ns, "svg"), u = document.createElementNS(ns, "use");
+        s.setAttribute("class", "mark"); s.setAttribute("role", "img"); s.setAttribute("aria-label", "Sent in the last three hours");
+        u.setAttribute("href", "#plane"); s.append(u); t.append(s);
+      }
+      t.append(document.createTextNode(clock(d)));
+      meta.append(t, el("span", "src", item.source));
+      const body = el("div", "body");
+      const a = el("a", null, item.title), href = safeUrl(item.link);
+      if (href) { a.href = href; a.target = "_blank"; a.rel = "noopener noreferrer"; }
+      const head = el("h2"); head.append(a);
+      body.append(head);
+      if (item.summary) body.append(el("p", null, item.summary));
+      row.append(meta, body); feed.append(row);
+    });
+  }
+
+  function renderStatus() {
+    if (!data.items.length) { status.textContent = "Waiting for the first update."; return; }
+    const n = data.items.length, p = data.sources.length;
+    const when = data.generated ? ago(Date.now() - new Date(data.generated).getTime()) : "";
+    status.textContent = n + " headlines from " + p + (p === 1 ? " publisher." : " publishers.") + (when ? " Updated " + when + " ago." : "");
+  }
+
+
+  /* ---------- AI digest: summary of five stories and one related verse ---------- */
+  function renderDigest(dg) {
+    const box = $("digest");
+    if (!dg || !dg.summary) { box.hidden = true; return; }
+    $("digest-summary").textContent = dg.summary;
+    const v = dg.verse || {}, vq = $("digest-verse");
+    vq.textContent = v.text ? "\u201C" + v.text + "\u201D" : "";
+    vq.hidden = !v.text;
+    $("digest-ref").textContent = v.reference ? v.reference + (v.translation ? " (" + v.translation + ")" : "") : "";
+    const ul = $("digest-src"); ul.replaceChildren();
+    (dg.based_on || []).forEach(b => {
+      const li = el("li"), href = safeUrl(b.link);
+      if (href) { const a = el("a", null, b.title); a.href = href; a.target = "_blank"; a.rel = "noopener noreferrer"; li.append(a); }
+      else li.append(document.createTextNode(b.title));
+      li.append(document.createTextNode(" \u2013 " + b.source)); ul.append(li);
+    });
+    $("digest-note").textContent = "Summary written by AI from the headlines above and checked by no editor. Open the originals for the full story. Verse text from the King James Version.";
+    box.hidden = false;
+  }
+
+  /* ---------- load ---------- */
+  async function load(bust) {
+    status.textContent = "Loading the latest headlines.";
+    try {
+      const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 10000);
+      const res = await fetch("news.json" + (bust ? "?t=" + Date.now() : ""), { cache: bust ? "reload" : "default", signal: ctl.signal });
+      clearTimeout(to);
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const json = await res.json();
+      data = { items: Array.isArray(json.items) ? json.items : [], sources: json.sources || [], generated: json.generated || null };
+      data.items.sort((a, b) => new Date(b.date) - new Date(a.date));
+      data.items = data.items.slice(0, MAX_STORIES);
+      renderStatus(); renderDigest(json.digest); render();
+    } catch (e) {
+      status.textContent = "Could not load headlines.";
+      feed.replaceChildren();
+      const box = el("div", "empty");
+      box.append(el("strong", null, "Headlines are not available here."), el("span", null, "BibleMessage reads news.json, which must sit next to this page on your website. Open the published site address, or check your connection, then reload the page."));
+      feed.append(box);
+    }
+  }
+
+
+  load(false);
+  if ("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("sw.js").catch(() => {});
+})();
+
+/* ---------- About view (hash routing) ---------- */
+(() => {
+  const news = document.getElementById("news-view"), about = document.getElementById("about-view");
+  const route = () => { const a = location.hash === "#about"; about.hidden = !a; news.hidden = a; document.title = a ? "About BibleMessage" : "BibleMessage: Bible and Christian news"; if (a) scrollTo(0, 0); };
+  addEventListener("hashchange", route); route();
+})();
+
+</script>
+</body>
+</html>
