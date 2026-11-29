@@ -1,5 +1,5 @@
 /* BibleMessage service worker: opens instantly, and keeps the last headlines for offline reading. */
-const SHELL = "biblemessage-shell-v2";
+const SHELL = "biblemessage-shell-v3";
 const FILES = ["./", "index.html", "logo.svg", "logo-white.svg", "favicon.svg", "plane.svg", "manifest.webmanifest", "icons/biblemessage-192.png"];
 
 self.addEventListener("install", e => {
@@ -11,7 +11,7 @@ self.addEventListener("activate", e => {
 self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
-  const fresh = /news\.json|feeds\//.test(req.url);
+  const fresh = /scripture\.json|feeds\//.test(req.url);
   e.respondWith((async () => {
     const cache = await caches.open(SHELL);
     if (fresh) {                       // headlines: network first, cached copy when offline

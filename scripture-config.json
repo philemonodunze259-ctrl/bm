@@ -1,0 +1,72 @@
+{
+ "translation": "kjv",
+ "translation_label": "KJV",
+ "slots": [
+  {
+   "time": "06:00",
+   "role": "morning"
+  },
+  {
+   "time": "12:00",
+   "role": "midday"
+  },
+  {
+   "time": "18:00",
+   "role": "evening"
+  }
+ ],
+ "weekday_themes": {
+  "0": [
+   "strength",
+   "courage"
+  ],
+  "1": [
+   "wisdom",
+   "guidance"
+  ],
+  "2": [
+   "faith"
+  ],
+  "3": [
+   "gratitude",
+   "joy"
+  ],
+  "4": [
+   "forgiveness",
+   "love"
+  ],
+  "5": [
+   "peace",
+   "comfort"
+  ],
+  "6": [
+   "worship",
+   "hope"
+  ]
+ },
+ "midday_themes": [
+  "strength",
+  "courage",
+  "wisdom",
+  "guidance",
+  "faith",
+  "gratitude",
+  "joy",
+  "forgiveness",
+  "hope",
+  "love",
+  "worship"
+ ],
+ "evening_themes": [
+  "peace",
+  "comfort",
+  "gratitude",
+  "hope"
+ ],
+ "seasons_enabled": true,
+ "min_gap_days": 60,
+ "avoid_same_book_last": 3,
+ "keep_posts": 150,
+ "backfill_days": 2,
+ "request_pause_seconds": 2.5
+}
