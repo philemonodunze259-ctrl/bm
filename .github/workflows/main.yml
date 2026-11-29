@@ -1,20 +1,29 @@
-name: Update news
+name: Post scripture
+
 on:
   schedule:
-    - cron: "17 * * * *"      # every hour at minute 17 (UTC)
+    # Cron (UTC): minute hour day-of-month month day-of-week
+    # Runs every hour at minute 5. The script itself decides whether a posting
+    # slot (06:00, 12:00, 18:00 UTC by default) has come due.
+    - cron: "5 * * * *"
   workflow_dispatch:
+    inputs:
+      verify:
+        description: "Check every verse in verses.json against the API (takes about 12 minutes) instead of posting"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
 
 concurrency:
-  group: news-feed-update
+  group: scripture-post
   cancel-in-progress: false
 
 jobs:
-  fetch:
+  post:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
 
     steps:
       - uses: actions/checkout@v4
@@ -23,18 +32,17 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install RSS parser
-        run: python -m pip install --disable-pip-version-check feedparser
+      - name: Verify the verse pool
+        if: ${{ github.event.inputs.verify == 'true' }}
+        run: python scripts/post_verse.py --verify
 
-      - name: Collect configured RSS sources
-        env:
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: python scripts/fetch_news.py
+      - name: Post due scripture
+        if: ${{ github.event.inputs.verify != 'true' }}
+        run: python scripts/post_verse.py
 
-      - name: Commit updated feeds and news
+      - name: Commit updates
         run: |
           git config user.name "biblemessage-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add news.json feeds
-          git diff --staged --quiet || (git commit -m "Update BibleMessage news" && git push)
+          git add scripture.json scripture-history.json verse-cache.json feeds
+          git diff --staged --quiet || (git commit -m "Post BibleMessage scripture" && git push)
