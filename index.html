@@ -172,7 +172,9 @@ h1{margin:0;font-weight:800;font-stretch:125%;font-size:clamp(2rem,7.2vw,4.25rem
 <script>
 (() => {
   "use strict";
-  const MAX_STORIES = 26;   // the page never shows more than this
+  /* Display limits: change these two numbers to control what the page shows. */
+  const MAX_STORIES = 26;   // the page never shows more than this many stories
+  const MAX_AGE_DAYS = 21;  // and never stories older than this (0 = no age limit)
   const NEW_HOURS = 3;
   const $ = id => document.getElementById(id);
   const feed = $("feed"), status = $("status");
@@ -199,10 +201,13 @@ h1{margin:0;font-weight:800;font-stretch:125%;font-size:clamp(2rem,7.2vw,4.25rem
   }
 
   /* ---------- render ---------- */
-  function filtered() { return data.items.slice(0, MAX_STORIES); }
+  function filtered(items) {
+    const cutoff = MAX_AGE_DAYS > 0 ? Date.now() - MAX_AGE_DAYS * 864e5 : 0;
+    return items.filter(x => new Date(x.date).getTime() >= cutoff).slice(0, MAX_STORIES);
+  }
 
   function render() {
-    const list = filtered();
+    const list = data.items;
     feed.replaceChildren();
     if (!list.length) {
       const box = el("div", "empty");
@@ -279,7 +284,7 @@ h1{margin:0;font-weight:800;font-stretch:125%;font-size:clamp(2rem,7.2vw,4.25rem
       const json = await res.json();
       data = { items: Array.isArray(json.items) ? json.items : [], sources: json.sources || [], generated: json.generated || null };
       data.items.sort((a, b) => new Date(b.date) - new Date(a.date));
-      data.items = data.items.slice(0, MAX_STORIES);
+      data.items = filtered(data.items);
       renderStatus(); renderDigest(json.digest); render();
     } catch (e) {
       status.textContent = "Could not load headlines.";
