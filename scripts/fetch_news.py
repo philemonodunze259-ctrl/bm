@@ -30,8 +30,8 @@ OUT_DIR = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT
 
 USER_AGENT = "BibleMessage/1.0 (+RSS reader; respectful polling)"
 MAX_PER_SOURCE = 60      # newest entries read from each feed
-MAX_AGE_DAYS = 21        # older stories are dropped
-MAX_ITEMS = 26           # newest stories kept; anything beyond this is dropped
+MAX_AGE_DAYS = 90        # safety ceiling only; the page (index.html) decides what is shown
+MAX_ITEMS = 200          # safety ceiling only; the page (index.html) decides what is shown
 SUMMARY_CHARS = 280      # headline snippet length
 MIN_TITLE_CHARS = 12
 
