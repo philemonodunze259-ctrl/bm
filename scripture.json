@@ -1,8 +1,17 @@
 {
- "generated": "2026-11-29T17:56:43Z",
+ "generated": "2026-11-29T18:26:02Z",
  "translation": "KJV",
- "count": 6,
+ "count": 7,
  "items": [
+  {
+   "id": "2026-11-29T18:00:00Z",
+   "reference": "John 14:1",
+   "text": "Let not your heart be troubled: ye believe in God, believe also in me.",
+   "theme": "comfort",
+   "season": null,
+   "date": "2026-11-29T18:00:00Z",
+   "translation": "KJV"
+  },
   {
    "id": "2026-11-29T12:00:00Z",
    "reference": "Matthew 14:27",
