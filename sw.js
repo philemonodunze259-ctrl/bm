@@ -1,6 +1,6 @@
 /* BibleMessage service worker: opens instantly, and keeps the last headlines for offline reading. */
-const SHELL = "biblemessage-shell-v1";
-const FILES = ["./", "index.html", "logo.svg", "logo-white.svg", "favicon.svg", "manifest.webmanifest", "icons/biblemessage-192.png"];
+const SHELL = "biblemessage-shell-v2";
+const FILES = ["./", "index.html", "logo.svg", "logo-white.svg", "favicon.svg", "plane.svg", "manifest.webmanifest", "icons/biblemessage-192.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(SHELL).then(c => Promise.all(FILES.map(f => c.add(f).catch(() => {})))).then(() => self.skipWaiting()));

@@ -43,6 +43,17 @@ python -m http.server 8000
 
 ## Branding
 
-Logo files: `logo.svg` (black), `logo-white.svg` (for dark mode), `favicon.svg`, `icons/`, `biblemessage-social.png`. The paper plane marks stories sent in the last three hours. Type is Archivo (Google Fonts), with Helvetica/Arial fallbacks. Colors are pure black and white, plus two greys for secondary text.
+The logo is the BibleMessage wordmark with its paper plane, drawn as clean vector paths (traced from the master artwork).
+
+| File | Use |
+| --- | --- |
+| `logo.svg` | Black logo, transparent background (light backgrounds) |
+| `logo-white.svg` | White logo, transparent background (dark backgrounds) |
+| `plane.svg` | The paper plane alone |
+| `favicon.svg` | Plane on a black rounded square (browser tab) |
+| `icons/` | PNG app icons: 32, 180 (Apple), 192, 512, 512 maskable |
+| `biblemessage-social.png` | 1200x630 share image (white logo on black) |
+
+Colors: pure black `#000`, white `#fff`, greys `#595959` / `#a8a8a8` for secondary text. Wordmark in the page header uses `currentColor`, so it flips automatically in dark mode. The paper plane marks stories sent in the last three hours. Body type is Archivo (Google Fonts), with Helvetica/Arial fallbacks. Keep clear space around the logo equal to the height of the letter "B", and do not stretch, recolor or add effects.
 
 Headlines and excerpts belong to their publishers. Every story links to the original article.
