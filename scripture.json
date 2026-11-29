@@ -1,0 +1,61 @@
+{
+ "generated": "2026-11-29T17:56:43Z",
+ "translation": "KJV",
+ "count": 6,
+ "items": [
+  {
+   "id": "2026-11-29T12:00:00Z",
+   "reference": "Matthew 14:27",
+   "text": "But straightway Jesus spake unto them, saying, Be of good cheer; it is I; be not afraid.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-11-29T12:00:00Z",
+   "translation": "KJV"
+  },
+  {
+   "id": "2026-11-29T06:00:00Z",
+   "reference": "Zechariah 9:9",
+   "text": "Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-11-29T06:00:00Z",
+   "translation": "KJV"
+  },
+  {
+   "id": "2026-11-28T18:00:00Z",
+   "reference": "Isaiah 32:17",
+   "text": "And the work of righteousness shall be peace; and the effect of righteousness quietness and assurance for ever.",
+   "theme": "peace",
+   "season": null,
+   "date": "2026-11-28T18:00:00Z",
+   "translation": "KJV"
+  },
+  {
+   "id": "2026-11-28T12:00:00Z",
+   "reference": "Psalm 28:7",
+   "text": "The LORD is my strength and my shield; my heart trusted in him, and I am helped: therefore my heart greatly rejoiceth; and with my song will I praise him.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-11-28T12:00:00Z",
+   "translation": "KJV"
+  },
+  {
+   "id": "2026-11-28T06:00:00Z",
+   "reference": "2 Thessalonians 3:16",
+   "text": "Now the Lord of peace himself give you peace always by all means. The Lord be with you all.",
+   "theme": "peace",
+   "season": null,
+   "date": "2026-11-28T06:00:00Z",
+   "translation": "KJV"
+  },
+  {
+   "id": "2026-11-27T18:00:00Z",
+   "reference": "Hebrews 6:19",
+   "text": "Which hope we have as an anchor of the soul, both sure and stedfast, and which entereth into that within the veil;",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-11-27T18:00:00Z",
+   "translation": "KJV"
+  }
+ ]
+}
