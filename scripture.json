@@ -1,8 +1,28 @@
 {
- "generated": "2026-11-30T14:31:59Z",
+ "generated": "2026-11-30T16:08:38Z",
  "translation": "KJV",
- "count": 37,
+ "count": 39,
  "items": [
+  {
+   "id": "2026-11-30T16:00:00Z",
+   "reference": "Romans 12:10",
+   "text": "Be kindly affectioned one to another with brotherly love; in honour preferring one another;",
+   "theme": "love",
+   "season": null,
+   "date": "2026-11-30T16:00:00Z",
+   "translation": "KJV",
+   "n": 39
+  },
+  {
+   "id": "2026-11-30T15:00:00Z",
+   "reference": "Lamentations 3:25",
+   "text": "The LORD is good unto them that wait for him, to the soul that seeketh him.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-11-30T15:00:00Z",
+   "translation": "KJV",
+   "n": 38
+  },
   {
    "id": "2026-11-30T14:00:00Z",
    "reference": "Isaiah 43:25",
