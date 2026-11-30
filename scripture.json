@@ -1,8 +1,28 @@
 {
- "generated": "2026-11-30T16:08:38Z",
+ "generated": "2026-11-30T18:07:21Z",
  "translation": "KJV",
- "count": 39,
+ "count": 41,
  "items": [
+  {
+   "id": "2026-11-30T18:00:00Z",
+   "reference": "Luke 1:46-47",
+   "text": "And Mary said, My soul doth magnify the Lord, And my spirit hath rejoiced in God my Saviour.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-11-30T18:00:00Z",
+   "translation": "KJV",
+   "n": 41
+  },
+  {
+   "id": "2026-11-30T17:00:00Z",
+   "reference": "Psalm 139:14",
+   "text": "I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works; and that my soul knoweth right well.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-11-30T17:00:00Z",
+   "translation": "KJV",
+   "n": 40
+  },
   {
    "id": "2026-11-30T16:00:00Z",
    "reference": "Romans 12:10",
