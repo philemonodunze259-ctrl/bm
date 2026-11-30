@@ -3,16 +3,100 @@
  "translation_label": "KJV",
  "slots": [
   {
+   "time": "00:00",
+   "role": "hourly"
+  },
+  {
+   "time": "01:00",
+   "role": "hourly"
+  },
+  {
+   "time": "02:00",
+   "role": "hourly"
+  },
+  {
+   "time": "03:00",
+   "role": "hourly"
+  },
+  {
+   "time": "04:00",
+   "role": "hourly"
+  },
+  {
+   "time": "05:00",
+   "role": "hourly"
+  },
+  {
    "time": "06:00",
    "role": "morning"
   },
   {
+   "time": "07:00",
+   "role": "hourly"
+  },
+  {
+   "time": "08:00",
+   "role": "hourly"
+  },
+  {
+   "time": "09:00",
+   "role": "hourly"
+  },
+  {
+   "time": "10:00",
+   "role": "hourly"
+  },
+  {
+   "time": "11:00",
+   "role": "hourly"
+  },
+  {
    "time": "12:00",
-   "role": "midday"
+   "role": "hourly"
+  },
+  {
+   "time": "13:00",
+   "role": "hourly"
+  },
+  {
+   "time": "14:00",
+   "role": "hourly"
+  },
+  {
+   "time": "15:00",
+   "role": "hourly"
+  },
+  {
+   "time": "16:00",
+   "role": "hourly"
+  },
+  {
+   "time": "17:00",
+   "role": "hourly"
   },
   {
    "time": "18:00",
    "role": "evening"
+  },
+  {
+   "time": "19:00",
+   "role": "hourly"
+  },
+  {
+   "time": "20:00",
+   "role": "hourly"
+  },
+  {
+   "time": "21:00",
+   "role": "hourly"
+  },
+  {
+   "time": "22:00",
+   "role": "hourly"
+  },
+  {
+   "time": "23:00",
+   "role": "hourly"
   }
  ],
  "weekday_themes": {
@@ -64,9 +148,28 @@
   "hope"
  ],
  "seasons_enabled": true,
- "min_gap_days": 60,
+ "min_gap_days": 30,
  "avoid_same_book_last": 3,
- "keep_posts": 150,
- "backfill_days": 2,
- "request_pause_seconds": 2.5
+ "keep_posts": 240,
+ "backfill_days": 1,
+ "request_pause_seconds": 2.5,
+ "season_hours": [
+  6,
+  12,
+  18
+ ],
+ "peak_season_hours": [
+  0,
+  2,
+  4,
+  6,
+  8,
+  10,
+  12,
+  14,
+  16,
+  18,
+  20,
+  22
+ ]
 }

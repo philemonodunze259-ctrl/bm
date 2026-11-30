@@ -45,8 +45,8 @@ a{color:inherit}
 .skip:focus{left:0}
 
 /* masthead */
-.top{display:flex;align-items:center;justify-content:center;gap:1rem;padding:1rem 0;width:calc(100% - 2*var(--gutter));max-width:calc(70rem - 2*var(--gutter));margin:0 auto}
-.logo{display:block;width:min(100%,20rem);height:auto;color:var(--ink)}
+.top{display:flex;align-items:center;justify-content:center;gap:1rem;padding:.7rem 0;width:calc(100% - 2*var(--gutter));max-width:calc(70rem - 2*var(--gutter));margin:0 auto}
+.logo{display:block;width:9rem;max-width:100%;height:auto;color:var(--ink)}
 button{font:inherit;font-weight:700;color:var(--ink);background:transparent;border:2px solid var(--ink);padding:.45rem .9rem;cursor:pointer;border-radius:0;min-height:2.75rem}
 button:hover{background:var(--ink);color:var(--paper)}
 button[hidden]{display:none}
@@ -54,7 +54,7 @@ button[hidden]{display:none}
 main{width:calc(100% - 2*var(--gutter));max-width:calc(70rem - 2*var(--gutter));margin:0 auto}
 
 /* intro */
-.intro{padding:clamp(1.75rem,6vw,3.5rem) 0 1.5rem}
+.intro{padding:1rem 0 .5rem}
 h1{margin:0;font-weight:800;font-stretch:125%;font-size:clamp(2rem,7.2vw,4.25rem);line-height:1;letter-spacing:-.025em;max-width:16ch}
 #status{margin:1rem 0 0;color:var(--soft);font-size:1rem}
 
@@ -62,21 +62,14 @@ h1{margin:0;font-weight:800;font-stretch:125%;font-size:clamp(2rem,7.2vw,4.25rem
 .mark{width:1.1rem;height:.9rem;flex:none;color:var(--ink)}
 
 
-/* latest verse */
-.latest{margin:0 0 .5rem;padding:1.25rem 0 0}
-.latest .label{display:flex;align-items:center;gap:.5rem;margin:0 0 .75rem;font-size:.85rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
-.latest blockquote{margin:0;font-weight:750;font-stretch:112%;font-size:clamp(1.5rem,4.6vw,2.6rem);line-height:1.22;letter-spacing:-.015em;max-width:30ch}
-.latest .ref{margin:1rem 0 0;font-weight:800;font-size:1.05rem}
-.latest .ref span{color:var(--soft);font-weight:500}
-.latest .tools{margin-top:1rem}
-
-/* the ledger */
-.feed{margin-top:1.5rem}
-.day{margin:2.25rem 0 0;padding:.6rem 0 .5rem;font-weight:800;font-stretch:125%;font-size:1.05rem;letter-spacing:-.005em}
-.day:first-child{margin-top:0}
-.story{display:grid;grid-template-columns:7.5rem minmax(0,1fr);column-gap:1.5rem;padding:1.15rem 0}
+/* the ledger: one serial list */
+.feed{margin-top:1rem}
+.story{display:grid;grid-template-columns:9.5rem minmax(0,1fr);column-gap:1.5rem;padding:1.15rem 0}
 .meta{display:flex;flex-direction:column;gap:.15rem;font-size:.85rem;line-height:1.35;padding-top:.3rem}
-.meta time{font-weight:800;font-variant-numeric:tabular-nums;display:flex;align-items:center;gap:.4rem}
+.meta .no{font-weight:800;font-size:.95rem;font-variant-numeric:tabular-nums}
+.meta time{display:flex;flex-direction:column;font-variant-numeric:tabular-nums}
+.meta time .d{font-weight:700}
+.meta time .t{display:flex;align-items:center;gap:.4rem;color:var(--soft);font-weight:500}
 .meta .src{color:var(--soft);font-weight:500}
 .body blockquote{margin:0;font-weight:700;font-stretch:108%;font-size:clamp(1.15rem,2.5vw,1.4rem);line-height:1.35;letter-spacing:-.01em;max-width:52ch}
 .body .ref{margin:.5rem 0 0;font-weight:800;font-size:.95rem}
@@ -88,7 +81,8 @@ h1{margin:0;font-weight:800;font-stretch:125%;font-size:clamp(2rem,7.2vw,4.25rem
 
 @media (max-width:640px){
   .story{grid-template-columns:1fr}
-  .meta{flex-direction:row;flex-wrap:wrap;gap:.2rem .6rem;padding:0 0 .35rem;align-items:center}
+  .meta{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:.2rem .75rem;padding:0 0 .4rem}
+  .meta time{flex-direction:row;gap:.5rem;align-items:center}
 }
 
 /* footer */
@@ -114,7 +108,7 @@ h1{margin:0;font-weight:800;font-stretch:125%;font-size:clamp(2rem,7.2vw,4.25rem
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="plane" viewBox="0 0 100 78.4"><path fill="currentColor" d="M99.7,3.0 99.2,1.9 97.8,0.6 96.3,0.0 93.9,0.0 61.1,10.8 31.5,21.1 3.2,31.4 1.1,32.7 0.3,33.7 0.0,34.7 0.3,36.7 0.8,37.6 2.5,38.9 22.4,46.4 24.5,46.5 64.3,22.7 81.5,13.0 82.7,12.9 83.2,13.5 83.2,14.1 82.6,15.0 72.0,23.0 36.5,51.8 35.2,53.1 34.7,54.8 33.1,74.4 33.2,77.8 34.2,77.9 34.9,77.5 50.8,63.2 51.4,63.1 71.6,77.8 73.9,78.4 75.8,78.2 77.0,77.5 77.8,76.7 78.8,74.6 85.7,51.5 100.0,5.5Z"/></symbol>
 </svg>
-<a class="skip" href="#feed">Skip to the scripture</a>
+<a class="skip" href="#feed">Skip to the verses</a>
 
 <header class="top">
   <a class="brand" href="./" aria-label="BibleMessage home"><svg class="logo" viewBox="107.5 317.5 1614.2 229.2" role="img" aria-label="BibleMessage"><path fill="currentColor" fill-rule="evenodd" d="M270.5,388.8 270.0,389.5 270.0,496.0 271.0,497.0 308.2,497.0 309.0,496.2 309.0,389.2 308.0,388.5ZM544.5,388.2 532.2,393.5 524.0,399.2 517.5,405.5 512.0,413.2 509.0,418.8 506.0,427.2 504.0,440.0 505.0,453.8 509.0,467.0 514.5,476.5 520.5,483.5 531.0,491.2 543.8,496.8 553.2,498.8 568.2,499.5 582.0,497.8 593.2,494.0 600.0,490.5 608.2,484.0 613.5,478.2 617.2,472.0 589.5,459.2 588.0,459.2 585.2,463.0 581.5,466.5 575.5,469.5 570.0,470.8 562.8,470.8 558.0,469.8 552.0,467.0 547.0,462.8 544.0,458.8 542.0,454.2 542.0,452.8 544.2,451.8 620.0,451.8 621.0,450.5 621.0,437.2 619.8,428.8 616.5,418.8 610.5,408.0 603.5,400.2 597.0,395.2 587.8,390.2 577.8,387.2 566.2,385.8 554.8,386.2ZM542.0,428.8 545.5,421.8 548.2,418.8 552.0,416.0 559.5,413.2 566.2,413.0 571.0,414.0 577.0,417.2 581.8,422.5 584.5,429.2 583.0,430.5 543.0,430.5 542.2,430.0ZM1330.5,388.2 1298.0,388.2 1297.2,388.8 1297.0,399.0 1296.0,399.5 1288.8,392.0 1280.2,387.2 1270.8,385.2 1263.2,385.2 1256.5,386.2 1248.0,389.0 1241.0,393.0 1233.0,400.0 1227.8,406.5 1223.8,414.5 1220.0,426.8 1219.0,434.0 1219.0,444.2 1219.8,450.2 1223.0,462.0 1227.2,470.8 1231.8,477.0 1239.8,484.2 1247.8,488.8 1256.0,491.5 1263.0,492.5 1270.2,492.5 1280.0,490.5 1288.0,486.5 1295.0,480.5 1296.0,480.2 1296.5,480.8 1296.5,492.5 1295.0,499.2 1292.8,503.8 1290.8,506.2 1287.5,509.0 1284.2,510.8 1276.2,512.8 1270.8,512.8 1265.0,511.8 1257.0,508.0 1252.8,504.0 1249.5,499.5 1248.5,499.5 1223.0,512.0 1222.8,513.8 1227.5,522.5 1233.5,528.5 1238.8,532.2 1248.0,536.8 1259.2,539.8 1269.2,540.8 1278.0,540.8 1287.2,539.8 1299.0,536.5 1308.2,532.0 1315.2,526.8 1322.2,518.5 1328.2,506.2 1330.2,497.5 1331.2,488.0 1331.2,389.5ZM1273.2,415.8 1280.2,416.0 1284.0,417.2 1289.2,420.5 1292.8,424.5 1295.2,429.0 1297.2,437.5 1297.2,441.5 1296.2,447.0 1295.0,450.2 1291.5,455.5 1286.0,460.0 1277.8,462.5 1273.5,462.5 1269.0,461.5 1263.2,458.5 1259.8,455.0 1257.2,451.2 1255.8,447.8 1254.5,441.5 1254.5,436.8 1255.8,430.5 1259.2,423.8 1262.2,420.5 1265.5,418.2 1269.5,416.5ZM1378.2,387.2 1368.2,391.2 1358.0,398.0 1349.8,407.0 1343.8,417.5 1340.8,426.5 1339.2,436.5 1339.8,451.2 1341.2,458.8 1343.2,464.8 1348.8,475.0 1353.0,480.5 1357.8,485.2 1365.0,490.5 1373.2,494.5 1379.2,496.5 1388.5,498.2 1401.8,498.5 1411.5,497.2 1422.5,493.8 1428.2,490.8 1435.5,485.5 1443.5,476.5 1445.8,472.8 1445.8,471.8 1419.8,458.8 1418.5,458.8 1415.2,463.5 1412.5,466.0 1406.0,469.5 1398.8,470.8 1390.2,469.8 1383.0,466.0 1379.0,462.0 1376.0,456.8 1375.0,451.8 1376.0,451.0 1448.5,450.8 1449.2,449.5 1448.8,432.5 1447.0,423.5 1444.0,415.0 1439.2,406.2 1430.8,397.0 1425.2,393.0 1417.8,389.0 1408.5,386.2 1399.2,385.0 1388.5,385.2ZM1375.2,427.8 1377.8,421.5 1383.2,415.5 1389.8,412.2 1398.8,411.8 1405.5,414.0 1411.8,419.5 1414.2,423.8 1415.5,428.8 1414.5,429.5 1376.0,429.5ZM1124.8,396.5 1120.5,400.8 1117.2,405.2 1114.2,411.8 1114.5,413.5 1127.0,419.0 1139.0,423.5 1140.5,423.5 1144.5,417.5 1150.2,413.5 1157.5,411.8 1165.8,412.2 1170.5,414.0 1174.5,417.5 1177.0,423.2 1177.0,428.0 1175.8,429.0 1157.8,429.2 1139.8,431.5 1125.2,436.5 1118.5,441.2 1113.0,447.8 1110.0,454.5 1108.8,460.8 1108.8,468.0 1110.2,475.8 1112.8,481.8 1115.8,486.2 1121.0,491.2 1127.5,495.0 1134.2,497.2 1142.5,498.5 1154.8,497.8 1163.0,495.5 1170.2,491.5 1177.0,485.2 1178.0,485.8 1178.2,495.0 1179.2,495.8 1210.2,495.8 1211.0,495.0 1211.0,424.0 1208.8,412.2 1206.0,406.0 1202.2,400.5 1195.8,394.5 1187.8,389.8 1176.0,386.2 1166.2,385.0 1156.5,385.2 1143.5,387.2 1133.5,391.0ZM1177.2,451.0 1177.2,458.8 1176.2,462.2 1173.2,467.0 1167.0,471.8 1160.5,473.5 1152.5,473.2 1147.2,471.0 1144.5,468.2 1143.5,466.2 1143.0,461.2 1143.8,458.5 1145.5,455.5 1150.0,452.2 1155.0,450.8 1161.2,450.0 1176.2,450.0ZM1038.2,387.8 1032.8,389.8 1025.0,394.2 1019.5,399.2 1016.2,403.8 1013.0,411.5 1012.0,418.2 1012.0,424.0 1014.0,432.8 1017.8,439.5 1024.2,445.2 1029.8,448.2 1036.5,450.8 1065.0,458.2 1069.2,461.5 1070.0,463.5 1069.5,467.0 1067.2,469.8 1063.5,471.8 1060.0,472.5 1053.8,472.5 1049.5,471.8 1040.8,468.2 1035.8,464.5 1030.2,459.0 1029.0,458.8 1008.0,475.0 1007.8,476.5 1010.8,480.8 1019.2,488.5 1029.0,493.8 1037.5,496.5 1050.5,498.5 1060.0,498.5 1071.0,497.5 1078.5,495.5 1086.8,491.8 1090.8,489.0 1095.5,484.8 1100.0,478.5 1102.5,473.0 1104.0,465.8 1104.0,457.5 1102.2,449.8 1100.5,446.2 1096.8,441.2 1093.2,438.0 1089.0,435.2 1077.0,430.2 1051.0,424.0 1048.5,422.8 1046.8,421.0 1045.8,418.8 1045.8,416.8 1047.0,414.2 1050.5,411.8 1056.2,410.8 1062.2,411.0 1068.0,412.5 1071.8,414.2 1076.0,417.2 1081.0,422.2 1082.2,422.2 1101.2,405.8 1102.0,404.5 1096.8,398.0 1092.0,394.5 1083.8,390.0 1076.8,387.5 1064.0,385.2 1054.0,385.0 1044.5,386.2ZM946.0,386.0 936.8,388.5 930.2,391.5 924.2,395.5 918.5,401.5 915.5,406.5 913.0,414.0 912.5,424.5 913.8,430.5 916.2,436.2 921.0,442.2 925.8,445.8 937.0,450.8 960.5,456.5 966.2,458.5 970.2,461.8 970.8,463.0 970.5,466.8 967.5,470.2 964.5,471.8 958.2,472.8 952.2,472.2 946.0,470.5 942.2,468.8 937.8,465.8 930.8,458.8 929.5,458.8 911.5,472.5 908.5,475.2 908.5,476.5 912.8,482.2 919.8,488.2 927.0,492.5 934.8,495.5 943.2,497.5 952.5,498.5 964.8,498.2 975.5,496.5 981.5,494.5 988.0,491.2 993.0,487.5 998.5,481.8 1001.8,475.8 1003.8,469.5 1004.5,460.5 1003.2,452.0 1000.5,445.8 995.5,439.5 990.8,436.0 979.5,431.0 951.8,424.0 949.0,422.5 946.8,420.0 946.2,418.5 946.5,416.0 949.0,413.0 953.0,411.2 956.5,410.8 963.0,411.0 971.8,414.0 976.2,417.0 981.2,421.8 982.5,422.0 1002.0,405.0 1002.0,404.0 999.8,400.8 992.2,394.2 980.2,388.2 972.2,386.2 961.0,385.0 954.2,385.0ZM834.5,387.5 823.8,392.0 815.5,397.5 808.0,405.0 801.0,416.8 797.2,427.8 795.8,438.2 796.2,450.5 799.2,463.2 804.5,474.0 808.8,480.0 818.8,488.8 823.5,491.8 830.2,494.8 838.8,497.2 847.8,498.5 858.5,498.5 865.8,497.8 877.2,494.8 885.2,491.0 893.5,484.8 900.2,477.0 902.8,473.0 902.8,471.5 876.8,458.8 875.5,458.8 870.0,465.8 864.5,469.0 856.8,470.8 852.2,470.8 847.0,469.8 841.2,467.0 836.8,463.0 832.5,456.2 831.5,452.0 832.5,451.0 905.5,450.8 906.2,449.8 906.5,443.8 906.0,431.5 904.2,423.0 901.5,415.5 895.8,405.5 890.5,399.5 884.2,394.2 874.5,389.0 865.5,386.2 856.2,385.0 846.0,385.2ZM831.8,427.8 835.0,420.5 840.5,415.0 847.8,412.0 855.0,411.8 860.5,413.0 865.0,415.8 870.0,421.5 872.2,428.8 871.2,429.5 832.5,429.5ZM457.8,348.2 457.0,349.0 456.8,495.8 457.8,497.0 494.2,497.0 495.0,496.2 495.2,473.8 495.0,349.0 494.2,348.2ZM325.5,348.5 325.0,356.2 325.2,496.5 326.0,497.0 362.2,496.8 362.8,496.0 362.8,484.8 363.2,484.2 369.8,491.0 374.8,494.5 382.2,497.8 390.8,499.5 399.0,499.8 407.0,498.8 416.5,495.8 425.0,491.0 433.5,483.2 440.2,473.2 444.2,463.8 446.5,453.8 447.2,439.0 446.0,429.2 442.0,416.5 436.8,407.2 432.8,402.0 428.5,397.8 422.5,393.2 412.2,388.2 401.2,385.8 389.8,386.0 379.0,389.0 371.8,393.2 364.2,400.8 363.8,400.2 363.5,348.8 362.8,348.2ZM382.2,418.0 388.5,418.0 392.5,419.0 399.2,422.8 402.5,426.2 405.8,431.8 407.0,435.0 408.0,440.5 408.0,445.5 407.0,450.2 402.8,458.8 398.8,462.8 394.2,465.5 386.0,467.5 379.2,466.8 375.8,465.5 371.8,463.0 368.0,459.2 365.0,454.5 362.8,446.8 363.0,437.2 364.8,431.5 367.0,427.5 371.2,422.8 373.8,421.0 377.5,419.2ZM631.2,344.8 631.0,495.0 631.5,496.2 661.0,496.5 666.2,496.2 666.8,495.8 667.0,412.5 667.5,412.0 669.2,414.5 699.8,495.2 717.2,495.5 718.2,495.0 749.8,414.2 751.2,412.0 752.0,413.2 752.0,495.8 756.8,496.5 786.5,496.5 787.5,495.8 787.8,345.5 787.0,344.5 747.0,344.5 746.0,345.2 711.0,434.0 709.8,435.5 708.5,434.2 672.8,345.2 671.8,344.5ZM114.2,343.8 113.5,345.0 113.8,496.8 114.8,497.2 205.2,497.2 211.8,496.8 223.2,494.8 232.5,491.8 240.2,487.8 247.0,482.8 253.5,475.0 255.8,470.8 257.8,465.0 258.8,459.2 258.8,449.2 256.5,440.0 254.5,435.8 250.8,430.2 243.2,423.2 235.8,419.2 223.8,415.8 224.5,414.8 231.2,412.8 234.8,411.0 241.0,406.5 246.2,400.0 249.5,392.2 250.5,384.0 249.8,375.8 247.5,368.8 244.5,363.2 241.5,359.2 236.0,354.2 227.8,349.5 217.2,346.0 206.2,344.0 200.0,343.5ZM157.2,435.8 158.2,434.8 193.8,434.5 203.0,436.5 207.2,439.0 211.0,444.0 212.2,449.8 211.2,455.2 209.2,458.8 205.8,462.0 203.0,463.5 196.5,465.2 158.2,465.5 157.2,464.5ZM157.2,376.5 158.2,375.8 191.5,375.8 197.2,377.2 201.0,379.5 204.8,384.8 205.5,387.8 205.5,392.0 204.8,394.2 202.5,398.0 200.0,400.5 194.0,403.2 189.2,404.0 158.0,403.8 157.2,402.8ZM287.5,340.2 283.5,341.0 278.8,343.0 273.2,347.5 271.0,350.8 269.2,355.2 268.8,358.2 269.0,363.8 272.0,371.0 276.8,375.8 283.5,379.0 287.2,379.8 292.2,379.8 300.0,377.2 303.8,374.8 306.8,371.8 310.0,365.5 311.0,359.0 309.5,352.5 307.2,348.5 304.5,345.5 300.5,342.8 296.2,341.0ZM1715.2,330.5 1714.0,328.0 1710.5,324.8 1707.2,323.5 1701.5,323.5 1624.2,349.0 1554.5,373.2 1487.8,397.5 1482.8,400.5 1481.0,403.0 1480.2,405.2 1480.8,410.0 1482.0,412.2 1486.0,415.2 1533.0,432.8 1538.0,433.0 1631.8,377.0 1672.2,354.2 1675.0,353.8 1676.2,355.2 1676.2,356.8 1674.8,358.8 1649.8,377.8 1566.2,445.5 1563.2,448.5 1562.0,452.5 1558.2,498.8 1558.5,506.8 1560.8,507.0 1562.5,506.0 1600.0,472.5 1601.2,472.2 1649.0,506.8 1654.2,508.2 1658.8,507.8 1661.5,506.2 1663.5,504.2 1665.8,499.2 1682.0,444.8 1715.8,336.5Z"/></svg></a>
@@ -123,15 +117,9 @@ h1{margin:0;font-weight:800;font-stretch:125%;font-size:clamp(2rem,7.2vw,4.25rem
 <main>
   <div id="news-view">
   <section class="intro">
-    <p id="status" role="status" aria-live="polite">Loading the latest verse.</p>
+    <p id="status" role="status" aria-live="polite">Loading verses.</p>
   </section>
 
-  <section id="latest" class="latest" aria-labelledby="latest-h" hidden>
-    <p class="label" id="latest-h"><svg class="mark" id="latest-plane" aria-hidden="true" hidden><use href="#plane"/></svg><span id="latest-label">Latest verse</span></p>
-    <blockquote id="latest-text"></blockquote>
-    <p class="ref" id="latest-ref"></p>
-    <div class="tools" id="latest-tools"></div>
-  </section>
   <p class="legend"><svg class="mark" aria-hidden="true"><use href="#plane"/></svg> Sent in the last three hours</p>
 
   <div id="feed" class="feed" aria-live="polite"></div>
@@ -139,7 +127,7 @@ h1{margin:0;font-weight:800;font-stretch:125%;font-size:clamp(2rem,7.2vw,4.25rem
 
   <div id="about-view" class="page" hidden>
     <h1 class="page-title">About BibleMessage</h1>
-    <p class="lede">BibleMessage is one plain page of Scripture. Three Bible verses are sent each day, so there is always a fresh word waiting for you.</p>
+    <p class="lede">BibleMessage is one plain page of Scripture. A Bible verse is sent every hour, so there is always a fresh word waiting for you.</p>
 
     <h2>The name and the mark</h2>
     <div class="plane-row">
@@ -149,10 +137,10 @@ h1{margin:0;font-weight:800;font-stretch:125%;font-size:clamp(2rem,7.2vw,4.25rem
 
     <h2>How verses are chosen</h2>
     <ul>
-      <li>Three verses are sent each day, at 06:00, 12:00 and 18:00 UTC. Your device shows them in your local time.</li>
-      <li>The morning verse follows the day of the week: strength and courage on Monday, wisdom and guidance on Tuesday, faith on Wednesday, gratitude and joy on Thursday, forgiveness and love on Friday, peace and comfort on Saturday, worship and hope on Sunday.</li>
-      <li>The midday verse rotates through every theme. The evening verse settles into peace, comfort, gratitude and hope.</li>
-      <li>During Advent, Christmas, Lent, Holy Week and Easter, the morning verse comes from that season. On Christmas Day, Good Friday and Easter Sunday, all three do.</li>
+      <li>A verse is sent every hour, on the hour (UTC). Each one carries a serial number, its date and its time, shown in your local time.</li>
+      <li>At 06:00 the verse follows the day of the week: strength and courage on Monday, wisdom and guidance on Tuesday, faith on Wednesday, gratitude and joy on Thursday, forgiveness and love on Friday, peace and comfort on Saturday, worship and hope on Sunday.</li>
+      <li>At 18:00 the verse settles into peace, comfort, gratitude or hope. The other hours step through every theme in turn.</li>
+      <li>During Advent, Christmas, Lent, Holy Week and Easter, the 06:00, 12:00 and 18:00 verses come from that season. On Christmas Day, Good Friday and Easter Sunday, every other hour does too.</li>
       <li>A verse is not repeated until others in its theme have had their turn, and the same book of the Bible is avoided back to back.</li>
     </ul>
 
@@ -182,34 +170,19 @@ h1{margin:0;font-weight:800;font-stretch:125%;font-size:clamp(2rem,7.2vw,4.25rem
 (() => {
   "use strict";
   /* Display limits: change these two numbers to control what the page shows. */
-  const MAX_POSTS = 45;     // never show more than this many verses
-  const MAX_AGE_DAYS = 30;  // and never verses older than this (0 = no age limit)
+  const MAX_POSTS = 72;     // never show more than this many verses (72 = three days of hourly posts)
+  const MAX_AGE_DAYS = 14;  // and never verses older than this (0 = no age limit)
   const NEW_HOURS = 3;
   const $ = id => document.getElementById(id);
   const feed = $("feed"), status = $("status");
-  let data = { items: [], translation: "", generated: null };
+  let data = { items: [], translation: "" };
 
-  /* ---------- helpers ---------- */
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
-  const dayKey = d => d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
+  const dateText = d => d.toLocaleDateString([], { year: "numeric", month: "short", day: "numeric" });
   const clock = d => d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
-  const ago = ms => {
-    const m = Math.max(1, Math.round(ms / 60000));
-    if (m < 60) return m + (m === 1 ? " minute" : " minutes");
-    const h = Math.round(m / 60);
-    if (h < 24) return h + (h === 1 ? " hour" : " hours");
-    const d = Math.round(h / 24);
-    return d + (d === 1 ? " day" : " days");
-  };
   const cap = s => s ? s.charAt(0).toUpperCase() + s.slice(1) : "";
   const SEASONS = { advent: "Advent", christmas: "Christmas", lent: "Lent", holyweek: "Holy Week", easter: "Easter" };
   const label = item => item.season ? (SEASONS[item.season] || cap(item.season)) : cap(item.theme);
-  function dayLabel(d) {
-    const today = new Date(), y = new Date(); y.setDate(today.getDate() - 1);
-    if (dayKey(d) === dayKey(today)) return "Today";
-    if (dayKey(d) === dayKey(y)) return "Yesterday";
-    return d.toLocaleDateString([], { weekday: "long", month: "long", day: "numeric" });
-  }
   function filtered(items) {
     const cutoff = MAX_AGE_DAYS > 0 ? Date.now() - MAX_AGE_DAYS * 864e5 : 0;
     return items.filter(x => new Date(x.date).getTime() >= cutoff).slice(0, MAX_POSTS);
@@ -238,21 +211,8 @@ h1{margin:0;font-weight:800;font-stretch:125%;font-size:clamp(2rem,7.2vw,4.25rem
     return b;
   }
 
-  /* ---------- render ---------- */
-  function renderLatest(item) {
-    const box = $("latest");
-    if (!item) { box.hidden = true; return; }
-    const recent = Date.now() - new Date(item.date).getTime() < NEW_HOURS * 3600e3;
-    $("latest-plane").toggleAttribute("hidden", !recent);
-    $("latest-label").textContent = "Latest verse \u00B7 " + label(item);
-    $("latest-text").textContent = "\u201C" + item.text + "\u201D";
-    const ref = $("latest-ref"); ref.replaceChildren(document.createTextNode(item.reference + " "), el("span", null, item.translation));
-    $("latest-tools").replaceChildren(tools(item));
-    box.hidden = false;
-  }
-
+  /* ---------- render: one serial list, newest first ---------- */
   function render() {
-    const list = data.items.slice(1);          // the newest verse is shown above
     feed.replaceChildren();
     if (!data.items.length) {
       const box = el("div", "empty");
@@ -260,21 +220,22 @@ h1{margin:0;font-weight:800;font-stretch:125%;font-size:clamp(2rem,7.2vw,4.25rem
         el("span", null, "The first post has not run. In GitHub, open Actions, choose Post scripture, and press Run workflow. Verses appear here a minute later."));
       feed.append(box); return;
     }
-    const now = Date.now();
-    let lastDay = null;
-    list.forEach(item => {
-      const d = new Date(item.date), key = dayKey(d);
-      if (key !== lastDay) { feed.append(el("h2", "day", dayLabel(d))); lastDay = key; }
+    const now = Date.now(), total = data.items.length;
+    data.items.forEach((item, i) => {
+      const d = new Date(item.date);
       const row = el("article", "story");
       const meta = el("div", "meta");
-      const t = el("time", null);
+      meta.append(el("span", "no", "No. " + (item.n != null ? item.n : total - i)));
+      const t = el("time");
       t.dateTime = item.date;
+      const when = el("span", "t");
       if (now - d.getTime() < NEW_HOURS * 3600e3) {
         const ns = "http://www.w3.org/2000/svg", s = document.createElementNS(ns, "svg"), u = document.createElementNS(ns, "use");
         s.setAttribute("class", "mark"); s.setAttribute("role", "img"); s.setAttribute("aria-label", "Sent in the last three hours");
-        u.setAttribute("href", "#plane"); s.append(u); t.append(s);
+        u.setAttribute("href", "#plane"); s.append(u); when.append(s);
       }
-      t.append(document.createTextNode(clock(d)));
+      when.append(document.createTextNode(clock(d)));
+      t.append(el("span", "d", dateText(d)), when);
       meta.append(t, el("span", "src", label(item)));
       const body = el("div", "body");
       const q = el("blockquote", null, "\u201C" + item.text + "\u201D");
@@ -287,26 +248,25 @@ h1{margin:0;font-weight:800;font-stretch:125%;font-size:clamp(2rem,7.2vw,4.25rem
 
   function renderStatus() {
     if (!data.items.length) { status.textContent = "Waiting for the first verse."; return; }
-    const last = ago(Date.now() - new Date(data.items[0].date).getTime());
-    status.textContent = data.items.length + " verses" + (data.translation ? " \u00B7 " + data.translation : "") + " \u00B7 Last sent " + last + " ago.";
+    const d = new Date(data.items[0].date);
+    status.textContent = "A new verse every hour" + (data.translation ? " \u00B7 " + data.translation : "") + " \u00B7 Last sent " + dateText(d) + ", " + clock(d);
   }
 
   /* ---------- load ---------- */
   async function load(bust) {
-    status.textContent = "Loading the latest verse.";
+    status.textContent = "Loading verses.";
     try {
       const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 10000);
       const res = await fetch("scripture.json" + (bust ? "?t=" + Date.now() : ""), { cache: bust ? "reload" : "default", signal: ctl.signal });
       clearTimeout(to);
       if (!res.ok) throw new Error("HTTP " + res.status);
       const json = await res.json();
-      data = { items: Array.isArray(json.items) ? json.items : [], translation: json.translation || "", generated: json.generated || null };
+      data = { items: Array.isArray(json.items) ? json.items : [], translation: json.translation || "" };
       data.items.sort((a, b) => new Date(b.date) - new Date(a.date));
       data.items = filtered(data.items);
-      renderStatus(); renderLatest(data.items[0]); render();
+      renderStatus(); render();
     } catch (e) {
       status.textContent = "Could not load verses.";
-      renderLatest(null);
       feed.replaceChildren();
       const box = el("div", "empty");
       box.append(el("strong", null, "Verses are not available here."), el("span", null, "BibleMessage reads scripture.json, which must sit next to this page on your website. Open the published site address, or check your connection, then reload the page."));
