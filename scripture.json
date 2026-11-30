@@ -1,8 +1,28 @@
 {
- "generated": "2026-11-30T08:49:25Z",
+ "generated": "2026-11-30T10:25:41Z",
  "translation": "KJV",
- "count": 31,
+ "count": 33,
  "items": [
+  {
+   "id": "2026-11-30T10:00:00Z",
+   "reference": "Isaiah 58:11",
+   "text": "And the LORD shall guide thee continually, and satisfy thy soul in drought, and make fat thy bones: and thou shalt be like a watered garden, and like a spring of water, whose waters fail not.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-11-30T10:00:00Z",
+   "translation": "KJV",
+   "n": 33
+  },
+  {
+   "id": "2026-11-30T09:00:00Z",
+   "reference": "Proverbs 9:10",
+   "text": "The fear of the LORD is the beginning of wisdom: and the knowledge of the holy is understanding.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-11-30T09:00:00Z",
+   "translation": "KJV",
+   "n": 32
+  },
   {
    "id": "2026-11-30T08:00:00Z",
    "reference": "1 Chronicles 28:20",
