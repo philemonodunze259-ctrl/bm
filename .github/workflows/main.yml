@@ -3,13 +3,13 @@ name: Post scripture
 on:
   schedule:
     # Cron (UTC): minute hour day-of-month month day-of-week
-    # Runs every hour at minute 5. The script itself decides whether a posting
-    # slot (06:00, 12:00, 18:00 UTC by default) has come due.
+    # Runs every hour at minute 5. The script itself decides which hourly
+    # slots have come due (one verse per hour, on the hour, UTC).
     - cron: "5 * * * *"
   workflow_dispatch:
     inputs:
       verify:
-        description: "Check every verse in verses.json against the API (takes about 12 minutes) instead of posting"
+        description: "Check every verse in verses.json against the API (takes about 20 minutes) instead of posting"
         type: boolean
         default: false
 
