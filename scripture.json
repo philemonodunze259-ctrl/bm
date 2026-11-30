@@ -1,8 +1,28 @@
 {
- "generated": "2026-11-30T10:25:41Z",
+ "generated": "2026-11-30T12:05:43Z",
  "translation": "KJV",
- "count": 33,
+ "count": 35,
  "items": [
+  {
+   "id": "2026-11-30T12:00:00Z",
+   "reference": "Micah 5:2",
+   "text": "But thou, Bethlehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-11-30T12:00:00Z",
+   "translation": "KJV",
+   "n": 35
+  },
+  {
+   "id": "2026-11-30T11:00:00Z",
+   "reference": "Mark 11:24",
+   "text": "Therefore I say unto you, What things soever ye desire, when ye pray, believe that ye receive them, and ye shall havethem.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-11-30T11:00:00Z",
+   "translation": "KJV",
+   "n": 34
+  },
   {
    "id": "2026-11-30T10:00:00Z",
    "reference": "Isaiah 58:11",
