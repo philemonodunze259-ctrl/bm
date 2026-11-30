@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """BibleMessage scripture poster.
 
-Run by GitHub Actions every hour. Each run checks which daily posting slots
+Run by GitHub Actions every hour. Each run checks which posting slots
 (see scripture-config.json) have come due and have not been posted yet, picks a
 verse for each one, fetches the text from bible-api.com, and writes:
 
@@ -12,10 +12,11 @@ verse for each one, fetches the text from bible-api.com, and writes:
 
 How a verse is chosen (all deterministic, so a re-run gives the same answer):
   1. Season: Advent, Christmas, Lent, Holy Week and Easter have their own pools.
-     The first slot of a day uses the season pool; on peak days (Christmas Day,
-     Good Friday, Easter Sunday) every slot does.
-  2. Otherwise the slot role picks a theme: morning follows the weekday, midday
-     rotates through all themes, evening alternates peace and comfort.
+     The `season_hours` slots use the season pool; on peak days (Christmas Day,
+     Good Friday, Easter Sunday) the `peak_season_hours` slots do.
+  2. Otherwise the slot role picks a theme: morning follows the weekday, evening
+     alternates peace, comfort, gratitude and hope, and every other hour steps
+     through all the themes in turn.
   3. Inside the theme, verses used in the last `min_gap_days` are skipped, never-used
      verses come first, and the same Bible book is not repeated back to back.
   4. If a fetch fails, the next candidate is tried. If all fail, the slot stays
@@ -130,11 +131,19 @@ def evening_theme(cfg, d):
     return options[d.toordinal() % len(options)]
 
 
-def theme_for(cfg, d, role):
+def hourly_theme(cfg, d, hour):
+    """Walk through every theme in turn, one per hour, so neighbouring posts differ."""
+    options = cfg["midday_themes"]
+    return options[(d.toordinal() * 24 + hour) % len(options)]
+
+
+def theme_for(cfg, d, role, hour=12):
     if role == "morning":
         return morning_theme(cfg, d)
     if role == "evening":
         return evening_theme(cfg, d)
+    if role == "hourly":
+        return hourly_theme(cfg, d, hour)
     return midday_theme(cfg, d)
 
 
@@ -297,6 +306,13 @@ def run(args):
     feed = read_json(root / "scripture.json", {"items": []})
     history = read_json(root / "scripture-history.json", [])
     items = feed.get("items", [])
+    for index, h in enumerate(history):                      # serial number = position in the log
+        h.setdefault("n", index + 1)
+    next_n = max([h["n"] for h in history] + [0]) + 1
+    serial = {h["id"]: h["n"] for h in history}
+    for it in items:
+        if it["id"] in serial:
+            it["n"] = serial[it["id"]]
     have_ids = {h["id"] for h in history} | {i["id"] for i in items}
     last_used = {}
     for h in history:
@@ -312,11 +328,13 @@ def run(args):
     for slot in due:
         day = slot["dt"].date()
         season, peak = season_for(day) if cfg.get("seasons_enabled", True) else (None, False)
-        use_season = season is not None and (slot["first"] or peak)
+        hours = cfg.get("peak_season_hours") if peak else cfg.get("season_hours")
+        in_season_slot = slot["dt"].hour in hours if hours is not None else (slot["first"] or peak)
+        use_season = season is not None and in_season_slot
         if use_season:
             theme, candidates = season, pool["seasons"][season]
         else:
-            theme = theme_for(cfg, day, slot["role"])
+            theme = theme_for(cfg, day, slot["role"], slot["dt"].hour)
             candidates = pool["themes"][theme]
         tried, chosen = set(), None
         for _ in range(4):
@@ -337,12 +355,13 @@ def run(args):
             continue
         ref, text = chosen
         items.append({"id": slot["id"], "reference": ref, "text": text, "theme": theme,
-                      "season": season if use_season else None, "date": slot["id"], "translation": label})
-        history.append({"id": slot["id"], "ref": ref, "date": day.isoformat(), "theme": theme})
+                      "season": season if use_season else None, "date": slot["id"], "translation": label, "n": next_n})
+        history.append({"id": slot["id"], "ref": ref, "date": day.isoformat(), "theme": theme, "n": next_n})
+        next_n += 1
         last_used[ref] = day
         recent_books = (recent_books + [book_of(ref)])[-cfg.get("avoid_same_book_last", 3):]
         posted += 1
-        print(f"POST {slot['id']}  [{theme}]  {ref}")
+        print(f"POST #{next_n - 1} {slot['id']}  [{theme}]  {ref}")
 
     items.sort(key=lambda x: x["date"], reverse=True)
     items = items[:cfg.get("keep_posts", 150)]
