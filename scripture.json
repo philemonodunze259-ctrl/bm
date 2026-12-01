@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-01T06:20:41Z",
+ "generated": "2026-12-01T09:43:15Z",
  "translation": "KJV",
- "count": 53,
+ "count": 56,
  "items": [
+  {
+   "id": "2026-12-01T09:00:00Z",
+   "reference": "Ephesians 2:8",
+   "text": "For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-01T09:00:00Z",
+   "translation": "KJV",
+   "n": 56
+  },
+  {
+   "id": "2026-12-01T08:00:00Z",
+   "reference": "Jeremiah 29:11",
+   "text": "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-01T08:00:00Z",
+   "translation": "KJV",
+   "n": 55
+  },
+  {
+   "id": "2026-12-01T07:00:00Z",
+   "reference": "Proverbs 27:17",
+   "text": "Iron sharpeneth iron; so a man sharpeneth the countenance of his friend.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-01T07:00:00Z",
+   "translation": "KJV",
+   "n": 54
+  },
   {
    "id": "2026-12-01T06:00:00Z",
    "reference": "Romans 13:11",
