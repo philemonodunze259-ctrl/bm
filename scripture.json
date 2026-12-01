@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-01T04:00:36Z",
+ "generated": "2026-12-01T06:20:41Z",
  "translation": "KJV",
- "count": 51,
+ "count": 53,
  "items": [
+  {
+   "id": "2026-12-01T06:00:00Z",
+   "reference": "Romans 13:11",
+   "text": "And that, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we believed.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-01T06:00:00Z",
+   "translation": "KJV",
+   "n": 53
+  },
+  {
+   "id": "2026-12-01T05:00:00Z",
+   "reference": "Psalm 68:35",
+   "text": "O God, thou art terrible out of thy holy places: the God of Israel is he that giveth strength and power unto his people. Blessed be God.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-01T05:00:00Z",
+   "translation": "KJV",
+   "n": 52
+  },
   {
    "id": "2026-12-01T04:00:00Z",
    "reference": "John 4:24",
