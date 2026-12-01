@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-01T09:43:15Z",
+ "generated": "2026-12-01T12:16:23Z",
  "translation": "KJV",
- "count": 56,
+ "count": 59,
  "items": [
+  {
+   "id": "2026-12-01T12:00:00Z",
+   "reference": "Isaiah 40:3",
+   "text": "The voice of him that crieth in the wilderness, Prepare ye the way of the LORD, make straight in the desert a highway for our God.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-01T12:00:00Z",
+   "translation": "KJV",
+   "n": 59
+  },
+  {
+   "id": "2026-12-01T11:00:00Z",
+   "reference": "1 Peter 1:8",
+   "text": "Whom having not seen, ye love; in whom, though now ye see him not, yet believing, ye rejoice with joy unspeakable and full of glory:",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-01T11:00:00Z",
+   "translation": "KJV",
+   "n": 58
+  },
+  {
+   "id": "2026-12-01T10:00:00Z",
+   "reference": "Psalm 95:2",
+   "text": "Let us come before his presence with thanksgiving, and make a joyful noise unto him with psalms.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-01T10:00:00Z",
+   "translation": "KJV",
+   "n": 57
+  },
   {
    "id": "2026-12-01T09:00:00Z",
    "reference": "Ephesians 2:8",
