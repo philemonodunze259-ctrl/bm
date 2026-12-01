@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-01T21:58:08Z",
+ "generated": "2026-12-01T23:47:13Z",
  "translation": "KJV",
- "count": 68,
+ "count": 70,
  "items": [
+  {
+   "id": "2026-12-01T23:00:00Z",
+   "reference": "1 John 2:12",
+   "text": "I write unto you, little children, because your sins are forgiven you for his name’s sake.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-01T23:00:00Z",
+   "translation": "KJV",
+   "n": 70
+  },
+  {
+   "id": "2026-12-01T22:00:00Z",
+   "reference": "Isaiah 35:10",
+   "text": "And the ransomed of the LORD shall return, and come to Zion with songs and everlasting joy upon their heads: they shall obtain joy and gladness, and sorrow and sighing shall flee away.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-01T22:00:00Z",
+   "translation": "KJV",
+   "n": 69
+  },
   {
    "id": "2026-12-01T21:00:00Z",
    "reference": "Philippians 4:6",
