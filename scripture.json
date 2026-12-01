@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-01T20:00:29Z",
+ "generated": "2026-12-01T21:58:08Z",
  "translation": "KJV",
- "count": 67,
+ "count": 68,
  "items": [
+  {
+   "id": "2026-12-01T21:00:00Z",
+   "reference": "Philippians 4:6",
+   "text": "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-01T21:00:00Z",
+   "translation": "KJV",
+   "n": 68
+  },
   {
    "id": "2026-12-01T20:00:00Z",
    "reference": "Romans 10:17",
