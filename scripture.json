@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-01T15:16:09Z",
+ "generated": "2026-12-01T17:59:10Z",
  "translation": "KJV",
- "count": 62,
+ "count": 64,
  "items": [
+  {
+   "id": "2026-12-01T17:00:00Z",
+   "reference": "Joshua 1:7",
+   "text": "Only be thou strong and very courageous, that thou mayest observe to do according to all the law, which Moses my servant commanded thee: turn not from it to the right hand or to the left, that thou mayest prosper whithersoever thou goest.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-01T17:00:00Z",
+   "translation": "KJV",
+   "n": 64
+  },
+  {
+   "id": "2026-12-01T16:00:00Z",
+   "reference": "Ephesians 3:16",
+   "text": "That he would grant you, according to the riches of his glory, to be strengthened with might by his Spirit in the inner man;",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-01T16:00:00Z",
+   "translation": "KJV",
+   "n": 63
+  },
   {
    "id": "2026-12-01T15:00:00Z",
    "reference": "Hebrews 12:28",
