@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-01T12:16:23Z",
+ "generated": "2026-12-01T15:16:09Z",
  "translation": "KJV",
- "count": 59,
+ "count": 62,
  "items": [
+  {
+   "id": "2026-12-01T15:00:00Z",
+   "reference": "Hebrews 12:28",
+   "text": "Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably with reverence and godly fear:",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-01T15:00:00Z",
+   "translation": "KJV",
+   "n": 62
+  },
+  {
+   "id": "2026-12-01T14:00:00Z",
+   "reference": "Psalm 63:3",
+   "text": "Because thy lovingkindness is better than life, my lips shall praise thee.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-01T14:00:00Z",
+   "translation": "KJV",
+   "n": 61
+  },
+  {
+   "id": "2026-12-01T13:00:00Z",
+   "reference": "Proverbs 23:18",
+   "text": "For surely there is an end; and thine expectation shall not be cut off.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-01T13:00:00Z",
+   "translation": "KJV",
+   "n": 60
+  },
   {
    "id": "2026-12-01T12:00:00Z",
    "reference": "Isaiah 40:3",
