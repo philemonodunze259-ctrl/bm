@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-02T21:59:04Z",
+ "generated": "2026-12-02T23:57:24Z",
  "translation": "KJV",
- "count": 92,
+ "count": 94,
  "items": [
+  {
+   "id": "2026-12-02T23:00:00Z",
+   "reference": "Jeremiah 31:3",
+   "text": "The LORD hath appeared of old unto me, saying, Yea, I have loved thee with an everlasting love: therefore with lovingkindness have I drawn thee.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-02T23:00:00Z",
+   "translation": "KJV",
+   "n": 94
+  },
+  {
+   "id": "2026-12-02T22:00:00Z",
+   "reference": "Psalm 39:7",
+   "text": "And now, Lord, what wait I for? my hope is in thee.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-02T22:00:00Z",
+   "translation": "KJV",
+   "n": 93
+  },
   {
    "id": "2026-12-02T21:00:00Z",
    "reference": "Isaiah 1:18",
