@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-02T13:38:42Z",
+ "generated": "2026-12-02T14:11:27Z",
  "translation": "KJV",
- "count": 84,
+ "count": 85,
  "items": [
+  {
+   "id": "2026-12-02T14:00:00Z",
+   "reference": "Isaiah 40:29",
+   "text": "He giveth power to the faint; and to them that have no might he increaseth strength.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-02T14:00:00Z",
+   "translation": "KJV",
+   "n": 85
+  },
   {
    "id": "2026-12-02T13:00:00Z",
    "reference": "Psalm 24:1",
