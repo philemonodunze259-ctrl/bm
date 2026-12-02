@@ -81,6 +81,47 @@ html{scroll-behavior:smooth}
 #feed,#next-hint{will-change:transform}
 .pull-release{transition:transform .25s cubic-bezier(.2,.8,.2,1)}
 
+/* per-card lesson button (magnifier) */
+.tools{display:flex;align-items:center;justify-content:space-between;gap:.75rem}
+.tools .lesson-btn{width:2.75rem;height:2.75rem;min-height:0;padding:0;border-radius:50%;background:#fff;color:#333;border:1px solid #cfcfcf}
+.tools .lesson-btn:hover{background:#f2f2f2}
+.lesson-btn svg{width:1.45rem;height:1.45rem;display:block}
+.lesson-tag{align-self:flex-start;font-size:.8rem;font-weight:700;color:var(--soft);padding:0 .4rem;margin-top:.25rem}
+
+/* Ask AI: floating magnifier button + chat panel */
+.ask-fab{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:40;width:3.5rem;height:3.5rem;min-height:0;padding:0;border-radius:50%;background:#fff;color:#333;border:1px solid var(--line);box-shadow:0 4px 16px rgba(0,0,0,.2)}
+.ask-fab:hover{background:#f5f5f5}
+.ask-fab svg{width:1.9rem;height:1.9rem;display:block}
+.assist-open .ask-fab{display:none}
+.assist{position:fixed;inset:0;z-index:50;display:flex;align-items:flex-end;justify-content:flex-end;padding:0}
+.assist[hidden]{display:none}
+.assist-scrim{position:absolute;inset:0;background:rgba(0,0,0,.35)}
+.assist-card{position:relative;display:flex;flex-direction:column;width:100%;height:min(85vh,44rem);background:#fff;border-radius:24px 24px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.25);overflow:hidden}
+.assist-head{display:flex;align-items:center;gap:.6rem;padding:.9rem 1rem .8rem 1.25rem;border-bottom:1px solid var(--line)}
+.assist-head svg{width:1.5rem;height:1.5rem;flex:none;color:#333}
+.assist-head h2{margin:0;font-size:1.1rem;font-weight:800;flex:1}
+.assist-close{min-height:2.5rem;padding:.35rem 1rem;font-size:.9rem}
+.assist-log{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.75rem;-webkit-overflow-scrolling:touch}
+.bubble{max-width:88%;padding:.7rem 1rem;border-radius:18px;font-size:1rem;line-height:1.55;white-space:pre-line;overflow-wrap:anywhere}
+.bubble p{margin:0 0 .6rem}.bubble p:last-child{margin:0}
+.bubble.bot{align-self:flex-start;background:#f2f2f2;border-bottom-left-radius:6px}
+.bubble.me{align-self:flex-end;background:#000;color:#fff;border-bottom-right-radius:6px}
+.bubble.typing{color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chips button{background:#fff;color:#000;border:1px solid #cfcfcf;font-weight:600;font-size:.9rem;padding:.5rem 1rem;min-height:2.5rem;text-align:left}
+.chips button:hover{background:#f2f2f2}
+.assist-form{display:flex;gap:.6rem;padding:.75rem 1rem calc(.75rem + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#fff}
+.assist-form input{flex:1;min-width:0;font:inherit;font-size:16px;border:1px solid #cfcfcf;border-radius:999px;padding:.7rem 1.1rem;background:#fff;color:#000}
+.assist-form input:focus{outline:2px solid #000;outline-offset:1px}
+.assist-form button{padding:.6rem 1.25rem}
+.assist-form button:disabled{opacity:.45;cursor:default}
+@media (min-width:700px){
+  .assist{padding:1.5rem}
+  .assist-scrim{background:rgba(0,0,0,.15)}
+  .assist-card{width:26rem;height:min(38rem,calc(100vh - 3rem));border-radius:24px}
+}
+@media print{.ask-fab,.assist{display:none}}
+
 /* about page */
 .page{padding:clamp(1.5rem,5vw,3rem) 0 1rem;max-width:44rem}
 .page h2{font-weight:800;font-size:1.35rem;margin:2rem 0 .5rem}
@@ -145,6 +186,24 @@ html{scroll-behavior:smooth}
   </div>
 </main>
 
+<button type="button" class="ask-fab" id="ask-open" aria-label="Ask AI" title="Ask AI" aria-haspopup="dialog"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="currentColor"><path d="M24 16H76A14 14 0 0 1 90 30V60A14 14 0 0 1 76 74H50L30 90V74H24A14 14 0 0 1 10 60V30A14 14 0 0 1 24 16Z" stroke-width="7" stroke-linejoin="round"/><circle cx="32" cy="45" r="5" fill="currentColor" stroke="none"/><circle cx="50" cy="45" r="5" fill="currentColor" stroke="none"/><circle cx="68" cy="45" r="5" fill="currentColor" stroke="none"/></svg></button>
+
+<div class="assist" id="assist" role="dialog" aria-modal="true" aria-labelledby="assist-title" hidden>
+  <div class="assist-scrim" id="assist-scrim"></div>
+  <div class="assist-card">
+    <div class="assist-head">
+      <svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="currentColor"><path d="M24 16H76A14 14 0 0 1 90 30V60A14 14 0 0 1 76 74H50L30 90V74H24A14 14 0 0 1 10 60V30A14 14 0 0 1 24 16Z" stroke-width="7" stroke-linejoin="round"/><circle cx="32" cy="45" r="5" fill="currentColor" stroke="none"/><circle cx="50" cy="45" r="5" fill="currentColor" stroke="none"/><circle cx="68" cy="45" r="5" fill="currentColor" stroke="none"/></svg>
+      <h2 id="assist-title">Ask AI</h2>
+      <button type="button" class="assist-close" id="assist-close">Close</button>
+    </div>
+    <div class="assist-log" id="assist-log" aria-live="polite"></div>
+    <form class="assist-form" id="assist-form" autocomplete="off">
+      <input id="assist-input" type="text" maxlength="1500" placeholder="Ask about the Bible" aria-label="Your question" enterkeyhint="send">
+      <button type="submit" id="assist-send">Send</button>
+    </form>
+  </div>
+</div>
+
 <script>
 (() => {
   "use strict";
@@ -193,6 +252,16 @@ html{scroll-behavior:smooth}
     }
     const old = btn.textContent; btn.textContent = "Copied"; setTimeout(() => { btn.textContent = old; }, 1600);
   }
+  const MAGNIFIER = '<svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="currentColor"><circle cx="41" cy="41" r="29" stroke-width="9"/><path d="M30.1 25.7A19 19 0 0 0 27.6 54.3" stroke-width="5" stroke-linecap="round"/><path d="M69 69L83 83" stroke-width="12"/><circle cx="83" cy="83" r="6" fill="currentColor" stroke="none"/></svg>';
+  function lessonBtn(item) {
+    const b = el("button", "lesson-btn");
+    b.type = "button";
+    b.title = "Explain this passage";
+    b.setAttribute("aria-label", "Explain and summarize the lesson of " + item.reference);
+    b.innerHTML = MAGNIFIER;                                     // fixed, trusted icon
+    b.addEventListener("click", () => document.dispatchEvent(new CustomEvent("bm:lesson", { detail: item })));
+    return b;
+  }
   function tools(item) {
     const b = el("button", null, navigator.share ? "Share" : "Copy");
     b.type = "button"; b.setAttribute("aria-label", (navigator.share ? "Share " : "Copy ") + item.reference);
@@ -213,7 +282,7 @@ html{scroll-behavior:smooth}
     const body = el("div", "body");
     const q = el("blockquote", null, "\u201C" + item.text + "\u201D");
     const ref = el("p", "ref"); ref.append(document.createTextNode(item.reference + " "), el("span", null, item.translation));
-    const tl = el("div", "tools"); tl.append(tools(item));
+    const tl = el("div", "tools"); tl.append(tools(item), lessonBtn(item));
     body.append(q, ref, tl);
     row.append(meta, body);
     return row;
@@ -293,7 +362,7 @@ html{scroll-behavior:smooth}
   const PULL_THRESHOLD = 90;      // px of pull needed before release opens the next page
   const PULL_RESISTANCE = 0.55;   // finger moves further than the page, like a rubber band
   const isAtBottom = () => window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 3;
-  const canPull = () => pageCount() > 1 && hasCards() && location.hash !== "#about";
+  const canPull = () => pageCount() > 1 && hasCards() && location.hash !== "#about" && !document.body.classList.contains("assist-open");
 
   // Only the progress bar is shown while pulling (no text).
   function renderHint(pull) {
@@ -387,6 +456,138 @@ html{scroll-behavior:smooth}
   const main = document.getElementById("news-view"), about = document.getElementById("about-view");
   const route = () => { const a = location.hash === "#about"; about.hidden = !a; main.hidden = a; document.title = a ? "About BibleMessage" : "BibleMessage: Scripture, sent daily"; if (a) scrollTo(0, 0); };
   addEventListener("hashchange", route); route();
+})();
+
+/* ---------- Ask AI ---------- */
+(() => {
+  "use strict";
+  /* Put the address of your BibleMessage Assistant Worker here, for example
+     "https://biblemessage-assistant.YOUR-NAME.workers.dev" */
+  const ASSISTANT_URL = "";
+
+  const $ = id => document.getElementById(id);
+  const openBtn = $("ask-open"), box = $("assist"), log = $("assist-log"), form = $("assist-form"), input = $("assist-input"), send = $("assist-send");
+  const history = [], lessons = new Map();
+  let busy = false, started = false, lastFocus = null;
+  const SUGGESTIONS = ["What is the latest passage?", "Explain the latest passage in simple words", "Give me a verse for when I feel anxious"];
+  const NOT_CONNECTED = "The assistant is not connected yet. The site owner needs to add the Worker address to ASSISTANT_URL in index.html.";
+  const SORRY = "Sorry, I could not answer just now. Please check your connection and try again.";
+
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  // Safe formatting: plain text with paragraphs and **bold** only (no HTML is ever inserted).
+  function formatted(text) {
+    const frag = document.createDocumentFragment();
+    text.trim().split(/\n{2,}/).forEach(block => {
+      const p = el("p");
+      block.split(/(\*\*[^*]+\*\*)/).forEach(part => {
+        if (/^\*\*[^*]+\*\*$/.test(part)) p.append(el("strong", null, part.slice(2, -2)));
+        else if (part) p.append(document.createTextNode(part.replace(/^#+\s*/gm, "")));
+      });
+      frag.append(p);
+    });
+    return frag;
+  }
+  const scrollDown = () => { log.scrollTop = log.scrollHeight; };
+  function addBubble(kind, content) {
+    const b = el("div", "bubble " + kind);
+    if (typeof content === "string") b.textContent = content; else b.append(content);
+    log.append(b); scrollDown();
+    return b;
+  }
+
+  function showStart() {
+    log.replaceChildren();
+    addBubble("bot", "Hello! Ask me about any Bible passage: what it means, where it fits, or a prayer or verse for how you feel today.");
+    const chips = el("div", "chips");
+    SUGGESTIONS.forEach(s => {
+      const b = el("button", null, s); b.type = "button";
+      b.addEventListener("click", () => ask(s));
+      chips.append(b);
+    });
+    log.append(chips);
+  }
+
+  function openPanel(withWelcome) {
+    lastFocus = document.activeElement;
+    box.hidden = false;
+    document.body.classList.add("assist-open");
+    document.documentElement.style.overflow = "hidden";
+    if (!started) { started = true; if (withWelcome) showStart(); else log.replaceChildren(); }
+    if (withWelcome) setTimeout(() => input.focus(), 50);
+  }
+  function closePanel() {
+    box.hidden = true;
+    document.body.classList.remove("assist-open");
+    document.documentElement.style.overflow = "";
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  // One request to the Worker. Returns the answer text or throws.
+  async function post(payload) {
+    const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 40000);
+    try {
+      const res = await fetch(ASSISTANT_URL, {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...payload, history: history.slice(-8) }), signal: ctl.signal
+      });
+      const json = await res.json().catch(() => ({}));
+      if (!res.ok || !json.answer) throw new Error(json.error || "HTTP " + res.status);
+      return json.answer;
+    } finally { clearTimeout(to); }
+  }
+
+  // A typed question: shown as a bubble, as usual.
+  async function ask(question) {
+    question = question.trim();
+    if (!question || busy) return;
+    log.querySelectorAll(".chips").forEach(c => c.remove());
+    addBubble("me", question);
+    input.value = "";
+    if (!ASSISTANT_URL) { addBubble("bot", NOT_CONNECTED); return; }
+    busy = true; send.disabled = true;
+    const wait = addBubble("bot typing", "Thinking\u2026");
+    try {
+      const answer = await post({ message: question });
+      history.push({ role: "user", content: question }, { role: "assistant", content: answer });
+      wait.className = "bubble bot"; wait.replaceChildren(formatted(answer));
+    } catch (e) {
+      wait.className = "bubble bot"; wait.textContent = SORRY;
+    } finally {
+      busy = false; send.disabled = false; scrollDown(); input.focus();
+    }
+  }
+
+  // The magnifier on a card: the visitor sees only the result. The instructions
+  // are written on the Worker, so they are not in this page or in the request.
+  async function lesson(item) {
+    openPanel(false);
+    if (busy) return;
+    log.querySelectorAll(".chips").forEach(c => c.remove());
+    log.append(el("div", "lesson-tag", "Lesson \u00B7 " + item.reference + " (" + item.translation + ")"));
+    scrollDown();
+    if (lessons.has(item.id)) { addBubble("bot", formatted(lessons.get(item.id))); return; }
+    if (!ASSISTANT_URL) { addBubble("bot", NOT_CONNECTED); return; }
+    busy = true; send.disabled = true;
+    const wait = addBubble("bot typing", "Reading the passage\u2026");
+    try {
+      const answer = await post({ mode: "lesson", passage: { reference: item.reference, translation: item.translation, text: item.text } });
+      lessons.set(item.id, answer);
+      // Kept quietly so follow-up questions have the context. Never shown.
+      history.push({ role: "user", content: item.reference + " (" + item.translation + "): " + item.text }, { role: "assistant", content: answer });
+      wait.className = "bubble bot"; wait.replaceChildren(formatted(answer));
+    } catch (e) {
+      wait.className = "bubble bot"; wait.textContent = SORRY;
+    } finally {
+      busy = false; send.disabled = false; scrollDown();
+    }
+  }
+
+  openBtn.addEventListener("click", () => openPanel(true));
+  document.addEventListener("bm:lesson", e => lesson(e.detail));
+  $("assist-close").addEventListener("click", closePanel);
+  $("assist-scrim").addEventListener("click", closePanel);
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !box.hidden) closePanel(); });
+  form.addEventListener("submit", e => { e.preventDefault(); ask(input.value); });
 })();
 </script>
 </body>
