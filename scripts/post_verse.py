@@ -7,10 +7,19 @@ verse for each one, fetches the text from bible-api.com, and writes:
 
   scripture.json          what the website reads (newest first)
   scripture-history.json  compact log of every verse ever posted (drives no-repeat)
+  scripture-state.json    where each reading track will continue from
   verse-cache.json        verse text already fetched, so repeats never hit the API
+  chapter-cache.json      the chapters the reading tracks are currently in
   feeds/scripture.xml     RSS feed people can subscribe to
 
-How a verse is chosen (all deterministic, so a re-run gives the same answer):
+Two kinds of post alternate through the day:
+  * Curated verses: themed and seasonal, drawn from verses.json (see below).
+  * Readings: the next few verses in order, walking through the WHOLE Bible in five
+    tracks (Gospels, Wisdom & Poetry, Law & History, Prophets, Acts & Epistles).
+    Each track remembers where it stopped (scripture-state.json), so every book
+    gets covered over time. Slots listed in `canon.hours` are readings.
+
+How a curated verse is chosen (all deterministic, so a re-run gives the same answer):
   1. Season: Advent, Christmas, Lent, Holy Week and Easter have their own pools.
      The `season_hours` slots use the season pool; on peak days (Christmas Day,
      Good Friday, Easter Sunday) the `peak_season_hours` slots do.
@@ -42,6 +51,21 @@ API = "https://bible-api.com/"
 MAX_HISTORY = 5000
 
 _last_request = [0.0]
+
+# Every book in canonical order, with its number of chapters (66 books, 1189 chapters).
+CHAPTERS = {
+    "Genesis": 50, "Exodus": 40, "Leviticus": 27, "Numbers": 36, "Deuteronomy": 34, "Joshua": 24,
+    "Judges": 21, "Ruth": 4, "1 Samuel": 31, "2 Samuel": 24, "1 Kings": 22, "2 Kings": 25,
+    "1 Chronicles": 29, "2 Chronicles": 36, "Ezra": 10, "Nehemiah": 13, "Esther": 10, "Job": 42,
+    "Psalm": 150, "Proverbs": 31, "Ecclesiastes": 12, "Song of Solomon": 8, "Isaiah": 66,
+    "Jeremiah": 52, "Lamentations": 5, "Ezekiel": 48, "Daniel": 12, "Hosea": 14, "Joel": 3,
+    "Amos": 9, "Obadiah": 1, "Jonah": 4, "Micah": 7, "Nahum": 3, "Habakkuk": 3, "Zephaniah": 3,
+    "Haggai": 2, "Zechariah": 14, "Malachi": 4, "Matthew": 28, "Mark": 16, "Luke": 24, "John": 21,
+    "Acts": 28, "Romans": 16, "1 Corinthians": 16, "2 Corinthians": 13, "Galatians": 6,
+    "Ephesians": 6, "Philippians": 4, "Colossians": 4, "1 Thessalonians": 5, "2 Thessalonians": 3,
+    "1 Timothy": 6, "2 Timothy": 4, "Titus": 3, "Philemon": 1, "Hebrews": 13, "James": 5,
+    "1 Peter": 5, "2 Peter": 3, "1 John": 5, "2 John": 1, "3 John": 1, "Jude": 1, "Revelation": 22,
+}
 
 
 # ---------------------------------------------------------------- helpers
@@ -167,9 +191,9 @@ def choose(candidates, last_used, recent_books, seed, today, min_gap_days, exclu
 
 
 # ---------------------------------------------------------------- bible-api.com
-def fetch_verse(ref, translation, pause=2.5, timeout=25):
-    """Return the verse text for ref, or raise RuntimeError. Paces itself under the API rate limit."""
-    url = f"{API}{quote(ref, safe=':-,')}?translation={quote(translation)}"
+def http_json(url, pause=2.5, timeout=25):
+    """GET a JSON document, paced under the API rate limit (15 requests per 30 seconds)."""
+    label = url.split("bible-api.com/")[-1][:60]
     for attempt in range(3):
         wait = pause - (time.time() - _last_request[0])
         if wait > 0:
@@ -178,24 +202,49 @@ def fetch_verse(ref, translation, pause=2.5, timeout=25):
         try:
             req = Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
             with urlopen(req, timeout=timeout) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
+                return json.loads(resp.read().decode("utf-8"))
         except HTTPError as err:
             if err.code == 429 and attempt < 2:
-                time.sleep(35)                       # limit is 15 requests per 30 seconds
+                time.sleep(35)
                 continue
-            raise RuntimeError(f"HTTP {err.code} for {ref}")
+            raise RuntimeError(f"HTTP {err.code} for {label}")
         except (URLError, TimeoutError, json.JSONDecodeError) as err:
             if attempt < 2:
                 time.sleep(5)
                 continue
-            raise RuntimeError(f"{type(err).__name__} for {ref}")
-        if data.get("error"):
-            raise RuntimeError(f"API error for {ref}: {data['error']}")
-        text = " ".join(str(data.get("text", "")).split())
-        if len(text) < 8:
-            raise RuntimeError(f"empty text for {ref}")
-        return text
-    raise RuntimeError(f"gave up on {ref}")
+            raise RuntimeError(f"{type(err).__name__} for {label}")
+    raise RuntimeError(f"gave up on {label}")
+
+
+def fetch_verse(ref, translation, pause=2.5, timeout=25):
+    """Return the verse text for ref, or raise RuntimeError."""
+    data = http_json(f"{API}{quote(ref, safe=':-,')}?translation={quote(translation)}", pause, timeout)
+    if data.get("error"):
+        raise RuntimeError(f"API error for {ref}: {data['error']}")
+    text = " ".join(str(data.get("text", "")).split())
+    if len(text) < 8:
+        raise RuntimeError(f"empty text for {ref}")
+    return text
+
+
+def fetch_chapter(book, chapter, translation, pause=2.5, timeout=25):
+    """Return [(verse_number, text), ...] for one whole chapter, or raise RuntimeError."""
+    url = (f"{API}{quote(f'{book} {chapter}')}?translation={quote(translation)}"
+           "&single_chapter_book_matching=indifferent")
+    data = http_json(url, pause, timeout)
+    if data.get("error"):
+        raise RuntimeError(f"API error for {book} {chapter}: {data['error']}")
+    out = []
+    for v in data.get("verses") or []:
+        try:
+            num, text = int(v["verse"]), " ".join(str(v["text"]).split())
+        except (KeyError, TypeError, ValueError):
+            continue
+        if text:
+            out.append((num, text))
+    if not out:
+        raise RuntimeError(f"no verses returned for {book} {chapter}")
+    return out
 
 
 def get_text(ref, translation, cache, pause):
@@ -207,6 +256,47 @@ def get_text(ref, translation, cache, pause):
     return text, True
 
 
+# ---------------------------------------------------------------- readings through the whole Bible
+def next_reading(track, ptr, canon, translation, chapter_cache, pause):
+    """Return (reference, text, new_pointer) for the next passage in a track. Changes nothing on failure."""
+    books = track["books"]
+    max_verses, min_chars, max_chars = canon.get("max_verses", 5), canon.get("min_chars", 150), canon.get("max_chars", 420)
+    ptr = dict(ptr)
+    for _ in range(3):                                   # skip forward if the pointer is past a chapter's end
+        book, chapter = books[ptr["i"]], ptr["c"]
+        key = f"{translation}|{book}|{chapter}"
+        if key not in chapter_cache:
+            chapter_cache[key] = [list(v) for v in fetch_chapter(book, chapter, translation, pause=pause)]
+        verses = [(int(n), t) for n, t in chapter_cache[key]]
+        todo = [(n, t) for n, t in verses if n >= ptr["v"]]
+        if todo:
+            break
+        ptr = {"i": ptr["i"], "c": ptr["c"] + 1, "v": 1}
+        if ptr["c"] > CHAPTERS[book]:
+            ptr = {"i": (ptr["i"] + 1) % len(books), "c": 1, "v": 1}
+    else:
+        raise RuntimeError("could not find the next verse")
+    chosen, size = [], 0
+    for n, t in todo:
+        if chosen and (len(chosen) >= max_verses or size + len(t) > max_chars):
+            break
+        chosen.append((n, t))
+        size += len(t) + 1
+        if size >= min_chars and t.rstrip()[-1:] in ".!?\u201d\"":
+            break
+    first, last = chosen[0][0], chosen[-1][0]
+    ref = f"{book} {chapter}:{first}" if first == last else f"{book} {chapter}:{first}-{last}"
+    text = " ".join(t for _, t in chosen)
+    if last < verses[-1][0]:
+        new_ptr = {"i": ptr["i"], "c": chapter, "v": last + 1}
+    else:
+        c, i = chapter + 1, ptr["i"]
+        if c > CHAPTERS[book]:
+            c, i = 1, (i + 1) % len(books)
+        new_ptr = {"i": i, "c": c, "v": 1}
+    return ref, text, new_ptr
+
+
 # ---------------------------------------------------------------- RSS
 def site_url():
     repo = os.environ.get("GITHUB_REPOSITORY", "")
@@ -214,6 +304,18 @@ def site_url():
         owner, name = repo.split("/", 1)
         return f"https://{owner}.github.io/{name}/"
     return "https://example.com/"
+
+
+SEASON_NAMES = {"advent": "Advent", "christmas": "Christmas", "lent": "Lent", "holyweek": "Holy Week", "easter": "Easter"}
+
+
+def item_label(x):
+    """Human label for a post: 'Reading · Gospels', 'Advent', 'Hope' ..."""
+    if x.get("label"):
+        return x["label"]
+    if x.get("season"):
+        return SEASON_NAMES.get(x["season"], x["season"].title())
+    return str(x.get("theme", "")).title()
 
 
 def make_rss(items, label):
@@ -224,9 +326,9 @@ def make_rss(items, label):
     for x in items[:50]:
         when = format_datetime(parse_time(x["date"]))
         out.append("<item><title>{}</title><link>{}</link><guid isPermaLink=\"false\">{}</guid>"
-                   "<pubDate>{}</pubDate><description>{}</description></item>".format(
+                   "<pubDate>{}</pubDate><category>{}</category><description>{}</description></item>".format(
                        html.escape(x["reference"] + " (" + x["translation"] + ")"), html.escape(base),
-                       html.escape(x["id"]), when, html.escape(x["text"])))
+                       html.escape(x["id"]), when, html.escape(item_label(x)), html.escape(x["text"])))
     out.append("</channel></rss>")
     return "\n".join(out) + "\n"
 
@@ -250,6 +352,20 @@ def validate(cfg, pool):
             for r in refs:
                 if not pattern.match(r):
                     problems.append(f"bad reference format: '{r}' in '{name}'")
+    canon = cfg.get("canon") or {}
+    if canon.get("enabled"):
+        seen = []
+        for key in canon.get("order", []):
+            track = canon.get("tracks", {}).get(key)
+            if not track:
+                problems.append(f"canon order lists '{key}' but it is not defined under canon.tracks")
+                continue
+            for b in track.get("books", []):
+                seen.append(b)
+                if b not in CHAPTERS:
+                    problems.append(f"unknown book '{b}' in canon track '{key}'")
+        if len(seen) != len(set(seen)):
+            problems.append("a book appears in more than one canon track")
     return problems
 
 
@@ -285,6 +401,17 @@ def run(args):
     pause = float(cfg.get("request_pause_seconds", 2.5))
     cache = read_json(root / "verse-cache.json", {})
     cache_before = dict(cache)
+    canon = cfg.get("canon") or {}
+    canon_on = bool(canon.get("enabled"))
+    order = canon.get("order", [])
+    state = read_json(root / "scripture-state.json", {"cursor": 0, "tracks": {}})
+    state.setdefault("cursor", 0)
+    state.setdefault("tracks", {})
+    for key in order:
+        state["tracks"].setdefault(key, {"i": 0, "c": 1, "v": 1})
+    state_before = json.dumps(state, sort_keys=True)
+    chapter_cache = read_json(root / "chapter-cache.json", {})
+    chapters_before = json.dumps(chapter_cache, sort_keys=True)
 
     if args.verify:
         refs = sorted({r for g in (pool["themes"], pool["seasons"]) for lst in g.values() for r in lst})
@@ -297,9 +424,19 @@ def run(args):
             except RuntimeError as err:
                 bad += 1
                 print(f"FAIL  {err}")
+        if canon_on:
+            print("Checking the reading tracks (one chapter from each):")
+            for key in order:
+                book = canon["tracks"][key]["books"][0]
+                try:
+                    verses = fetch_chapter(book, 1, translation, pause=pause)
+                    print(f"ok    {key}: {book} 1 has {len(verses)} verses; first: {verses[0][1][:60]}")
+                except RuntimeError as err:
+                    bad += 1
+                    print(f"FAIL  {key}: {err}")
         if cache != cache_before and not args.dry_run:
             write_json(root / "verse-cache.json", cache, indent=None)
-        print(f"{len(refs) - bad} ok, {bad} failed.")
+        print(f"{bad} problem(s) found." if bad else "All verses and reading tracks are working.")
         return 1 if bad else 0
 
     now = parse_time(args.now) if args.now else datetime.now(timezone.utc)
@@ -331,6 +468,29 @@ def run(args):
         hours = cfg.get("peak_season_hours") if peak else cfg.get("season_hours")
         in_season_slot = slot["dt"].hour in hours if hours is not None else (slot["first"] or peak)
         use_season = season is not None and in_season_slot
+        passage = None
+        if canon_on and not use_season and slot["dt"].hour in canon.get("hours", []):
+            key = order[state["cursor"] % len(order)]
+            track = canon["tracks"][key]
+            try:
+                ref, text, new_ptr = next_reading(track, state["tracks"][key], canon, translation, chapter_cache, pause)
+                passage = (key, track, ref, text, new_ptr)
+            except RuntimeError as err:
+                print(f"WARN: reading track '{key}' failed ({err}); using a themed verse instead.")
+        if passage:
+            key, track, ref, text, new_ptr = passage
+            state["tracks"][key] = new_ptr
+            state["cursor"] += 1
+            items.append({"id": slot["id"], "reference": ref, "text": text, "theme": "reading", "season": None,
+                          "label": "Reading \u00b7 " + track.get("label", key), "date": slot["id"],
+                          "translation": label, "n": next_n})
+            history.append({"id": slot["id"], "ref": ref, "date": day.isoformat(), "theme": "reading", "n": next_n})
+            next_n += 1
+            last_used[ref] = day
+            recent_books = (recent_books + [book_of(ref)])[-cfg.get("avoid_same_book_last", 3):]
+            posted += 1
+            print(f"POST #{next_n - 1} {slot['id']}  [reading/{key}]  {ref}")
+            continue
         if use_season:
             theme, candidates = season, pool["seasons"][season]
         else:
@@ -375,6 +535,12 @@ def run(args):
         (root / "feeds" / "scripture.xml").write_text(make_rss(items, label), encoding="utf-8")
         if cache != cache_before:
             write_json(root / "verse-cache.json", cache, indent=None)
+        if json.dumps(state, sort_keys=True) != state_before:
+            write_json(root / "scripture-state.json", state)
+        keep = {f"{translation}|{canon['tracks'][k]['books'][state['tracks'][k]['i']]}|{state['tracks'][k]['c']}" for k in order} if canon_on else set()
+        chapter_cache = {k: v for k, v in chapter_cache.items() if k in keep}   # only the chapters still in use
+        if json.dumps(chapter_cache, sort_keys=True) != chapters_before:
+            write_json(root / "chapter-cache.json", chapter_cache, indent=None)
     print(f"{posted} posted, {failed} failed, {len(items)} kept.")
     return 1 if (failed and not posted) else 0
 
