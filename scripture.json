@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-02T05:07:47Z",
+ "generated": "2026-12-02T06:45:06Z",
  "translation": "KJV",
- "count": 76,
+ "count": 77,
  "items": [
+  {
+   "id": "2026-12-02T06:00:00Z",
+   "reference": "Isaiah 7:14",
+   "text": "Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-02T06:00:00Z",
+   "translation": "KJV",
+   "n": 77
+  },
   {
    "id": "2026-12-02T05:00:00Z",
    "reference": "Ecclesiastes 12:13",
