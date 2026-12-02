@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-02T19:05:47Z",
+ "generated": "2026-12-02T21:59:04Z",
  "translation": "KJV",
- "count": 90,
+ "count": 92,
  "items": [
+  {
+   "id": "2026-12-02T21:00:00Z",
+   "reference": "Isaiah 1:18",
+   "text": "Come now, and let us reason together, saith the LORD: though your sins be as scarlet, they shall be as white as snow; though they be red like crimson, they shall be as wool.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-02T21:00:00Z",
+   "translation": "KJV",
+   "n": 92
+  },
+  {
+   "id": "2026-12-02T20:00:00Z",
+   "reference": "John 15:11",
+   "text": "These things have I spoken unto you, that my joy might remain in you, and that your joy might be full.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-02T20:00:00Z",
+   "translation": "KJV",
+   "n": 91
+  },
   {
    "id": "2026-12-02T19:00:00Z",
    "reference": "Philippians 1:3",
