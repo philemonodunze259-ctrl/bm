@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-02T14:11:27Z",
+ "generated": "2026-12-02T17:04:21Z",
  "translation": "KJV",
- "count": 85,
+ "count": 88,
  "items": [
+  {
+   "id": "2026-12-02T17:00:00Z",
+   "reference": "Psalm 25:4-5",
+   "text": "Shew me thy ways, O LORD; teach me thy paths. Lead me in thy truth, and teach me: for thou art the God of my salvation; on thee do I wait all the day.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-02T17:00:00Z",
+   "translation": "KJV",
+   "n": 88
+  },
+  {
+   "id": "2026-12-02T16:00:00Z",
+   "reference": "Proverbs 11:2",
+   "text": "When pride cometh, then cometh shame: but with the lowly is wisdom.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-02T16:00:00Z",
+   "translation": "KJV",
+   "n": 87
+  },
+  {
+   "id": "2026-12-02T15:00:00Z",
+   "reference": "Joshua 1:9",
+   "text": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-02T15:00:00Z",
+   "translation": "KJV",
+   "n": 86
+  },
   {
    "id": "2026-12-02T14:00:00Z",
    "reference": "Isaiah 40:29",
