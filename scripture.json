@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-02T17:04:21Z",
+ "generated": "2026-12-02T19:05:47Z",
  "translation": "KJV",
- "count": 88,
+ "count": 90,
  "items": [
+  {
+   "id": "2026-12-02T19:00:00Z",
+   "reference": "Philippians 1:3",
+   "text": "I thank my God upon every remembrance of you,",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-02T19:00:00Z",
+   "translation": "KJV",
+   "n": 90
+  },
+  {
+   "id": "2026-12-02T18:00:00Z",
+   "reference": "Luke 1:30-33",
+   "text": "And the angel said unto her, Fear not, Mary: for thou hast found favour with God. And, behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS. He shall be great, and shall be called the Son of the Highest: and the Lord God shall give unto him the throne of his father David: And he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-02T18:00:00Z",
+   "translation": "KJV",
+   "n": 89
+  },
   {
    "id": "2026-12-02T17:00:00Z",
    "reference": "Psalm 25:4-5",
