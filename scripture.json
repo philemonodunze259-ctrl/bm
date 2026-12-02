@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-02T08:26:35Z",
+ "generated": "2026-12-02T11:17:17Z",
  "translation": "KJV",
- "count": 79,
+ "count": 82,
  "items": [
+  {
+   "id": "2026-12-02T11:00:00Z",
+   "reference": "Hebrews 10:23",
+   "text": "Let us hold fast the profession of our faith without wavering; (for he is faithful that promised;)",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-02T11:00:00Z",
+   "translation": "KJV",
+   "n": 82
+  },
+  {
+   "id": "2026-12-02T10:00:00Z",
+   "reference": "Colossians 2:13",
+   "text": "And you, being dead in your sins and the uncircumcision of your flesh, hath he quickened together with him, having forgiven you all trespasses;",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-02T10:00:00Z",
+   "translation": "KJV",
+   "n": 81
+  },
+  {
+   "id": "2026-12-02T09:00:00Z",
+   "reference": "Philippians 4:4",
+   "text": "Rejoice in the Lord alway: and again I say, Rejoice.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-02T09:00:00Z",
+   "translation": "KJV",
+   "n": 80
+  },
   {
    "id": "2026-12-02T08:00:00Z",
    "reference": "Psalm 145:2",
