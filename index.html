@@ -787,6 +787,14 @@ html{scroll-behavior:smooth}
   const SUGGESTIONS = ["What is the latest passage?", "Explain the latest passage in simple words", "Give me a verse for when I feel anxious"];
   const NOT_CONNECTED = "The assistant is not connected yet. The site owner needs to add the Worker address to ASSISTANT_URL in index.html.";
   const SORRY = "Sorry, I could not answer just now. Please check your connection and try again.";
+  // Says why when it can, so a set-up problem is easy to find.
+  const sorry = e => {
+    const m = e && e.message ? String(e.message) : "";
+    if (!m || m === "signed out") return SORRY;
+    if (e.name === "AbortError") return "Sorry, the assistant took too long to answer. Please try again.";
+    if (e instanceof TypeError) return SORRY + " (The assistant could not be reached. Check ASSISTANT_URL in index.html and that the assistant Worker has the latest code.)";
+    return SORRY + " (" + m.slice(0, 200) + ")";
+  };
 
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
   const auth = () => window.bmAuth;
@@ -1019,7 +1027,7 @@ html{scroll-behavior:smooth}
       });
       const json = await res.json().catch(() => ({}));
       if (res.status === 401) { auth().signOut("Your sign-in expired. Please sign in again."); throw new Error("signed out"); }
-      if (!res.ok || !json.answer) throw new Error(json.error || "HTTP " + res.status);
+      if (!res.ok || !json.answer) throw new Error((json.error || "HTTP " + res.status) + (json.details ? ": " + json.details : ""));
       return json.answer;
     } finally { clearTimeout(to); }
   }
@@ -1046,7 +1054,7 @@ html{scroll-behavior:smooth}
         wait.className = "bubble bot"; wait.replaceChildren(formatted(answer));
         saveTurn(question, answer);
       } catch (e) {
-        if (mine === epoch) { wait.className = "bubble bot"; wait.textContent = SORRY; }
+        if (mine === epoch) { wait.className = "bubble bot"; wait.textContent = sorry(e); }
       }
     } finally {
       busy = false; send.disabled = false; scrollDown(); input.focus();
@@ -1080,7 +1088,7 @@ html{scroll-behavior:smooth}
         wait.className = "bubble bot"; wait.replaceChildren(formatted(answer));
         saveTurn(LESSON_MARK + context, answer);
       } catch (e) {
-        if (mine === epoch) { wait.className = "bubble bot"; wait.textContent = SORRY; }
+        if (mine === epoch) { wait.className = "bubble bot"; wait.textContent = sorry(e); }
       }
     } finally {
       busy = false; send.disabled = false; scrollDown();
