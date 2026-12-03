@@ -122,6 +122,12 @@ html{scroll-behavior:smooth}
 .assist-icon[aria-pressed="true"]{background:#000;color:#fff;border-color:#000}
 .assist-head .assist-icon svg{width:1.2rem;height:1.2rem;color:inherit}
 .assist-hist{display:none;flex:1;flex-direction:column;gap:.5rem;overflow-y:auto;overscroll-behavior:contain;padding:1rem 1.1rem;-webkit-overflow-scrolling:touch}
+.assist-gate{display:none;flex:1;flex-direction:column;align-items:center;justify-content:center;gap:.75rem;padding:1.5rem 1.5rem 2rem;text-align:center;overflow-y:auto}
+.assist-gate h3{margin:0;font-size:1.25rem;font-weight:800}
+.assist-gate p{margin:0;max-width:24rem;color:var(--soft);line-height:1.55}
+.assist-gate .gate-btn{min-height:2.75rem}
+.assist-card.gated .assist-gate{display:flex}
+.assist-card.gated .assist-log,.assist-card.gated .assist-hist,.assist-card.gated .assist-form{display:none!important}
 .assist-card.hist-open .assist-hist{display:flex}
 .assist-card.hist-open .assist-log,.assist-card.hist-open .assist-form{display:none}
 .hist-head{margin:0 0 .25rem;font-size:1rem;font-weight:800}
@@ -281,6 +287,7 @@ html{scroll-behavior:smooth}
     </div>
     <div class="assist-log" id="assist-log" aria-live="polite"></div>
     <div class="assist-hist" id="assist-hist" aria-label="Your saved chats"></div>
+    <div class="assist-gate" id="assist-gate" aria-live="polite"></div>
     <form class="assist-form" id="assist-form" autocomplete="off">
       <input id="assist-input" type="text" maxlength="1500" placeholder="Ask about the Bible" aria-label="Your question" enterkeyhint="send">
       <button type="submit" id="assist-send">Send</button>
@@ -627,7 +634,12 @@ html{scroll-behavior:smooth}
     if (res.status === 401) signOut("Your sign-in expired. Please sign in again.");
     return out;
   }
-  window.bmAuth = { profile: () => profile, token: () => session, chatsEnabled: () => !!(base && session), api };
+  const signInButton = holder => {
+    if (!gsiReady) return false;
+    google.accounts.id.renderButton(holder, { type: "standard", theme: "filled_black", size: "large", shape: "pill", text: "signin_with", width: 240 });
+    return true;
+  };
+  window.bmAuth = { profile: () => profile, token: () => session, chatsEnabled: () => !!(base && session), configured: () => !!base, googleState: () => gsiReady ? "ready" : (gsiFailed || !GOOGLE_CLIENT_ID ? "failed" : "loading"), signInButton, signOut: m => signOut(m), api };
 
   async function exchange(credential) {
     const res = await fetch(base + "/auth/google", {
@@ -678,7 +690,7 @@ html{scroll-behavior:smooth}
       note.textContent = notice || (base ? (session ? "Your Ask AI chats are saved to your account." : "Signed in, but saved chats are unavailable right now.") : "Signed in.");
     } else if (gsiReady) {
       google.accounts.id.renderButton(slot, { type: "standard", theme: "filled_black", size: "large", shape: "pill", text: "signin_with", width: 208 });
-      note.textContent = notice || (base ? "Optional. Sign in to save your Ask AI chats." : "Optional. You can read everything without signing in.");
+      note.textContent = notice || (base ? "Sign in to use Ask AI. Reading the passages never needs an account." : "Reading the passages never needs an account.");
     } else {
       const wait = el("button", "side-link side-signin-wait", gsiFailed || !GOOGLE_CLIENT_ID ? "Sign-in unavailable" : "Loading sign-in…");
       wait.type = "button"; wait.disabled = true;
@@ -751,9 +763,9 @@ html{scroll-behavior:smooth}
     s.src = "https://accounts.google.com/gsi/client"; s.async = true; s.defer = true;
     s.onload = () => {
       google.accounts.id.initialize({ client_id: GOOGLE_CLIENT_ID, callback: r => { if (r && r.credential) signIn(r.credential); }, auto_select: false, cancel_on_tap_outside: true, itp_support: true });
-      gsiReady = true; render();
+      gsiReady = true; render(); document.dispatchEvent(new CustomEvent("bm:gsi"));
     };
-    s.onerror = () => { gsiFailed = true; render(); };
+    s.onerror = () => { gsiFailed = true; render(); document.dispatchEvent(new CustomEvent("bm:gsi")); };
     document.head.append(s);
   } else if (!profile) { gsiFailed = !!GOOGLE_CLIENT_ID; render(); }
 })();
@@ -769,9 +781,9 @@ html{scroll-behavior:smooth}
 
   const $ = id => document.getElementById(id);
   const openBtn = $("ask-open"), box = $("assist"), card = $("assist-card"), log = $("assist-log"), form = $("assist-form"), input = $("assist-input"), send = $("assist-send");
-  const newBtn = $("assist-new"), histBtn = $("assist-hist-btn"), histList = $("assist-hist");
+  const newBtn = $("assist-new"), histBtn = $("assist-hist-btn"), histList = $("assist-hist"), gate = $("assist-gate");
   const history = [], lessons = new Map();
-  let busy = false, started = false, lastFocus = null, conversationId = "", epoch = 0, restoring = Promise.resolve();
+  let busy = false, started = false, lastFocus = null, conversationId = "", epoch = 0, restoring = Promise.resolve(), pendingLesson = null;
   const SUGGESTIONS = ["What is the latest passage?", "Explain the latest passage in simple words", "Give me a verse for when I feel anxious"];
   const NOT_CONNECTED = "The assistant is not connected yet. The site owner needs to add the Worker address to ASSISTANT_URL in index.html.";
   const SORRY = "Sorry, I could not answer just now. Please check your connection and try again.";
@@ -814,6 +826,33 @@ html{scroll-behavior:smooth}
       chips.append(b);
     });
     log.append(chips);
+  }
+
+  /* ---------- sign-in gate: Ask AI is for signed-in readers only ---------- */
+  function renderGate() {
+    const locked = !chatsOn();
+    card.classList.toggle("gated", locked);
+    if (!locked) { gate.replaceChildren(); return; }
+    const a = auth(), profile = a && a.profile();
+    const title = el("h3"), text = el("p");
+    gate.replaceChildren(title, text);
+    if (!a || !a.configured()) {
+      title.textContent = "Ask AI is not ready yet";
+      text.textContent = "The site owner still needs to connect the account service.";
+    } else if (profile) {
+      title.textContent = "We could not open your account";
+      text.textContent = "Please sign out and sign in again.";
+      const out = el("button", "gate-btn", "Sign out"); out.type = "button";
+      out.addEventListener("click", () => a.signOut());
+      gate.append(out);
+    } else {
+      title.textContent = "Sign in to use Ask AI";
+      text.textContent = "Ask AI saves your chats to your Google account, so only you can see them.";
+      const holder = el("div"); gate.append(holder);
+      if (!a.signInButton(holder)) {
+        holder.replaceWith(el("p", null, a.googleState() === "failed" ? "Sign-in is unavailable. Check your connection and reload the page." : "Loading sign-in\u2026"));
+      }
+    }
   }
 
   /* ---------- saved chats ---------- */
@@ -952,13 +991,14 @@ html{scroll-behavior:smooth}
   /* ---------- the panel ---------- */
   function openPanel(withWelcome) {
     lastFocus = document.activeElement;
+    renderGate();
     box.hidden = false;
     document.body.classList.add("assist-open");
     document.documentElement.style.overflow = "hidden";
     restoring.then(() => {
       if (box.hidden) return;
       if (!started) { started = true; if (withWelcome) showStart(); }
-      if (withWelcome && !card.classList.contains("hist-open")) setTimeout(() => input.focus(), 50);
+      if (withWelcome && !card.classList.contains("hist-open") && !card.classList.contains("gated")) setTimeout(() => input.focus(), 50);
     });
   }
   function closePanel() {
@@ -974,10 +1014,11 @@ html{scroll-behavior:smooth}
     const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 40000);
     try {
       const res = await fetch(ASSISTANT_URL, {
-        method: "POST", headers: { "Content-Type": "application/json" },
+        method: "POST", headers: { "Content-Type": "application/json", "Authorization": "Bearer " + auth().token() },
         body: JSON.stringify({ ...payload, history: history.slice(-8) }), signal: ctl.signal
       });
       const json = await res.json().catch(() => ({}));
+      if (res.status === 401) { auth().signOut("Your sign-in expired. Please sign in again."); throw new Error("signed out"); }
       if (!res.ok || !json.answer) throw new Error(json.error || "HTTP " + res.status);
       return json.answer;
     } finally { clearTimeout(to); }
@@ -987,6 +1028,7 @@ html{scroll-behavior:smooth}
   async function ask(question) {
     question = question.trim();
     if (!question || busy) return;
+    if (!chatsOn()) { renderGate(); return; }
     busy = true; send.disabled = true;
     try {
       await restoring;
@@ -1015,6 +1057,7 @@ html{scroll-behavior:smooth}
   // are written on the Worker, so they are not in this page or in the request.
   async function lesson(item) {
     openPanel(false);
+    if (!chatsOn()) { pendingLesson = item; return; }   // runs after the reader signs in
     if (busy) return;
     busy = true; send.disabled = true;
     try {
@@ -1063,7 +1106,10 @@ html{scroll-behavior:smooth}
       else restore();
     } else if (!on && wasOn) resetPanel();
     wasOn = on;
+    renderGate();
+    if (on && pendingLesson) { const item = pendingLesson; pendingLesson = null; restoring.then(() => lesson(item)); }
   }
+  document.addEventListener("bm:gsi", renderGate);
   document.addEventListener("bm:auth-changed", sync);
   sync();   // the reader may already have been signed in when the page opened
 })();
