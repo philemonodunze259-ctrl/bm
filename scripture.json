@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-03T19:05:36Z",
+ "generated": "2026-12-03T21:57:26Z",
  "translation": "KJV",
- "count": 114,
+ "count": 116,
  "items": [
+  {
+   "id": "2026-12-03T21:00:00Z",
+   "reference": "1 John 4:7",
+   "text": "Beloved, let us love one another: for love is of God; and every one that loveth is born of God, and knoweth God.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-03T21:00:00Z",
+   "translation": "KJV",
+   "n": 116
+  },
+  {
+   "id": "2026-12-03T20:00:00Z",
+   "reference": "Micah 7:7",
+   "text": "Therefore I will look unto the LORD; I will wait for the God of my salvation: my God will hear me.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-03T20:00:00Z",
+   "translation": "KJV",
+   "n": 115
+  },
   {
    "id": "2026-12-03T19:00:00Z",
    "reference": "Daniel 9:9",
