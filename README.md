@@ -1,6 +1,6 @@
 # BibleMessage
 
-One plain page of Scripture: a Bible verse every hour, chosen by theme and by the church calendar, listed in serial order with its date and time. No images, no accounts, no tracking.
+One plain page of Scripture: a Bible verse every hour, chosen by theme and by the church calendar, listed in serial order with its date and time. No images, no tracking, and no account needed (signing in with Google is optional).
 
 ## How it works
 
@@ -62,3 +62,42 @@ No packages to install: the script uses only the Python standard library.
 Colors: pure black `#000`, white `#fff`, greys `#595959` / `#a8a8a8` for secondary text. The paper plane marks verses sent in the last three hours. Body type is Archivo (Google Fonts), with Helvetica/Arial fallbacks.
 
 Scripture is quoted from the King James Version, public domain in the United States.
+
+## Sidebar, sign-in and saved chats
+
+`index.html` has a left sidebar (always open on screens wider than 900px, a slide-in drawer with a menu button on phones). It links to Passages and About, and has Refresh, Ask AI and RSS tools. The **Account** section holds the Google sign-in button.
+
+Reading never needs an account. When a reader signs in with Google, their **Ask AI chats are saved to their account** and follow them to every device. Signed in, the Ask AI window gains a **New chat** button and a **Your chats** list (open or delete any chat). Signing out clears the window on that device.
+
+### Set it up (one time)
+
+You need a free Cloudflare account. From the `worker/` folder:
+
+1. `npx wrangler d1 create biblemessage` and copy the `database_id` it prints into `worker/wrangler.toml`.
+2. `npx wrangler d1 execute biblemessage --remote --file=schema.sql` creates the tables.
+3. In `worker/wrangler.toml` set `SITE_ORIGIN` to your site (for example `https://YOUR-NAME.github.io`, no trailing slash). `GOOGLE_CLIENT_ID` is already filled in.
+4. `npx wrangler secret put SESSION_SECRET` and paste a long random string (for example the output of `openssl rand -base64 48`).
+5. `npx wrangler deploy`. It prints the Worker address, like `https://biblemessage-account.YOUR-NAME.workers.dev`.
+6. In `index.html`, set `ACCOUNT_URL` (in the sign-in script) to that address and publish the site.
+
+In Google Cloud Console (APIs & Services, Credentials), the OAuth client must list your site address under **Authorized JavaScript origins**.
+
+### How it works
+
+- The Google login is sent to the Worker (`/auth/google`), which checks Google's signature, the client ID and the expiry, then returns a BibleMessage session token that lasts 30 days and renews itself whenever the reader returns after 5 days.
+- Each question and answer is saved to D1 (`conversations` and `messages` tables) under the reader's Google account id. Every route only ever reads or writes the signed-in reader's own rows.
+- Limits: 200 chats per reader (the oldest are removed), 400 messages per chat, 8,000 characters per message.
+- `DELETE /account` on the Worker removes all of a reader's chats (not wired to a button yet).
+- If `ACCOUNT_URL` is empty, sign-in still works but nothing is saved, and the chat history buttons stay hidden.
+- Other code can read `window.bmAuth.profile()` and listen for the `bm:auth-changed` event on `document`.
+
+
+## Ask AI assistant Worker
+
+`assistant-worker/` holds the Worker behind the Ask AI window (the typed questions and the magnifier lessons). It needs a free Gemini API key from Google AI Studio.
+
+1. Set `SITE_ORIGIN` (and optionally `SCRIPTURE_URL`) in `assistant-worker/wrangler.toml`.
+2. From that folder: `npx wrangler deploy`, then `npx wrangler secret put GEMINI_API_KEY`.
+3. Put the Worker address in `ASSISTANT_URL` in `index.html`.
+
+Keep the Gemini key only as a Worker secret, never in `index.html`. This is separate from the account Worker in `worker/`, which stores saved chats.

@@ -41,7 +41,9 @@ a{color:inherit}
 .skip:focus{left:0}
 
 /* masthead */
-.top{display:flex;align-items:center;justify-content:center;gap:1rem;padding:.7rem 0;width:calc(100% - 2*var(--gutter));max-width:calc(70rem - 2*var(--gutter));margin:0 auto}
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:1rem;padding:.7rem 0;width:calc(100% - 2*var(--gutter));max-width:calc(70rem - 2*var(--gutter));margin:0 auto}
+.top-left{justify-self:start}
+.brand{justify-self:center}
 .logo{display:block;width:9rem;max-width:100%;height:auto;color:var(--ink)}
 button,.btn{font:inherit;font-weight:700;color:#fff;background:#000;border:0;padding:.6rem 1.4rem;cursor:pointer;border-radius:999px;min-height:2.75rem;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
 button:hover,.btn:hover{background:#333}
@@ -115,6 +117,25 @@ html{scroll-behavior:smooth}
 .assist-form input:focus{outline:2px solid #000;outline-offset:1px}
 .assist-form button{padding:.6rem 1.25rem}
 .assist-form button:disabled{opacity:.45;cursor:default}
+.assist-icon{width:2.5rem;height:2.5rem;min-height:0;padding:0;border-radius:50%;background:#fff;color:#333;border:1px solid #cfcfcf;flex:none}
+.assist-icon:hover{background:#f2f2f2}
+.assist-icon[aria-pressed="true"]{background:#000;color:#fff;border-color:#000}
+.assist-head .assist-icon svg{width:1.2rem;height:1.2rem;color:inherit}
+.assist-hist{display:none;flex:1;flex-direction:column;gap:.5rem;overflow-y:auto;overscroll-behavior:contain;padding:1rem 1.1rem;-webkit-overflow-scrolling:touch}
+.assist-card.hist-open .assist-hist{display:flex}
+.assist-card.hist-open .assist-log,.assist-card.hist-open .assist-form{display:none}
+.hist-head{margin:0 0 .25rem;font-size:1rem;font-weight:800}
+.hist-note{margin:0;color:var(--soft);line-height:1.5}
+.hist-item{display:flex;align-items:center;gap:.35rem;border:1px solid var(--line);border-radius:16px;padding:.2rem .35rem .2rem .2rem}
+.hist-item.active{border-color:#000}
+.hist-open-btn{flex:1;min-width:0;min-height:0;flex-direction:column;align-items:flex-start;gap:.1rem;padding:.5rem .8rem;border-radius:12px;background:transparent;color:#000;text-align:left;font-weight:700}
+.hist-open-btn:hover{background:#f2f2f2;color:#000}
+.hist-title{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.95rem}
+.hist-meta{color:var(--soft);font-size:.8rem;font-weight:600}
+.hist-del{flex:none;min-width:2.5rem;height:2.5rem;min-height:0;padding:0 .6rem;border-radius:999px;background:#fff;color:#595959;border:1px solid #cfcfcf;font-size:.85rem}
+.hist-del:hover{background:#f2f2f2;color:#000}
+.hist-del.armed{background:#000;color:#fff;border-color:#000}
+.hist-del svg{width:1.15rem;height:1.15rem;display:block}
 @media (min-width:700px){
   .assist{padding:1.5rem}
   .assist-scrim{background:rgba(0,0,0,.15)}
@@ -129,7 +150,52 @@ html{scroll-behavior:smooth}
 .page ul{padding-left:1.2rem}
 .page .lede{font-size:1.25rem;line-height:1.5}
 
-@media print{.skip,#next-hint{display:none}}
+/* sidebar: always open on wide screens, a slide-in drawer on phones and tablets */
+:root{--side-w:16rem}
+.side-toggle{display:none;width:2.75rem;height:2.75rem;min-height:0;padding:0;border-radius:50%;background:#fff;color:#333;border:1px solid #cfcfcf}
+.side-toggle:hover{background:#f2f2f2}
+.side-toggle svg{width:1.4rem;height:1.4rem;display:block}
+.sidebar{position:fixed;top:0;left:0;bottom:0;z-index:30;width:var(--side-w);display:flex;flex-direction:column;padding:calc(.75rem + env(safe-area-inset-top)) .75rem calc(1.5rem + env(safe-area-inset-bottom)) calc(.75rem + env(safe-area-inset-left));background:#fff;border-right:1px solid var(--line);overflow-y:auto;overscroll-behavior:contain}
+.side-title{margin:1.25rem .9rem .4rem;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.sidebar>.side-title:first-child{margin-top:.5rem}
+.side-link{display:flex;align-items:center;justify-content:flex-start;gap:.75rem;width:100%;margin:.15rem 0;padding:.55rem .9rem;min-height:2.75rem;border:0;border-radius:999px;background:transparent;color:#333;font:inherit;font-weight:700;font-size:1rem;line-height:1.3;text-align:left;text-decoration:none;cursor:pointer}
+.side-link:hover{background:#f2f2f2;color:#000}
+.side-link.on{background:#000;color:#fff}
+.side-link.on:hover{background:#333;color:#fff}
+.side-link svg{width:1.3rem;height:1.3rem;flex:none}
+.side-account{padding:.15rem 0 0}
+.side-user{padding:.4rem .9rem .4rem .5rem;border:1px solid var(--line);color:#000}
+.side-avatar{display:grid;place-items:center;flex:none;width:2.25rem;height:2.25rem;border-radius:50%;background:#000;color:#fff;font-weight:800;font-size:1rem;overflow:hidden}
+.side-avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.side-text{display:flex;flex-direction:column;min-width:0}
+.side-text .side-label{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:800}
+.side-text small{color:var(--soft);font-size:.8rem;font-weight:600}
+.side-signin-wait{justify-content:center;border:1px solid #cfcfcf;color:var(--soft);cursor:default}
+.side-signin-wait:hover{background:transparent;color:var(--soft)}
+.side-note{margin:.5rem .9rem 0;font-size:.85rem;line-height:1.4;color:var(--soft)}
+.side-backdrop{display:none}
+@media (min-width:901px){
+  body{padding-left:calc(var(--side-w) + env(safe-area-inset-left))}
+}
+@media (max-width:900px){
+  .side-toggle{display:inline-flex;align-items:center;justify-content:center}
+  .sidebar{z-index:60;width:min(var(--side-w),86vw);visibility:hidden;transform:translateX(-100%);transition:transform .2s ease,visibility .2s;box-shadow:0 0 40px rgba(0,0,0,.25)}
+  .sidebar.open{visibility:visible;transform:none}
+  .side-backdrop{position:fixed;inset:0;z-index:55;background:rgba(0,0,0,.35)}
+  .side-backdrop.show{display:block}
+}
+@media (prefers-reduced-motion:reduce){.sidebar{transition:none}}
+
+/* sign-out confirmation */
+.confirm{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:1rem;background:rgba(0,0,0,.35)}
+.confirm-card{width:100%;max-width:22rem;background:#fff;border-radius:24px;box-shadow:0 8px 30px rgba(0,0,0,.25);padding:1.5rem 1.5rem 1.25rem}
+.confirm-card h2{margin:0 0 .4rem;font-size:1.25rem;font-weight:800}
+.confirm-card p{margin:0;color:var(--soft);line-height:1.5}
+.confirm-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.25rem}
+.confirm-actions .ghost{background:#fff;color:#000;border:1px solid #cfcfcf}
+.confirm-actions .ghost:hover{background:#f2f2f2}
+
+@media print{.skip,#next-hint,.sidebar,.side-toggle,.side-backdrop{display:none}body{padding-left:0}}
 
 [hidden]{display:none!important}
 </style>
@@ -137,7 +203,22 @@ html{scroll-behavior:smooth}
 <body>
 <a class="skip" href="#feed">Skip to the verses</a>
 
+<div id="side-backdrop" class="side-backdrop"></div>
+<aside id="sidebar" class="sidebar" aria-label="Site menu">
+  <div class="side-title">Read</div>
+  <nav aria-label="Pages">
+    <a class="side-link on" href="#" data-route="" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M8 7h6"/></svg><span>Passages</span></a>
+  </nav>
+  <div class="side-title">Tools</div>
+  <button type="button" class="side-link" id="side-refresh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.3-4.5"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.3 4.5"/><path d="M20 20v-4h-4"/></svg><span>Refresh</span></button>
+  <button type="button" class="side-link" id="side-ask"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Ask AI</span></button>
+  <div class="side-title">Account</div>
+  <div id="side-account" class="side-account" aria-label="Sign in"></div>
+  <p class="side-note" id="side-note"></p>
+</aside>
+
 <header class="top">
+  <div class="top-left"><button type="button" id="side-toggle" class="side-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button></div>
   <a class="brand" href="./" aria-label="BibleMessage home"><svg class="logo" viewBox="107.5 317.5 1614.2 229.2" role="img" aria-label="BibleMessage"><path fill="currentColor" fill-rule="evenodd" d="M270.5,388.8 270.0,389.5 270.0,496.0 271.0,497.0 308.2,497.0 309.0,496.2 309.0,389.2 308.0,388.5ZM544.5,388.2 532.2,393.5 524.0,399.2 517.5,405.5 512.0,413.2 509.0,418.8 506.0,427.2 504.0,440.0 505.0,453.8 509.0,467.0 514.5,476.5 520.5,483.5 531.0,491.2 543.8,496.8 553.2,498.8 568.2,499.5 582.0,497.8 593.2,494.0 600.0,490.5 608.2,484.0 613.5,478.2 617.2,472.0 589.5,459.2 588.0,459.2 585.2,463.0 581.5,466.5 575.5,469.5 570.0,470.8 562.8,470.8 558.0,469.8 552.0,467.0 547.0,462.8 544.0,458.8 542.0,454.2 542.0,452.8 544.2,451.8 620.0,451.8 621.0,450.5 621.0,437.2 619.8,428.8 616.5,418.8 610.5,408.0 603.5,400.2 597.0,395.2 587.8,390.2 577.8,387.2 566.2,385.8 554.8,386.2ZM542.0,428.8 545.5,421.8 548.2,418.8 552.0,416.0 559.5,413.2 566.2,413.0 571.0,414.0 577.0,417.2 581.8,422.5 584.5,429.2 583.0,430.5 543.0,430.5 542.2,430.0ZM1330.5,388.2 1298.0,388.2 1297.2,388.8 1297.0,399.0 1296.0,399.5 1288.8,392.0 1280.2,387.2 1270.8,385.2 1263.2,385.2 1256.5,386.2 1248.0,389.0 1241.0,393.0 1233.0,400.0 1227.8,406.5 1223.8,414.5 1220.0,426.8 1219.0,434.0 1219.0,444.2 1219.8,450.2 1223.0,462.0 1227.2,470.8 1231.8,477.0 1239.8,484.2 1247.8,488.8 1256.0,491.5 1263.0,492.5 1270.2,492.5 1280.0,490.5 1288.0,486.5 1295.0,480.5 1296.0,480.2 1296.5,480.8 1296.5,492.5 1295.0,499.2 1292.8,503.8 1290.8,506.2 1287.5,509.0 1284.2,510.8 1276.2,512.8 1270.8,512.8 1265.0,511.8 1257.0,508.0 1252.8,504.0 1249.5,499.5 1248.5,499.5 1223.0,512.0 1222.8,513.8 1227.5,522.5 1233.5,528.5 1238.8,532.2 1248.0,536.8 1259.2,539.8 1269.2,540.8 1278.0,540.8 1287.2,539.8 1299.0,536.5 1308.2,532.0 1315.2,526.8 1322.2,518.5 1328.2,506.2 1330.2,497.5 1331.2,488.0 1331.2,389.5ZM1273.2,415.8 1280.2,416.0 1284.0,417.2 1289.2,420.5 1292.8,424.5 1295.2,429.0 1297.2,437.5 1297.2,441.5 1296.2,447.0 1295.0,450.2 1291.5,455.5 1286.0,460.0 1277.8,462.5 1273.5,462.5 1269.0,461.5 1263.2,458.5 1259.8,455.0 1257.2,451.2 1255.8,447.8 1254.5,441.5 1254.5,436.8 1255.8,430.5 1259.2,423.8 1262.2,420.5 1265.5,418.2 1269.5,416.5ZM1378.2,387.2 1368.2,391.2 1358.0,398.0 1349.8,407.0 1343.8,417.5 1340.8,426.5 1339.2,436.5 1339.8,451.2 1341.2,458.8 1343.2,464.8 1348.8,475.0 1353.0,480.5 1357.8,485.2 1365.0,490.5 1373.2,494.5 1379.2,496.5 1388.5,498.2 1401.8,498.5 1411.5,497.2 1422.5,493.8 1428.2,490.8 1435.5,485.5 1443.5,476.5 1445.8,472.8 1445.8,471.8 1419.8,458.8 1418.5,458.8 1415.2,463.5 1412.5,466.0 1406.0,469.5 1398.8,470.8 1390.2,469.8 1383.0,466.0 1379.0,462.0 1376.0,456.8 1375.0,451.8 1376.0,451.0 1448.5,450.8 1449.2,449.5 1448.8,432.5 1447.0,423.5 1444.0,415.0 1439.2,406.2 1430.8,397.0 1425.2,393.0 1417.8,389.0 1408.5,386.2 1399.2,385.0 1388.5,385.2ZM1375.2,427.8 1377.8,421.5 1383.2,415.5 1389.8,412.2 1398.8,411.8 1405.5,414.0 1411.8,419.5 1414.2,423.8 1415.5,428.8 1414.5,429.5 1376.0,429.5ZM1124.8,396.5 1120.5,400.8 1117.2,405.2 1114.2,411.8 1114.5,413.5 1127.0,419.0 1139.0,423.5 1140.5,423.5 1144.5,417.5 1150.2,413.5 1157.5,411.8 1165.8,412.2 1170.5,414.0 1174.5,417.5 1177.0,423.2 1177.0,428.0 1175.8,429.0 1157.8,429.2 1139.8,431.5 1125.2,436.5 1118.5,441.2 1113.0,447.8 1110.0,454.5 1108.8,460.8 1108.8,468.0 1110.2,475.8 1112.8,481.8 1115.8,486.2 1121.0,491.2 1127.5,495.0 1134.2,497.2 1142.5,498.5 1154.8,497.8 1163.0,495.5 1170.2,491.5 1177.0,485.2 1178.0,485.8 1178.2,495.0 1179.2,495.8 1210.2,495.8 1211.0,495.0 1211.0,424.0 1208.8,412.2 1206.0,406.0 1202.2,400.5 1195.8,394.5 1187.8,389.8 1176.0,386.2 1166.2,385.0 1156.5,385.2 1143.5,387.2 1133.5,391.0ZM1177.2,451.0 1177.2,458.8 1176.2,462.2 1173.2,467.0 1167.0,471.8 1160.5,473.5 1152.5,473.2 1147.2,471.0 1144.5,468.2 1143.5,466.2 1143.0,461.2 1143.8,458.5 1145.5,455.5 1150.0,452.2 1155.0,450.8 1161.2,450.0 1176.2,450.0ZM1038.2,387.8 1032.8,389.8 1025.0,394.2 1019.5,399.2 1016.2,403.8 1013.0,411.5 1012.0,418.2 1012.0,424.0 1014.0,432.8 1017.8,439.5 1024.2,445.2 1029.8,448.2 1036.5,450.8 1065.0,458.2 1069.2,461.5 1070.0,463.5 1069.5,467.0 1067.2,469.8 1063.5,471.8 1060.0,472.5 1053.8,472.5 1049.5,471.8 1040.8,468.2 1035.8,464.5 1030.2,459.0 1029.0,458.8 1008.0,475.0 1007.8,476.5 1010.8,480.8 1019.2,488.5 1029.0,493.8 1037.5,496.5 1050.5,498.5 1060.0,498.5 1071.0,497.5 1078.5,495.5 1086.8,491.8 1090.8,489.0 1095.5,484.8 1100.0,478.5 1102.5,473.0 1104.0,465.8 1104.0,457.5 1102.2,449.8 1100.5,446.2 1096.8,441.2 1093.2,438.0 1089.0,435.2 1077.0,430.2 1051.0,424.0 1048.5,422.8 1046.8,421.0 1045.8,418.8 1045.8,416.8 1047.0,414.2 1050.5,411.8 1056.2,410.8 1062.2,411.0 1068.0,412.5 1071.8,414.2 1076.0,417.2 1081.0,422.2 1082.2,422.2 1101.2,405.8 1102.0,404.5 1096.8,398.0 1092.0,394.5 1083.8,390.0 1076.8,387.5 1064.0,385.2 1054.0,385.0 1044.5,386.2ZM946.0,386.0 936.8,388.5 930.2,391.5 924.2,395.5 918.5,401.5 915.5,406.5 913.0,414.0 912.5,424.5 913.8,430.5 916.2,436.2 921.0,442.2 925.8,445.8 937.0,450.8 960.5,456.5 966.2,458.5 970.2,461.8 970.8,463.0 970.5,466.8 967.5,470.2 964.5,471.8 958.2,472.8 952.2,472.2 946.0,470.5 942.2,468.8 937.8,465.8 930.8,458.8 929.5,458.8 911.5,472.5 908.5,475.2 908.5,476.5 912.8,482.2 919.8,488.2 927.0,492.5 934.8,495.5 943.2,497.5 952.5,498.5 964.8,498.2 975.5,496.5 981.5,494.5 988.0,491.2 993.0,487.5 998.5,481.8 1001.8,475.8 1003.8,469.5 1004.5,460.5 1003.2,452.0 1000.5,445.8 995.5,439.5 990.8,436.0 979.5,431.0 951.8,424.0 949.0,422.5 946.8,420.0 946.2,418.5 946.5,416.0 949.0,413.0 953.0,411.2 956.5,410.8 963.0,411.0 971.8,414.0 976.2,417.0 981.2,421.8 982.5,422.0 1002.0,405.0 1002.0,404.0 999.8,400.8 992.2,394.2 980.2,388.2 972.2,386.2 961.0,385.0 954.2,385.0ZM834.5,387.5 823.8,392.0 815.5,397.5 808.0,405.0 801.0,416.8 797.2,427.8 795.8,438.2 796.2,450.5 799.2,463.2 804.5,474.0 808.8,480.0 818.8,488.8 823.5,491.8 830.2,494.8 838.8,497.2 847.8,498.5 858.5,498.5 865.8,497.8 877.2,494.8 885.2,491.0 893.5,484.8 900.2,477.0 902.8,473.0 902.8,471.5 876.8,458.8 875.5,458.8 870.0,465.8 864.5,469.0 856.8,470.8 852.2,470.8 847.0,469.8 841.2,467.0 836.8,463.0 832.5,456.2 831.5,452.0 832.5,451.0 905.5,450.8 906.2,449.8 906.5,443.8 906.0,431.5 904.2,423.0 901.5,415.5 895.8,405.5 890.5,399.5 884.2,394.2 874.5,389.0 865.5,386.2 856.2,385.0 846.0,385.2ZM831.8,427.8 835.0,420.5 840.5,415.0 847.8,412.0 855.0,411.8 860.5,413.0 865.0,415.8 870.0,421.5 872.2,428.8 871.2,429.5 832.5,429.5ZM457.8,348.2 457.0,349.0 456.8,495.8 457.8,497.0 494.2,497.0 495.0,496.2 495.2,473.8 495.0,349.0 494.2,348.2ZM325.5,348.5 325.0,356.2 325.2,496.5 326.0,497.0 362.2,496.8 362.8,496.0 362.8,484.8 363.2,484.2 369.8,491.0 374.8,494.5 382.2,497.8 390.8,499.5 399.0,499.8 407.0,498.8 416.5,495.8 425.0,491.0 433.5,483.2 440.2,473.2 444.2,463.8 446.5,453.8 447.2,439.0 446.0,429.2 442.0,416.5 436.8,407.2 432.8,402.0 428.5,397.8 422.5,393.2 412.2,388.2 401.2,385.8 389.8,386.0 379.0,389.0 371.8,393.2 364.2,400.8 363.8,400.2 363.5,348.8 362.8,348.2ZM382.2,418.0 388.5,418.0 392.5,419.0 399.2,422.8 402.5,426.2 405.8,431.8 407.0,435.0 408.0,440.5 408.0,445.5 407.0,450.2 402.8,458.8 398.8,462.8 394.2,465.5 386.0,467.5 379.2,466.8 375.8,465.5 371.8,463.0 368.0,459.2 365.0,454.5 362.8,446.8 363.0,437.2 364.8,431.5 367.0,427.5 371.2,422.8 373.8,421.0 377.5,419.2ZM631.2,344.8 631.0,495.0 631.5,496.2 661.0,496.5 666.2,496.2 666.8,495.8 667.0,412.5 667.5,412.0 669.2,414.5 699.8,495.2 717.2,495.5 718.2,495.0 749.8,414.2 751.2,412.0 752.0,413.2 752.0,495.8 756.8,496.5 786.5,496.5 787.5,495.8 787.8,345.5 787.0,344.5 747.0,344.5 746.0,345.2 711.0,434.0 709.8,435.5 708.5,434.2 672.8,345.2 671.8,344.5ZM114.2,343.8 113.5,345.0 113.8,496.8 114.8,497.2 205.2,497.2 211.8,496.8 223.2,494.8 232.5,491.8 240.2,487.8 247.0,482.8 253.5,475.0 255.8,470.8 257.8,465.0 258.8,459.2 258.8,449.2 256.5,440.0 254.5,435.8 250.8,430.2 243.2,423.2 235.8,419.2 223.8,415.8 224.5,414.8 231.2,412.8 234.8,411.0 241.0,406.5 246.2,400.0 249.5,392.2 250.5,384.0 249.8,375.8 247.5,368.8 244.5,363.2 241.5,359.2 236.0,354.2 227.8,349.5 217.2,346.0 206.2,344.0 200.0,343.5ZM157.2,435.8 158.2,434.8 193.8,434.5 203.0,436.5 207.2,439.0 211.0,444.0 212.2,449.8 211.2,455.2 209.2,458.8 205.8,462.0 203.0,463.5 196.5,465.2 158.2,465.5 157.2,464.5ZM157.2,376.5 158.2,375.8 191.5,375.8 197.2,377.2 201.0,379.5 204.8,384.8 205.5,387.8 205.5,392.0 204.8,394.2 202.5,398.0 200.0,400.5 194.0,403.2 189.2,404.0 158.0,403.8 157.2,402.8ZM287.5,340.2 283.5,341.0 278.8,343.0 273.2,347.5 271.0,350.8 269.2,355.2 268.8,358.2 269.0,363.8 272.0,371.0 276.8,375.8 283.5,379.0 287.2,379.8 292.2,379.8 300.0,377.2 303.8,374.8 306.8,371.8 310.0,365.5 311.0,359.0 309.5,352.5 307.2,348.5 304.5,345.5 300.5,342.8 296.2,341.0ZM1715.2,330.5 1714.0,328.0 1710.5,324.8 1707.2,323.5 1701.5,323.5 1624.2,349.0 1554.5,373.2 1487.8,397.5 1482.8,400.5 1481.0,403.0 1480.2,405.2 1480.8,410.0 1482.0,412.2 1486.0,415.2 1533.0,432.8 1538.0,433.0 1631.8,377.0 1672.2,354.2 1675.0,353.8 1676.2,355.2 1676.2,356.8 1674.8,358.8 1649.8,377.8 1566.2,445.5 1563.2,448.5 1562.0,452.5 1558.2,498.8 1558.5,506.8 1560.8,507.0 1562.5,506.0 1600.0,472.5 1601.2,472.2 1649.0,506.8 1654.2,508.2 1658.8,507.8 1661.5,506.2 1663.5,504.2 1665.8,499.2 1682.0,444.8 1715.8,336.5Z"/></svg></a>
 </header>
 
@@ -174,7 +255,7 @@ html{scroll-behavior:smooth}
     <p>The paper plane in our logo is a message on its way. The name comes from the old word for gospel, good tidings, carried by a messenger.</p>
 
     <h2>Privacy</h2>
-    <p>There are no accounts and no tracking. Your browser keeps the latest passages and your place on this page, only on your own device, so the page opens quickly and where you left off.</p>
+    <p>There is no tracking, and you never need an account to read. Signing in with Google is optional: if you do, your name, email and your Ask AI chats are saved to your account so they are there on every device, and you can delete any chat at any time. Your browser also keeps the latest passages and your place on this page, only on your own device, so the page opens quickly and where you left off.</p>
 
     <h2>Translation</h2>
     <p>Passages are from the King James Version, which is in the public domain in the United States. The text comes from <a href="https://bible-api.com">bible-api.com</a>.</p>
@@ -190,13 +271,16 @@ html{scroll-behavior:smooth}
 
 <div class="assist" id="assist" role="dialog" aria-modal="true" aria-labelledby="assist-title" hidden>
   <div class="assist-scrim" id="assist-scrim"></div>
-  <div class="assist-card">
+  <div class="assist-card" id="assist-card">
     <div class="assist-head">
       <svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="currentColor"><path d="M24 16H76A14 14 0 0 1 90 30V60A14 14 0 0 1 76 74H50L30 90V74H24A14 14 0 0 1 10 60V30A14 14 0 0 1 24 16Z" stroke-width="7" stroke-linejoin="round"/><circle cx="32" cy="45" r="5" fill="currentColor" stroke="none"/><circle cx="50" cy="45" r="5" fill="currentColor" stroke="none"/><circle cx="68" cy="45" r="5" fill="currentColor" stroke="none"/></svg>
       <h2 id="assist-title">Ask AI</h2>
+      <button type="button" class="assist-icon" id="assist-new" aria-label="New chat" title="New chat" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+      <button type="button" class="assist-icon" id="assist-hist-btn" aria-label="Your saved chats" title="Your saved chats" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></button>
       <button type="button" class="assist-close" id="assist-close">Close</button>
     </div>
     <div class="assist-log" id="assist-log" aria-live="polite"></div>
+    <div class="assist-hist" id="assist-hist" aria-label="Your saved chats"></div>
     <form class="assist-form" id="assist-form" autocomplete="off">
       <input id="assist-input" type="text" maxlength="1500" placeholder="Ask about the Bible" aria-label="Your question" enterkeyhint="send">
       <button type="submit" id="assist-send">Send</button>
@@ -448,6 +532,7 @@ html{scroll-behavior:smooth}
   }
   load();
   setInterval(load, REFRESH_MS);
+  document.addEventListener("bm:refresh", () => load());   // the sidebar's Refresh button
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("sw.js").catch(() => {});
 })();
 
@@ -458,22 +543,246 @@ html{scroll-behavior:smooth}
   addEventListener("hashchange", route); route();
 })();
 
-/* ---------- Ask AI ---------- */
+/* ---------- Sidebar: always open on wide screens, a slide-in drawer on small ones ---------- */
+(() => {
+  "use strict";
+  const sidebar = document.getElementById("sidebar"), toggle = document.getElementById("side-toggle"), backdrop = document.getElementById("side-backdrop");
+  if (!sidebar || !toggle || !backdrop) return;
+  const small = window.matchMedia("(max-width: 900px)");
+  const setOpen = open => {
+    sidebar.classList.toggle("open", open);
+    backdrop.classList.toggle("show", open);
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  };
+  toggle.addEventListener("click", () => setOpen(!sidebar.classList.contains("open")));
+  backdrop.addEventListener("click", () => setOpen(false));
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && sidebar.classList.contains("open")) { setOpen(false); toggle.focus(); } });
+  small.addEventListener("change", () => setOpen(false));
+  // On a phone, choosing something closes the drawer (but not the Google button or the account row's own dialog).
+  sidebar.addEventListener("click", e => { if (small.matches && e.target.closest("a.side-link, #side-refresh, #side-ask")) setOpen(false); });
+
+  // Highlight the page the reader is on.
+  const links = [...sidebar.querySelectorAll("a.side-link[data-route]")];
+  const mark = () => links.forEach(a => {
+    const on = a.dataset.route === (location.hash === "#about" ? "#about" : "");
+    a.classList.toggle("on", on);
+    if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  });
+  addEventListener("hashchange", mark); mark();
+
+  document.getElementById("side-refresh").addEventListener("click", () => { document.dispatchEvent(new CustomEvent("bm:refresh")); if (location.hash === "#about") location.hash = ""; });
+  document.getElementById("side-ask").addEventListener("click", () => document.getElementById("ask-open").click());
+})();
+
+/* ---------- Optional Google sign-in (in the sidebar) ----------
+   Reading never needs an account. Signing in with Google lets the Ask AI chats be saved to
+   your account, so they follow you to every device. The Google login is swapped for a
+   30-day BibleMessage session by the account Worker (see worker/ and the README).
+   Other code can use window.bmAuth and listen for the "bm:auth-changed" event on document. */
+(() => {
+  "use strict";
+  /* The Google OAuth Web client ID. In Google Cloud Console (APIs & Services, Credentials),
+     add this site's address (for example https://YOUR-NAME.github.io) under
+     "Authorized JavaScript origins", or the Google button will refuse to load. */
+  const GOOGLE_CLIENT_ID = "112755242033-pdhj8r1qsl0bkjtp3vs0skl2rs18egqd.apps.googleusercontent.com";
+  /* The address of the account Worker (worker/account-worker.js), for example
+     "https://biblemessage-account.YOUR-NAME.workers.dev". Leave it empty to sign in
+     without saving chats: everything else still works. */
+  const ACCOUNT_URL = "https://biblemessage-account.jesusphilemon7.workers.dev";
+  const PROFILE_KEY = "biblemessage-profile-v1", TOKEN_KEY = "biblemessage-session-v1";
+  const slot = document.getElementById("side-account"), note = document.getElementById("side-note");
+  if (!slot) return;
+
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  let profile = null, session = "", gsiReady = false, gsiFailed = false, notice = "", lastSlide = 0;
+  const base = ACCOUNT_URL.replace(/\/+$/, "");
+  const announce = () => document.dispatchEvent(new CustomEvent("bm:auth-changed", { detail: profile }));
+
+  const claims = t => {
+    try {
+      let p = t.split(".")[1].replace(/-/g, "+").replace(/_/g, "/");
+      p += "=".repeat((4 - p.length % 4) % 4);
+      return JSON.parse(decodeURIComponent(atob(p).split("").map(c => "%" + c.charCodeAt(0).toString(16).padStart(2, "0")).join("")));
+    } catch (e) { return null; }
+  };
+  const sessionOk = t => { const c = t && claims(t); return !!(c && c.typ === "bm-session" && c.exp && c.exp * 1000 > Date.now() + 15000); };
+  const store = () => {
+    try {
+      if (profile) localStorage.setItem(PROFILE_KEY, JSON.stringify(profile)); else localStorage.removeItem(PROFILE_KEY);
+      if (session) localStorage.setItem(TOKEN_KEY, session); else localStorage.removeItem(TOKEN_KEY);
+    } catch (e) {}
+  };
+
+  /* Talks to the account Worker as the signed-in reader. Returns { status, data }, or null when
+     saved chats are not available (no Worker address, or not signed in with a session). */
+  async function api(path, method, body) {
+    if (!base || !session) return null;
+    const res = await fetch(base + path, {
+      method: method || "GET", mode: "cors", cache: "no-store", credentials: "omit",
+      headers: { "Accept": "application/json", "Authorization": "Bearer " + session, ...(body ? { "Content-Type": "application/json" } : {}) },
+      body: body ? JSON.stringify(body) : undefined
+    });
+    const out = { status: res.status, data: await res.json().catch(() => ({})) };
+    if (res.status === 401) signOut("Your sign-in expired. Please sign in again.");
+    return out;
+  }
+  window.bmAuth = { profile: () => profile, token: () => session, chatsEnabled: () => !!(base && session), api };
+
+  async function exchange(credential) {
+    const res = await fetch(base + "/auth/google", {
+      method: "POST", mode: "cors", cache: "no-store", credentials: "omit",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify({ idToken: credential })
+    });
+    const d = await res.json().catch(() => ({}));
+    if (!res.ok || !d.sessionToken) throw new Error(d.error || "Could not start a session.");
+    return d.sessionToken;
+  }
+
+  // Each visit pushes the 30-day expiry forward, so regular readers stay signed in.
+  async function slide() {
+    if (!base || !session || Date.now() - lastSlide < 6 * 3600 * 1000) return;
+    const c = claims(session);
+    if (!c || !c.exp || c.exp * 1000 - Date.now() > 25 * 86400 * 1000) return;
+    lastSlide = Date.now();
+    try {
+      const r = await fetch(base + "/auth/refresh", { method: "POST", mode: "cors", cache: "no-store", credentials: "omit", headers: { "Accept": "application/json", "Authorization": "Bearer " + session } });
+      const d = await r.json().catch(() => ({}));
+      if (r.ok && d.sessionToken) { session = d.sessionToken; store(); }
+    } catch (e) { /* offline: keep the current session */ }
+  }
+
+  function avatar() {
+    const a = el("span", "side-avatar");
+    const initial = ((profile.name || profile.email || "?").trim().charAt(0) || "?").toUpperCase();
+    if (profile.picture && /^https:\/\//.test(profile.picture)) {
+      const img = el("img"); img.alt = ""; img.referrerPolicy = "no-referrer"; img.src = profile.picture;
+      img.addEventListener("error", () => { img.remove(); a.textContent = initial; });
+      a.append(img);
+    } else a.textContent = initial;
+    return a;
+  }
+
+  function render() {
+    slot.replaceChildren();
+    if (profile) {
+      const who = profile.name || profile.email || "Google user";
+      const row = el("button", "side-link side-user");
+      row.type = "button"; row.title = "Signed in as " + who + " (tap to sign out)"; row.setAttribute("aria-label", row.title);
+      const text = el("span", "side-text");
+      text.append(el("span", "side-label", who), el("small", null, "Tap to sign out"));
+      row.append(avatar(), text);
+      row.addEventListener("click", confirmSignOut);
+      slot.append(row);
+      note.textContent = notice || (base ? (session ? "Your Ask AI chats are saved to your account." : "Signed in, but saved chats are unavailable right now.") : "Signed in.");
+    } else if (gsiReady) {
+      google.accounts.id.renderButton(slot, { type: "standard", theme: "filled_black", size: "large", shape: "pill", text: "signin_with", width: 208 });
+      note.textContent = notice || (base ? "Optional. Sign in to save your Ask AI chats." : "Optional. You can read everything without signing in.");
+    } else {
+      const wait = el("button", "side-link side-signin-wait", gsiFailed || !GOOGLE_CLIENT_ID ? "Sign-in unavailable" : "Loading sign-in…");
+      wait.type = "button"; wait.disabled = true;
+      slot.append(wait);
+      note.textContent = notice || (gsiFailed ? "Check your connection and reload to sign in." : "");
+    }
+  }
+
+  async function signIn(credential) {
+    const c = claims(credential);
+    if (!c || (c.aud && c.aud !== GOOGLE_CLIENT_ID) || (c.exp && c.exp * 1000 < Date.now())) return;
+    notice = "";
+    let who = c;
+    session = "";
+    if (base) {
+      note.textContent = "Signing you in…";
+      try { session = await exchange(credential); who = claims(session) || c; }
+      catch (e) { console.warn("BibleMessage: saved chats unavailable:", e.message); }
+    }
+    profile = { name: who.name || c.name || "", email: who.email || c.email || "", picture: who.picture || c.picture || "" };
+    store(); render(); announce();
+  }
+
+  function signOut(message) {
+    profile = null; session = ""; notice = typeof message === "string" ? message : "";
+    store();
+    if (gsiReady) { try { google.accounts.id.disableAutoSelect(); } catch (e) {} }
+    render(); announce();
+  }
+
+  // An in-page dialog, because some browsers block confirm().
+  function confirmSignOut() {
+    if (document.getElementById("confirm-overlay")) return;
+    const overlay = el("div", "confirm"); overlay.id = "confirm-overlay";
+    overlay.setAttribute("role", "dialog"); overlay.setAttribute("aria-modal", "true"); overlay.setAttribute("aria-labelledby", "confirm-title");
+    const card = el("div", "confirm-card");
+    const h = el("h2", null, "Sign out of BibleMessage?"); h.id = "confirm-title";
+    const actions = el("div", "confirm-actions");
+    const cancel = el("button", "ghost", "Cancel"); cancel.type = "button";
+    const yes = el("button", null, "Sign out"); yes.type = "button";
+    actions.append(cancel, yes);
+    card.append(h, el("p", null, base ? "Your saved chats stay in your account and will be here when you sign back in." : "You can keep reading. You can sign back in at any time."), actions);
+    overlay.append(card);
+    const close = () => { overlay.remove(); document.removeEventListener("keydown", onKey); const r = slot.querySelector("button"); if (r) r.focus(); };
+    const onKey = e => { if (e.key === "Escape") close(); };
+    cancel.addEventListener("click", close);
+    yes.addEventListener("click", () => { overlay.remove(); document.removeEventListener("keydown", onKey); signOut(); });
+    overlay.addEventListener("click", e => { if (e.target === overlay) close(); });
+    document.addEventListener("keydown", onKey);
+    document.body.append(overlay);
+    cancel.focus();
+  }
+
+  // Returning visitor: show them as signed in straight away.
+  try {
+    const stored = JSON.parse(localStorage.getItem(PROFILE_KEY) || "null");
+    if (stored && (stored.name || stored.email)) profile = { name: stored.name || "", email: stored.email || "", picture: stored.picture || "" };
+    const t = localStorage.getItem(TOKEN_KEY);
+    if (profile && base) {
+      if (sessionOk(t)) session = t;
+      else { profile = null; notice = "Your sign-in expired. Please sign in again."; store(); }   // 30 days passed without a visit
+    }
+  } catch (e) {}
+  render();
+  if (profile) { announce(); slide(); }
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && profile) slide(); });
+
+  if (GOOGLE_CLIENT_ID && location.protocol.startsWith("http") && navigator.onLine !== false) {
+    const s = document.createElement("script");
+    s.src = "https://accounts.google.com/gsi/client"; s.async = true; s.defer = true;
+    s.onload = () => {
+      google.accounts.id.initialize({ client_id: GOOGLE_CLIENT_ID, callback: r => { if (r && r.credential) signIn(r.credential); }, auto_select: false, cancel_on_tap_outside: true, itp_support: true });
+      gsiReady = true; render();
+    };
+    s.onerror = () => { gsiFailed = true; render(); };
+    document.head.append(s);
+  } else if (!profile) { gsiFailed = !!GOOGLE_CLIENT_ID; render(); }
+})();
+
+/* ---------- Ask AI (chats are saved to the account when signed in) ---------- */
 (() => {
   "use strict";
   /* Put the address of your BibleMessage Assistant Worker here, for example
      "https://biblemessage-assistant.YOUR-NAME.workers.dev" */
   const ASSISTANT_URL = "https://biblemessage-assistant.jesusphilemon7.workers.dev/";
+  const CONVO_KEY = "biblemessage-chat-v1";   // the chat this device last had open (signed-in readers only)
+  const LESSON_MARK = "[Lesson] ";            // how a lesson request is stored in a saved chat
 
   const $ = id => document.getElementById(id);
-  const openBtn = $("ask-open"), box = $("assist"), log = $("assist-log"), form = $("assist-form"), input = $("assist-input"), send = $("assist-send");
+  const openBtn = $("ask-open"), box = $("assist"), card = $("assist-card"), log = $("assist-log"), form = $("assist-form"), input = $("assist-input"), send = $("assist-send");
+  const newBtn = $("assist-new"), histBtn = $("assist-hist-btn"), histList = $("assist-hist");
   const history = [], lessons = new Map();
-  let busy = false, started = false, lastFocus = null;
+  let busy = false, started = false, lastFocus = null, conversationId = "", epoch = 0, restoring = Promise.resolve();
   const SUGGESTIONS = ["What is the latest passage?", "Explain the latest passage in simple words", "Give me a verse for when I feel anxious"];
   const NOT_CONNECTED = "The assistant is not connected yet. The site owner needs to add the Worker address to ASSISTANT_URL in index.html.";
   const SORRY = "Sorry, I could not answer just now. Please check your connection and try again.";
 
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const auth = () => window.bmAuth;
+  const chatsOn = () => !!(auth() && auth().chatsEnabled());
+  const newId = () => (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
+  const remember = id => { try { if (id) localStorage.setItem(CONVO_KEY, id); else localStorage.removeItem(CONVO_KEY); } catch (e) {} };
+  const recall = () => { try { return localStorage.getItem(CONVO_KEY) || ""; } catch (e) { return ""; } };
+
   // Safe formatting: plain text with paragraphs and **bold** only (no HTML is ever inserted).
   function formatted(text) {
     const frag = document.createDocumentFragment();
@@ -507,16 +816,154 @@ html{scroll-behavior:smooth}
     log.append(chips);
   }
 
+  /* ---------- saved chats ---------- */
+  function renderControls() {
+    const on = chatsOn();
+    newBtn.hidden = histBtn.hidden = !on;
+    if (!on) closeHistory();
+  }
+
+  // Draws a saved conversation into the chat window and keeps it as context for follow-up questions.
+  function showSaved(messages) {
+    log.replaceChildren(); history.length = 0;
+    messages.forEach(m => {
+      if (m.role === "user") {
+        if (m.content.startsWith(LESSON_MARK)) {
+          const rest = m.content.slice(LESSON_MARK.length), i = rest.indexOf("): ");
+          log.append(el("div", "lesson-tag", "Lesson · " + (i > 0 ? rest.slice(0, i + 1) : rest.slice(0, 60))));
+          history.push({ role: "user", content: rest });
+        } else { addBubble("me", m.content); history.push({ role: "user", content: m.content }); }
+      } else { addBubble("bot", formatted(m.content)); history.push({ role: "assistant", content: m.content }); }
+    });
+    started = true; scrollDown();
+  }
+
+  async function loadConversation(id) {
+    const mine = ++epoch;
+    conversationId = id; remember(id);
+    log.replaceChildren(); history.length = 0; lessons.clear(); started = false;
+    log.append(el("div", "lesson-tag", "Opening chat…"));
+    const r = await auth().api("/history?conversationId=" + encodeURIComponent(id));
+    if (mine !== epoch) return;
+    if (!r || r.status !== 200) { log.replaceChildren(); throw new Error("HTTP " + (r && r.status)); }
+    const messages = (r.data && r.data.history) || [];
+    if (messages.length) showSaved(messages);
+    else { log.replaceChildren(); if (!box.hidden) { started = true; showStart(); } }
+  }
+
+  // After signing in: reopen the chat this device had open, or the newest saved one.
+  function restore() {
+    const mine = ++epoch;
+    log.replaceChildren(); history.length = 0; lessons.clear(); started = false; conversationId = "";
+    restoring = (async () => {
+      try {
+        const list = await auth().api("/conversations");
+        if (mine !== epoch) return;
+        const items = (list && list.status === 200 && list.data.conversations) || [];
+        const wanted = recall(), pick = items.find(c => c.conversation_id === wanted) || items[0];
+        if (pick) await loadConversation(pick.conversation_id);
+        else { conversationId = newId(); remember(conversationId); }
+      } catch (e) {
+        console.warn("BibleMessage could not restore your saved chat:", e);
+        if (!conversationId) { conversationId = newId(); remember(conversationId); }
+      }
+      if (mine === epoch && !box.hidden && !started) { started = true; showStart(); }
+    })();
+  }
+
+  // Signing out: forget everything, so the next person on a shared device sees nothing.
+  function resetPanel() {
+    epoch++; history.length = 0; lessons.clear(); conversationId = ""; started = false; remember("");
+    restoring = Promise.resolve();
+    log.replaceChildren();
+    if (!box.hidden) { started = true; showStart(); }
+  }
+
+  function startNewChat() {
+    epoch++; history.length = 0; lessons.clear(); started = true;
+    conversationId = chatsOn() ? newId() : ""; remember(conversationId);
+    closeHistory(); showStart(); input.focus();
+  }
+
+  // Saves one question and its answer. A chat is created on its first save.
+  function saveTurn(userContent, answer) {
+    if (!chatsOn()) return;
+    if (!conversationId) { conversationId = newId(); remember(conversationId); }
+    auth().api("/history", "POST", { conversationId, messages: [{ role: "user", content: userContent }, { role: "assistant", content: answer }] })
+      .then(r => { if (r && r.status >= 400 && r.status !== 401) console.warn("BibleMessage could not save this chat:", r.data && r.data.error); })
+      .catch(e => console.warn("BibleMessage could not save this chat:", e));
+  }
+
+  const TRASH = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg>';
+  const when = v => { const d = new Date(String(v || "").replace(" ", "T") + "Z"); return isNaN(d) ? "" : d.toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }); };
+  const labelOf = t => String(t || "New chat").startsWith(LESSON_MARK) ? "Lesson · " + String(t).slice(LESSON_MARK.length).split("): ")[0] + (String(t).includes("): ") ? ")" : "") : String(t || "New chat");
+  function historyNote(text) { const n = el("p", "hist-note", text); histList.replaceChildren(el("h3", "hist-head", "Your chats"), n); }
+
+  async function renderHistory() {
+    if (!chatsOn()) { historyNote("Sign in with Google (in the menu) to save your chats and come back to them later."); return; }
+    historyNote("Loading your chats…");
+    try {
+      const r = await auth().api("/conversations");
+      if (!r) return;
+      if (r.status !== 200) throw new Error("HTTP " + r.status);
+      const items = r.data.conversations || [];
+      if (!items.length) { historyNote("No saved chats yet. Ask a question and it will appear here."); return; }
+      histList.replaceChildren(el("h3", "hist-head", "Your chats"));
+      items.forEach(item => {
+        const id = item.conversation_id;
+        const row = el("div", "hist-item" + (id === conversationId ? " active" : ""));
+        const open = el("button", "hist-open-btn"); open.type = "button";
+        open.append(el("span", "hist-title", labelOf(item.first_message).slice(0, 120)));
+        const n = Math.ceil((item.message_count || 0) / 2);
+        open.append(el("span", "hist-meta", [when(item.updated_at), n ? n + (n === 1 ? " question" : " questions") : ""].filter(Boolean).join(" · ")));
+        open.addEventListener("click", async () => {
+          closeHistory();
+          try { await loadConversation(id); } catch (e) { console.warn(e); log.replaceChildren(); addBubble("bot", "Sorry, I could not open that chat. Please try again."); }
+        });
+        const del = el("button", "hist-del"); del.type = "button"; del.innerHTML = TRASH;   // fixed, trusted icon
+        del.title = "Delete this chat"; del.setAttribute("aria-label", "Delete this chat");
+        let armed = 0;
+        del.addEventListener("click", async () => {
+          if (!armed) {   // first tap asks, second tap deletes
+            armed = setTimeout(() => { armed = 0; del.classList.remove("armed"); del.innerHTML = TRASH; }, 3000);
+            del.classList.add("armed"); del.textContent = "Delete?"; return;
+          }
+          clearTimeout(armed); del.disabled = true;
+          try {
+            const res = await auth().api("/history?conversationId=" + encodeURIComponent(id), "DELETE");
+            if (!res) return;
+            if (res.status !== 200) throw new Error("HTTP " + res.status);
+            if (id === conversationId) startNewChat();
+            card.classList.add("hist-open"); histBtn.setAttribute("aria-pressed", "true");
+            renderHistory();
+          } catch (e) { console.warn("Could not delete chat:", e); del.disabled = false; armed = 0; del.classList.remove("armed"); del.innerHTML = TRASH; }
+        });
+        row.append(open, del);
+        histList.append(row);
+      });
+    } catch (e) {
+      console.warn("BibleMessage could not load your chats:", e);
+      historyNote("Could not load your chats. Please check your connection and try again.");
+    }
+  }
+  function openHistory() { card.classList.add("hist-open"); histBtn.setAttribute("aria-pressed", "true"); renderHistory(); }
+  function closeHistory() { card.classList.remove("hist-open"); histBtn.setAttribute("aria-pressed", "false"); }
+
+  /* ---------- the panel ---------- */
   function openPanel(withWelcome) {
     lastFocus = document.activeElement;
     box.hidden = false;
     document.body.classList.add("assist-open");
     document.documentElement.style.overflow = "hidden";
-    if (!started) { started = true; if (withWelcome) showStart(); else log.replaceChildren(); }
-    if (withWelcome) setTimeout(() => input.focus(), 50);
+    restoring.then(() => {
+      if (box.hidden) return;
+      if (!started) { started = true; if (withWelcome) showStart(); }
+      if (withWelcome && !card.classList.contains("hist-open")) setTimeout(() => input.focus(), 50);
+    });
   }
   function closePanel() {
     box.hidden = true;
+    closeHistory();
     document.body.classList.remove("assist-open");
     document.documentElement.style.overflow = "";
     if (lastFocus && lastFocus.focus) lastFocus.focus();
@@ -540,18 +987,25 @@ html{scroll-behavior:smooth}
   async function ask(question) {
     question = question.trim();
     if (!question || busy) return;
-    log.querySelectorAll(".chips").forEach(c => c.remove());
-    addBubble("me", question);
-    input.value = "";
-    if (!ASSISTANT_URL) { addBubble("bot", NOT_CONNECTED); return; }
     busy = true; send.disabled = true;
-    const wait = addBubble("bot typing", "Thinking\u2026");
     try {
-      const answer = await post({ message: question });
-      history.push({ role: "user", content: question }, { role: "assistant", content: answer });
-      wait.className = "bubble bot"; wait.replaceChildren(formatted(answer));
-    } catch (e) {
-      wait.className = "bubble bot"; wait.textContent = SORRY;
+      await restoring;
+      const mine = epoch;
+      closeHistory();
+      log.querySelectorAll(".chips").forEach(c => c.remove());
+      addBubble("me", question);
+      input.value = "";
+      if (!ASSISTANT_URL) { addBubble("bot", NOT_CONNECTED); return; }
+      const wait = addBubble("bot typing", "Thinking…");
+      try {
+        const answer = await post({ message: question });
+        if (mine !== epoch) return;                         // the chat was changed while waiting
+        history.push({ role: "user", content: question }, { role: "assistant", content: answer });
+        wait.className = "bubble bot"; wait.replaceChildren(formatted(answer));
+        saveTurn(question, answer);
+      } catch (e) {
+        if (mine === epoch) { wait.className = "bubble bot"; wait.textContent = SORRY; }
+      }
     } finally {
       busy = false; send.disabled = false; scrollDown(); input.focus();
     }
@@ -562,21 +1016,29 @@ html{scroll-behavior:smooth}
   async function lesson(item) {
     openPanel(false);
     if (busy) return;
-    log.querySelectorAll(".chips").forEach(c => c.remove());
-    log.append(el("div", "lesson-tag", "Lesson \u00B7 " + item.reference + " (" + item.translation + ")"));
-    scrollDown();
-    if (lessons.has(item.id)) { addBubble("bot", formatted(lessons.get(item.id))); return; }
-    if (!ASSISTANT_URL) { addBubble("bot", NOT_CONNECTED); return; }
     busy = true; send.disabled = true;
-    const wait = addBubble("bot typing", "Reading the passage\u2026");
     try {
-      const answer = await post({ mode: "lesson", passage: { reference: item.reference, translation: item.translation, text: item.text } });
-      lessons.set(item.id, answer);
-      // Kept quietly so follow-up questions have the context. Never shown.
-      history.push({ role: "user", content: item.reference + " (" + item.translation + "): " + item.text }, { role: "assistant", content: answer });
-      wait.className = "bubble bot"; wait.replaceChildren(formatted(answer));
-    } catch (e) {
-      wait.className = "bubble bot"; wait.textContent = SORRY;
+      await restoring;
+      const mine = epoch;
+      closeHistory();
+      log.querySelectorAll(".chips").forEach(c => c.remove());
+      log.append(el("div", "lesson-tag", "Lesson · " + item.reference + " (" + item.translation + ")"));
+      scrollDown();
+      const context = item.reference + " (" + item.translation + "): " + item.text;
+      if (lessons.has(item.id)) { addBubble("bot", formatted(lessons.get(item.id))); return; }
+      if (!ASSISTANT_URL) { addBubble("bot", NOT_CONNECTED); return; }
+      const wait = addBubble("bot typing", "Reading the passage…");
+      try {
+        const answer = await post({ mode: "lesson", passage: { reference: item.reference, translation: item.translation, text: item.text } });
+        if (mine !== epoch) return;
+        lessons.set(item.id, answer);
+        // Kept quietly so follow-up questions have the context. Never shown.
+        history.push({ role: "user", content: context }, { role: "assistant", content: answer });
+        wait.className = "bubble bot"; wait.replaceChildren(formatted(answer));
+        saveTurn(LESSON_MARK + context, answer);
+      } catch (e) {
+        if (mine === epoch) { wait.className = "bubble bot"; wait.textContent = SORRY; }
+      }
     } finally {
       busy = false; send.disabled = false; scrollDown();
     }
@@ -586,8 +1048,24 @@ html{scroll-behavior:smooth}
   document.addEventListener("bm:lesson", e => lesson(e.detail));
   $("assist-close").addEventListener("click", closePanel);
   $("assist-scrim").addEventListener("click", closePanel);
+  newBtn.addEventListener("click", startNewChat);
+  histBtn.addEventListener("click", () => card.classList.contains("hist-open") ? closeHistory() : openHistory());
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !box.hidden) closePanel(); });
   form.addEventListener("submit", e => { e.preventDefault(); ask(input.value); });
+
+  // Follow the sign-in: restore saved chats when signed in, forget them when signed out.
+  let wasOn = false;
+  function sync() {
+    renderControls();
+    const on = chatsOn();
+    if (on && !wasOn) {
+      if (history.length) { conversationId = newId(); remember(conversationId); }   // a chat already in progress carries on, saved from here
+      else restore();
+    } else if (!on && wasOn) resetPanel();
+    wasOn = on;
+  }
+  document.addEventListener("bm:auth-changed", sync);
+  sync();   // the reader may already have been signed in when the page opened
 })();
 </script>
 </body>
