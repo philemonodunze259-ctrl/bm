@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-03T08:31:37Z",
+ "generated": "2026-12-03T11:24:25Z",
  "translation": "KJV",
- "count": 103,
+ "count": 106,
  "items": [
+  {
+   "id": "2026-12-03T11:00:00Z",
+   "reference": "Psalm 47:1",
+   "text": "O clap your hands, all ye people; shout unto God with the voice of triumph.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-03T11:00:00Z",
+   "translation": "KJV",
+   "n": 106
+  },
+  {
+   "id": "2026-12-03T10:00:00Z",
+   "reference": "1 John 4:10",
+   "text": "Herein is love, not that we loved God, but that he loved us, and sent his Son to be the propitiation for our sins.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-03T10:00:00Z",
+   "translation": "KJV",
+   "n": 105
+  },
+  {
+   "id": "2026-12-03T09:00:00Z",
+   "reference": "Lamentations 3:24",
+   "text": "The LORD is my portion, saith my soul; therefore will I hope in him.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-03T09:00:00Z",
+   "translation": "KJV",
+   "n": 104
+  },
   {
    "id": "2026-12-03T08:00:00Z",
    "reference": "Romans 4:7",
