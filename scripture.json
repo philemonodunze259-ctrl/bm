@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-03T02:21:58Z",
+ "generated": "2026-12-03T05:12:48Z",
  "translation": "KJV",
- "count": 97,
+ "count": 100,
  "items": [
+  {
+   "id": "2026-12-03T05:00:00Z",
+   "reference": "Mark 9:23",
+   "text": "Jesus said unto him, If thou canst believe, all things are possible to him that believeth.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-03T05:00:00Z",
+   "translation": "KJV",
+   "n": 100
+  },
+  {
+   "id": "2026-12-03T04:00:00Z",
+   "reference": "Isaiah 30:21",
+   "text": "And thine ears shall hear a word behind thee, saying, This is the way, walk ye in it, when ye turn to the right hand, and when ye turn to the left.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-03T04:00:00Z",
+   "translation": "KJV",
+   "n": 99
+  },
+  {
+   "id": "2026-12-03T03:00:00Z",
+   "reference": "Proverbs 15:1",
+   "text": "A soft answer turneth away wrath: but grievous words stir up anger.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-03T03:00:00Z",
+   "translation": "KJV",
+   "n": 98
+  },
   {
    "id": "2026-12-03T02:00:00Z",
    "reference": "Psalm 31:24",
