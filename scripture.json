@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-02T23:57:24Z",
+ "generated": "2026-12-03T02:21:58Z",
  "translation": "KJV",
- "count": 94,
+ "count": 97,
  "items": [
+  {
+   "id": "2026-12-03T02:00:00Z",
+   "reference": "Psalm 31:24",
+   "text": "Be of good courage, and he shall strengthen your heart, all ye that hope in the LORD.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-03T02:00:00Z",
+   "translation": "KJV",
+   "n": 97
+  },
+  {
+   "id": "2026-12-03T01:00:00Z",
+   "reference": "Deuteronomy 33:25",
+   "text": "Thy shoes shall be iron and brass; and as thy days, so shall thy strength be.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-03T01:00:00Z",
+   "translation": "KJV",
+   "n": 96
+  },
+  {
+   "id": "2026-12-03T00:00:00Z",
+   "reference": "Revelation 5:12",
+   "text": "Saying with a loud voice, Worthy is the Lamb that was slain to receive power, and riches, and wisdom, and strength, and honour, and glory, and blessing.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-03T00:00:00Z",
+   "translation": "KJV",
+   "n": 95
+  },
   {
    "id": "2026-12-02T23:00:00Z",
    "reference": "Jeremiah 31:3",
