@@ -905,7 +905,7 @@ html{scroll-behavior:smooth}
     try {
       const r = await auth().api("/conversations");
       if (!r) return;
-      if (r.status !== 200) throw new Error("HTTP " + r.status);
+      if (r.status !== 200) throw new Error((r.data && r.data.error) || "HTTP " + r.status);
       const items = r.data.conversations || [];
       if (!items.length) { historyNote("No saved chats yet. Ask a question and it will appear here."); return; }
       histList.replaceChildren(el("h3", "hist-head", "Your chats"));
@@ -943,7 +943,7 @@ html{scroll-behavior:smooth}
       });
     } catch (e) {
       console.warn("BibleMessage could not load your chats:", e);
-      historyNote("Could not load your chats. Please check your connection and try again.");
+      historyNote("Could not load your chats" + (e && e.message ? " (" + e.message + ")" : "") + ". Please check your connection and try again.");
     }
   }
   function openHistory() { card.classList.add("hist-open"); histBtn.setAttribute("aria-pressed", "true"); renderHistory(); }
