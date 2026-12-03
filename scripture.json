@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-03T11:24:25Z",
+ "generated": "2026-12-03T14:14:14Z",
  "translation": "KJV",
- "count": 106,
+ "count": 109,
  "items": [
+  {
+   "id": "2026-12-03T14:00:00Z",
+   "reference": "Proverbs 16:3",
+   "text": "Commit thy works unto the LORD, and thy thoughts shall be established.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-03T14:00:00Z",
+   "translation": "KJV",
+   "n": 109
+  },
+  {
+   "id": "2026-12-03T13:00:00Z",
+   "reference": "Deuteronomy 31:8",
+   "text": "And the LORD, he it is that doth go before thee; he will be with thee, he will not fail thee, neither forsake thee: fear not, neither be dismayed.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-03T13:00:00Z",
+   "translation": "KJV",
+   "n": 108
+  },
+  {
+   "id": "2026-12-03T12:00:00Z",
+   "reference": "Titus 2:11",
+   "text": "For the grace of God that bringeth salvation hath appeared to all men,",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-03T12:00:00Z",
+   "translation": "KJV",
+   "n": 107
+  },
   {
    "id": "2026-12-03T11:00:00Z",
    "reference": "Psalm 47:1",
