@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-03T21:57:26Z",
+ "generated": "2026-12-03T23:49:20Z",
  "translation": "KJV",
- "count": 116,
+ "count": 118,
  "items": [
+  {
+   "id": "2026-12-03T23:00:00Z",
+   "reference": "Zechariah 4:6",
+   "text": "Then he answered and spake unto me, saying, This is the word of the LORD unto Zerubbabel, saying, Not by might, nor by power, but by my spirit, saith the LORD of hosts.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-03T23:00:00Z",
+   "translation": "KJV",
+   "n": 118
+  },
+  {
+   "id": "2026-12-03T22:00:00Z",
+   "reference": "Psalm 99:5",
+   "text": "Exalt ye the LORD our God, and worship at his footstool; for he is holy.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-03T22:00:00Z",
+   "translation": "KJV",
+   "n": 117
+  },
   {
    "id": "2026-12-03T21:00:00Z",
    "reference": "1 John 4:7",
