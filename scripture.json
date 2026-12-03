@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-03T14:14:14Z",
+ "generated": "2026-12-03T17:03:18Z",
  "translation": "KJV",
- "count": 109,
+ "count": 112,
  "items": [
+  {
+   "id": "2026-12-03T17:00:00Z",
+   "reference": "Isaiah 12:4",
+   "text": "And in that day shall ye say, Praise the LORD, call upon his name, declare his doings among the people, make mention that his name is exalted.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-03T17:00:00Z",
+   "translation": "KJV",
+   "n": 112
+  },
+  {
+   "id": "2026-12-03T16:00:00Z",
+   "reference": "Galatians 3:26",
+   "text": "For ye are all the children of God by faith in Christ Jesus.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-03T16:00:00Z",
+   "translation": "KJV",
+   "n": 111
+  },
+  {
+   "id": "2026-12-03T15:00:00Z",
+   "reference": "Psalm 73:24",
+   "text": "Thou shalt guide me with thy counsel, and afterward receive me to glory.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-03T15:00:00Z",
+   "translation": "KJV",
+   "n": 110
+  },
   {
    "id": "2026-12-03T14:00:00Z",
    "reference": "Proverbs 16:3",
