@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-03T17:03:18Z",
+ "generated": "2026-12-03T19:05:36Z",
  "translation": "KJV",
- "count": 112,
+ "count": 114,
  "items": [
+  {
+   "id": "2026-12-03T19:00:00Z",
+   "reference": "Daniel 9:9",
+   "text": "To the Lord our God belong mercies and forgivenesses, though we have rebelled against him;",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-03T19:00:00Z",
+   "translation": "KJV",
+   "n": 114
+  },
+  {
+   "id": "2026-12-03T18:00:00Z",
+   "reference": "Luke 1:78-79",
+   "text": "Through the tender mercy of our God; whereby the dayspring from on high hath visited us, To give light to them that sit in darkness and in the shadow of death, to guide our feet into the way of peace.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-03T18:00:00Z",
+   "translation": "KJV",
+   "n": 113
+  },
   {
    "id": "2026-12-03T17:00:00Z",
    "reference": "Isaiah 12:4",
