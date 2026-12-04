@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-04T22:57:19Z",
+ "generated": "2026-12-04T23:56:58Z",
  "translation": "KJV",
- "count": 119,
+ "count": 120,
  "items": [
+  {
+   "id": "2026-12-04T23:00:00Z",
+   "reference": "Proverbs 11:2",
+   "text": "When pride cometh, then cometh shame: but with the lowly is wisdom.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-04T23:00:00Z",
+   "translation": "KJV",
+   "n": 120
+  },
   {
    "id": "2026-12-04T22:00:00Z",
    "reference": "Mark 6:50",
