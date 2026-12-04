@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-04T11:01:47Z",
+ "generated": "2026-12-04T12:08:49Z",
  "translation": "KJV",
- "count": 108,
+ "count": 109,
  "items": [
+  {
+   "id": "2026-12-04T12:00:00Z",
+   "reference": "Luke 1:78-79",
+   "text": "Through the tender mercy of our God; whereby the dayspring from on high hath visited us, To give light to them that sit in darkness and in the shadow of death, to guide our feet into the way of peace.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-04T12:00:00Z",
+   "translation": "KJV",
+   "n": 109
+  },
   {
    "id": "2026-12-04T11:00:00Z",
    "reference": "Isaiah 51:7",
