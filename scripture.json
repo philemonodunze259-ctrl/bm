@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-04T14:23:37Z",
+ "generated": "2026-12-04T16:06:23Z",
  "translation": "KJV",
- "count": 111,
+ "count": 113,
  "items": [
+  {
+   "id": "2026-12-04T16:00:00Z",
+   "reference": "John 15:11",
+   "text": "These things have I spoken unto you, that my joy might remain in you, and that your joy might be full.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-04T16:00:00Z",
+   "translation": "KJV",
+   "n": 113
+  },
+  {
+   "id": "2026-12-04T15:00:00Z",
+   "reference": "Psalm 7:17",
+   "text": "I will praise the LORD according to his righteousness: and will sing praise to the name of the LORD most high.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-04T15:00:00Z",
+   "translation": "KJV",
+   "n": 112
+  },
   {
    "id": "2026-12-04T14:00:00Z",
    "reference": "Hebrews 11:3",
