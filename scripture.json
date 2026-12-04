@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-04T21:55:05Z",
+ "generated": "2026-12-04T22:57:19Z",
  "translation": "KJV",
- "count": 118,
+ "count": 119,
  "items": [
+  {
+   "id": "2026-12-04T22:00:00Z",
+   "reference": "Mark 6:50",
+   "text": "For they all saw him, and were troubled. And immediately he talked with them, and saith unto them, Be of good cheer: it is I; be not afraid.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-04T22:00:00Z",
+   "translation": "KJV",
+   "n": 119
+  },
   {
    "id": "2026-12-04T21:00:00Z",
    "reference": "Isaiah 33:2",
