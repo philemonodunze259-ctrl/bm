@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-04T06:04:09Z",
+ "generated": "2026-12-04T07:28:36Z",
  "translation": "KJV",
- "count": 125,
+ "count": 126,
  "items": [
+  {
+   "id": "2026-12-04T07:00:00Z",
+   "reference": "2 Corinthians 4:17",
+   "text": "For our light affliction, which is but for a moment, worketh for us a far more exceeding and eternal weight of glory;",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-04T07:00:00Z",
+   "translation": "KJV",
+   "n": 126
+  },
   {
    "id": "2026-12-04T06:00:00Z",
    "reference": "Isaiah 9:6",
