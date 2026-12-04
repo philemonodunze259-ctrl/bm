@@ -1336,7 +1336,8 @@ html{scroll-behavior:smooth}
     const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 40000);
     try {
       const res = await fetch(ASSISTANT_URL, {
-        method: "POST", headers: { "Content-Type": "application/json" },
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Authorization": "Bearer " + auth().token() },
         body: JSON.stringify({ ...payload, history: history.slice(-8), sessionToken: auth().token() }), signal: ctl.signal
       });
       const json = await res.json().catch(() => ({}));
