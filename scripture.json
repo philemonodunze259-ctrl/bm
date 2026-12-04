@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-04T12:08:49Z",
+ "generated": "2026-12-04T14:23:37Z",
  "translation": "KJV",
- "count": 109,
+ "count": 111,
  "items": [
+  {
+   "id": "2026-12-04T14:00:00Z",
+   "reference": "Hebrews 11:3",
+   "text": "Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-04T14:00:00Z",
+   "translation": "KJV",
+   "n": 111
+  },
+  {
+   "id": "2026-12-04T13:00:00Z",
+   "reference": "Proverbs 16:9",
+   "text": "A man’s heart deviseth his way: but the LORD directeth his steps.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-04T13:00:00Z",
+   "translation": "KJV",
+   "n": 110
+  },
   {
    "id": "2026-12-04T12:00:00Z",
    "reference": "Luke 1:78-79",
