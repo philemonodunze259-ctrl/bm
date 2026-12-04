@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-04T09:13:44Z",
+ "generated": "2026-12-04T11:01:47Z",
  "translation": "KJV",
- "count": 106,
+ "count": 108,
  "items": [
+  {
+   "id": "2026-12-04T11:00:00Z",
+   "reference": "Isaiah 51:7",
+   "text": "Hearken unto me, ye that know righteousness, the people in whose heart is my law; fear ye not the reproach of men, neither be ye afraid of their revilings.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-04T11:00:00Z",
+   "translation": "KJV",
+   "n": 108
+  },
+  {
+   "id": "2026-12-04T10:00:00Z",
+   "reference": "1 Chronicles 16:11",
+   "text": "Seek the LORD and his strength, seek his face continually.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-04T10:00:00Z",
+   "translation": "KJV",
+   "n": 107
+  },
   {
    "id": "2026-12-04T09:00:00Z",
    "reference": "Psalm 66:1-2",
