@@ -67,7 +67,7 @@ Scripture is quoted from the King James Version, public domain in the United Sta
 
 `index.html` has a left sidebar (always open on screens wider than 900px, a slide-in drawer with a menu button on phones). It links to Passages and About, and has Refresh, Ask AI and RSS tools. The **Account** section holds the Google sign-in button.
 
-Reading never needs an account. When a reader signs in with Google, their **Ask AI chats are saved to their account** and follow them to every device. Signed in, the Ask AI window gains a **New chat** button and a **Your chats** list (open or delete any chat). Signing out clears the window on that device.
+Reading never needs an account, but **Ask AI is for signed-in readers only**. A visitor who opens Ask AI without signing in sees a Google sign-in prompt instead of the chat. Signed-in readers' **chats are saved to their account** and follow them to every device, and only they can see them. Signed in, the Ask AI window gains a **New chat** button and a **Your chats** list (open or delete any chat). Signing out clears the window on that device.
 
 ### Set it up (one time)
 
@@ -94,10 +94,29 @@ In Google Cloud Console (APIs & Services, Credentials), the OAuth client must li
 
 ## Ask AI assistant Worker
 
-`assistant-worker/` holds the Worker behind the Ask AI window (the typed questions and the magnifier lessons). It needs a free Gemini API key from Google AI Studio.
+`assistant-worker/worker.js` is the Worker behind the Ask AI window. It answers with Cloudflare Workers AI, using the passages in `feeds/scripture.xml` as its main source. Only signed-in readers can use it.
 
-1. Set `SITE_ORIGIN` (and optionally `SCRIPTURE_URL`) in `assistant-worker/wrangler.toml`.
-2. From that folder: `npx wrangler deploy`, then `npx wrangler secret put GEMINI_API_KEY`.
-3. Put the Worker address in `ASSISTANT_URL` in `index.html`.
+In the Cloudflare dashboard, on the Worker:
 
-Keep the Gemini key only as a Worker secret, never in `index.html`. This is separate from the account Worker in `worker/`, which stores saved chats.
+1. **Bindings:** add Workers AI with the variable name `AI`.
+2. **Variables:** `SITE_ORIGIN` (your site, no trailing slash) and, if the site lives at a sub-path, `SITE_PATH` (for example `/bm-main`). Optional: `FEED_URLS`, `AI_MODEL`.
+3. **Secret (optional, recommended):** `SESSION_SECRET`, the **same value** as on the account Worker. With it, the Worker answers 401 to anyone without a valid sign-in session, so nobody can use it (or your AI quota) by calling it directly. Without it, the assistant works as before and only the website asks readers to sign in. The Worker's status page shows `signInRequired` true or false.
+
+Then put the Worker address in `ASSISTANT_URL` in `index.html`. Opening the Worker address in a browser shows a small "online" status page (that check stays public).
+
+This is separate from the account Worker in `worker/`, which verifies Google sign-in and stores saved chats.
+
+## Notifications (push Worker)
+
+The sidebar's **Notifications** button subscribes the device with one tap. Each new passage arrives as a notification that opens that exact post (`#post=<id>`). Signed-in readers also get **Notification history**, backed up to their account.
+
+1. Cloudflare → Workers → create a Worker named `biblemessage-push` and paste `push-worker/worker.js`.
+2. Bindings: D1 database `DB` (the same `biblemessage` database as the account Worker).
+3. Variables: `SITE_ORIGIN` = `https://philemonodunze259-ctrl.github.io`, `SITE_PATH` = `/bm`, `VAPID_PUBLIC_KEY`.
+4. Secrets: `VAPID_PRIVATE_JWK`, `VAPID_SUBJECT` (e.g. `mailto:you@example.com`), `SESSION_SECRET` (the **same value** as the account and assistant Workers).
+5. Triggers → Cron: `*/10 * * * *`.
+6. VAPID keys: open `push-worker/generate-vapid.html` in a browser, or reuse your DailyPulse keys.
+7. If the Worker's address differs from `https://biblemessage-push.jesusphilemon7.workers.dev`, change `PUSH_URL` in `index.html`.
+8. Deploy the Worker **before** publishing the site. Visit the Worker's address to see a status page; tables are created automatically. The first cron run sends the latest passage once.
+
+On iPhone, add BibleMessage to the Home Screen first (Safari requires it for push).

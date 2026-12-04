@@ -43,6 +43,10 @@ a{color:inherit}
 /* masthead */
 .top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:1rem;padding:.7rem 0;width:calc(100% - 2*var(--gutter));max-width:calc(70rem - 2*var(--gutter));margin:0 auto}
 .top-left{justify-self:start}
+.top-right{justify-self:end}
+.side-toggle.top-bell{display:inline-flex;align-items:center;justify-content:center}.side-toggle.top-bell[hidden]{display:none}
+.side-toggle.top-bell[aria-pressed="true"]{background:#000;color:#fff;border-color:#000}.top-bell[aria-pressed="true"] svg{fill:currentColor}
+.side-toggle.top-bell:disabled{opacity:1}
 .brand{justify-self:center}
 .logo{display:block;width:9rem;max-width:100%;height:auto;color:var(--ink)}
 button,.btn{font:inherit;font-weight:700;color:#fff;background:#000;border:0;padding:.6rem 1.4rem;cursor:pointer;border-radius:999px;min-height:2.75rem;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
@@ -201,7 +205,25 @@ html{scroll-behavior:smooth}
 .confirm-actions .ghost{background:#fff;color:#000;border:1px solid #cfcfcf}
 .confirm-actions .ghost:hover{background:#f2f2f2}
 
-@media print{.skip,#next-hint,.sidebar,.side-toggle,.side-backdrop{display:none}body{padding-left:0}}
+/* a notification or history tap: the post it points to is outlined for a moment */
+.story.flash{outline:3px solid #000;outline-offset:4px;animation:bm-flash 3s ease forwards}
+@keyframes bm-flash{0%,65%{outline-color:#000}100%{outline-color:transparent}}
+@media (prefers-reduced-motion:reduce){.story.flash{animation:none}}
+.toast{position:fixed;left:50%;bottom:calc(1.25rem + env(safe-area-inset-bottom));transform:translate(-50%,20px);z-index:90;max-width:min(28rem,calc(100% - 2rem));padding:.75rem 1.25rem;border-radius:999px;background:#000;color:#fff;font-weight:700;font-size:.95rem;line-height:1.35;text-align:center;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.side-link[disabled]{opacity:.55;cursor:default}
+.side-link[disabled]:hover{background:transparent;color:#333}
+.side-link[aria-pressed="true"] .side-text small{color:#000}
+.sheet-card{max-width:30rem;display:flex;flex-direction:column;max-height:min(85vh,44rem);padding:1.25rem 1.25rem 1rem}
+.sheet-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:.5rem}
+.sheet-head h2{margin:0}
+.notif-list{flex:1;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:.5rem;padding:.25rem}
+.notif-item{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:.15rem;width:100%;min-height:0;padding:.7rem .9rem;border:1px solid var(--line);border-radius:16px;background:#fff;color:#000;text-align:left;font-weight:400}
+.notif-item:hover{background:#f2f2f2;color:#000}
+.n-title{font-weight:800}
+.n-body{color:#333;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.n-meta{color:var(--soft);font-size:.8rem;font-weight:600}
+@media print{.skip,#next-hint,.sidebar,.side-toggle,.top-bell,.side-backdrop{display:none}body{padding-left:0}}
 
 [hidden]{display:none!important}
 </style>
@@ -218,6 +240,8 @@ html{scroll-behavior:smooth}
   <div class="side-title">Tools</div>
   <button type="button" class="side-link" id="side-refresh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.3-4.5"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.3 4.5"/><path d="M20 20v-4h-4"/></svg><span>Refresh</span></button>
   <button type="button" class="side-link" id="side-ask"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Ask AI</span></button>
+  <button type="button" class="side-link" id="side-notify" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg><span class="side-text"><span class="side-label">Notifications</span><small id="side-notify-state">Checking…</small></span></button>
+  <button type="button" class="side-link" id="side-notif-hist" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3 6h.01M3 12h.01M3 18h.01"/></svg><span>Notification history</span></button>
   <div class="side-title">Account</div>
   <div id="side-account" class="side-account" aria-label="Sign in"></div>
   <p class="side-note" id="side-note"></p>
@@ -226,6 +250,8 @@ html{scroll-behavior:smooth}
 <header class="top">
   <div class="top-left"><button type="button" id="side-toggle" class="side-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button></div>
   <a class="brand" href="./" aria-label="BibleMessage home"><svg class="logo" viewBox="107.5 317.5 1614.2 229.2" role="img" aria-label="BibleMessage"><path fill="currentColor" fill-rule="evenodd" d="M270.5,388.8 270.0,389.5 270.0,496.0 271.0,497.0 308.2,497.0 309.0,496.2 309.0,389.2 308.0,388.5ZM544.5,388.2 532.2,393.5 524.0,399.2 517.5,405.5 512.0,413.2 509.0,418.8 506.0,427.2 504.0,440.0 505.0,453.8 509.0,467.0 514.5,476.5 520.5,483.5 531.0,491.2 543.8,496.8 553.2,498.8 568.2,499.5 582.0,497.8 593.2,494.0 600.0,490.5 608.2,484.0 613.5,478.2 617.2,472.0 589.5,459.2 588.0,459.2 585.2,463.0 581.5,466.5 575.5,469.5 570.0,470.8 562.8,470.8 558.0,469.8 552.0,467.0 547.0,462.8 544.0,458.8 542.0,454.2 542.0,452.8 544.2,451.8 620.0,451.8 621.0,450.5 621.0,437.2 619.8,428.8 616.5,418.8 610.5,408.0 603.5,400.2 597.0,395.2 587.8,390.2 577.8,387.2 566.2,385.8 554.8,386.2ZM542.0,428.8 545.5,421.8 548.2,418.8 552.0,416.0 559.5,413.2 566.2,413.0 571.0,414.0 577.0,417.2 581.8,422.5 584.5,429.2 583.0,430.5 543.0,430.5 542.2,430.0ZM1330.5,388.2 1298.0,388.2 1297.2,388.8 1297.0,399.0 1296.0,399.5 1288.8,392.0 1280.2,387.2 1270.8,385.2 1263.2,385.2 1256.5,386.2 1248.0,389.0 1241.0,393.0 1233.0,400.0 1227.8,406.5 1223.8,414.5 1220.0,426.8 1219.0,434.0 1219.0,444.2 1219.8,450.2 1223.0,462.0 1227.2,470.8 1231.8,477.0 1239.8,484.2 1247.8,488.8 1256.0,491.5 1263.0,492.5 1270.2,492.5 1280.0,490.5 1288.0,486.5 1295.0,480.5 1296.0,480.2 1296.5,480.8 1296.5,492.5 1295.0,499.2 1292.8,503.8 1290.8,506.2 1287.5,509.0 1284.2,510.8 1276.2,512.8 1270.8,512.8 1265.0,511.8 1257.0,508.0 1252.8,504.0 1249.5,499.5 1248.5,499.5 1223.0,512.0 1222.8,513.8 1227.5,522.5 1233.5,528.5 1238.8,532.2 1248.0,536.8 1259.2,539.8 1269.2,540.8 1278.0,540.8 1287.2,539.8 1299.0,536.5 1308.2,532.0 1315.2,526.8 1322.2,518.5 1328.2,506.2 1330.2,497.5 1331.2,488.0 1331.2,389.5ZM1273.2,415.8 1280.2,416.0 1284.0,417.2 1289.2,420.5 1292.8,424.5 1295.2,429.0 1297.2,437.5 1297.2,441.5 1296.2,447.0 1295.0,450.2 1291.5,455.5 1286.0,460.0 1277.8,462.5 1273.5,462.5 1269.0,461.5 1263.2,458.5 1259.8,455.0 1257.2,451.2 1255.8,447.8 1254.5,441.5 1254.5,436.8 1255.8,430.5 1259.2,423.8 1262.2,420.5 1265.5,418.2 1269.5,416.5ZM1378.2,387.2 1368.2,391.2 1358.0,398.0 1349.8,407.0 1343.8,417.5 1340.8,426.5 1339.2,436.5 1339.8,451.2 1341.2,458.8 1343.2,464.8 1348.8,475.0 1353.0,480.5 1357.8,485.2 1365.0,490.5 1373.2,494.5 1379.2,496.5 1388.5,498.2 1401.8,498.5 1411.5,497.2 1422.5,493.8 1428.2,490.8 1435.5,485.5 1443.5,476.5 1445.8,472.8 1445.8,471.8 1419.8,458.8 1418.5,458.8 1415.2,463.5 1412.5,466.0 1406.0,469.5 1398.8,470.8 1390.2,469.8 1383.0,466.0 1379.0,462.0 1376.0,456.8 1375.0,451.8 1376.0,451.0 1448.5,450.8 1449.2,449.5 1448.8,432.5 1447.0,423.5 1444.0,415.0 1439.2,406.2 1430.8,397.0 1425.2,393.0 1417.8,389.0 1408.5,386.2 1399.2,385.0 1388.5,385.2ZM1375.2,427.8 1377.8,421.5 1383.2,415.5 1389.8,412.2 1398.8,411.8 1405.5,414.0 1411.8,419.5 1414.2,423.8 1415.5,428.8 1414.5,429.5 1376.0,429.5ZM1124.8,396.5 1120.5,400.8 1117.2,405.2 1114.2,411.8 1114.5,413.5 1127.0,419.0 1139.0,423.5 1140.5,423.5 1144.5,417.5 1150.2,413.5 1157.5,411.8 1165.8,412.2 1170.5,414.0 1174.5,417.5 1177.0,423.2 1177.0,428.0 1175.8,429.0 1157.8,429.2 1139.8,431.5 1125.2,436.5 1118.5,441.2 1113.0,447.8 1110.0,454.5 1108.8,460.8 1108.8,468.0 1110.2,475.8 1112.8,481.8 1115.8,486.2 1121.0,491.2 1127.5,495.0 1134.2,497.2 1142.5,498.5 1154.8,497.8 1163.0,495.5 1170.2,491.5 1177.0,485.2 1178.0,485.8 1178.2,495.0 1179.2,495.8 1210.2,495.8 1211.0,495.0 1211.0,424.0 1208.8,412.2 1206.0,406.0 1202.2,400.5 1195.8,394.5 1187.8,389.8 1176.0,386.2 1166.2,385.0 1156.5,385.2 1143.5,387.2 1133.5,391.0ZM1177.2,451.0 1177.2,458.8 1176.2,462.2 1173.2,467.0 1167.0,471.8 1160.5,473.5 1152.5,473.2 1147.2,471.0 1144.5,468.2 1143.5,466.2 1143.0,461.2 1143.8,458.5 1145.5,455.5 1150.0,452.2 1155.0,450.8 1161.2,450.0 1176.2,450.0ZM1038.2,387.8 1032.8,389.8 1025.0,394.2 1019.5,399.2 1016.2,403.8 1013.0,411.5 1012.0,418.2 1012.0,424.0 1014.0,432.8 1017.8,439.5 1024.2,445.2 1029.8,448.2 1036.5,450.8 1065.0,458.2 1069.2,461.5 1070.0,463.5 1069.5,467.0 1067.2,469.8 1063.5,471.8 1060.0,472.5 1053.8,472.5 1049.5,471.8 1040.8,468.2 1035.8,464.5 1030.2,459.0 1029.0,458.8 1008.0,475.0 1007.8,476.5 1010.8,480.8 1019.2,488.5 1029.0,493.8 1037.5,496.5 1050.5,498.5 1060.0,498.5 1071.0,497.5 1078.5,495.5 1086.8,491.8 1090.8,489.0 1095.5,484.8 1100.0,478.5 1102.5,473.0 1104.0,465.8 1104.0,457.5 1102.2,449.8 1100.5,446.2 1096.8,441.2 1093.2,438.0 1089.0,435.2 1077.0,430.2 1051.0,424.0 1048.5,422.8 1046.8,421.0 1045.8,418.8 1045.8,416.8 1047.0,414.2 1050.5,411.8 1056.2,410.8 1062.2,411.0 1068.0,412.5 1071.8,414.2 1076.0,417.2 1081.0,422.2 1082.2,422.2 1101.2,405.8 1102.0,404.5 1096.8,398.0 1092.0,394.5 1083.8,390.0 1076.8,387.5 1064.0,385.2 1054.0,385.0 1044.5,386.2ZM946.0,386.0 936.8,388.5 930.2,391.5 924.2,395.5 918.5,401.5 915.5,406.5 913.0,414.0 912.5,424.5 913.8,430.5 916.2,436.2 921.0,442.2 925.8,445.8 937.0,450.8 960.5,456.5 966.2,458.5 970.2,461.8 970.8,463.0 970.5,466.8 967.5,470.2 964.5,471.8 958.2,472.8 952.2,472.2 946.0,470.5 942.2,468.8 937.8,465.8 930.8,458.8 929.5,458.8 911.5,472.5 908.5,475.2 908.5,476.5 912.8,482.2 919.8,488.2 927.0,492.5 934.8,495.5 943.2,497.5 952.5,498.5 964.8,498.2 975.5,496.5 981.5,494.5 988.0,491.2 993.0,487.5 998.5,481.8 1001.8,475.8 1003.8,469.5 1004.5,460.5 1003.2,452.0 1000.5,445.8 995.5,439.5 990.8,436.0 979.5,431.0 951.8,424.0 949.0,422.5 946.8,420.0 946.2,418.5 946.5,416.0 949.0,413.0 953.0,411.2 956.5,410.8 963.0,411.0 971.8,414.0 976.2,417.0 981.2,421.8 982.5,422.0 1002.0,405.0 1002.0,404.0 999.8,400.8 992.2,394.2 980.2,388.2 972.2,386.2 961.0,385.0 954.2,385.0ZM834.5,387.5 823.8,392.0 815.5,397.5 808.0,405.0 801.0,416.8 797.2,427.8 795.8,438.2 796.2,450.5 799.2,463.2 804.5,474.0 808.8,480.0 818.8,488.8 823.5,491.8 830.2,494.8 838.8,497.2 847.8,498.5 858.5,498.5 865.8,497.8 877.2,494.8 885.2,491.0 893.5,484.8 900.2,477.0 902.8,473.0 902.8,471.5 876.8,458.8 875.5,458.8 870.0,465.8 864.5,469.0 856.8,470.8 852.2,470.8 847.0,469.8 841.2,467.0 836.8,463.0 832.5,456.2 831.5,452.0 832.5,451.0 905.5,450.8 906.2,449.8 906.5,443.8 906.0,431.5 904.2,423.0 901.5,415.5 895.8,405.5 890.5,399.5 884.2,394.2 874.5,389.0 865.5,386.2 856.2,385.0 846.0,385.2ZM831.8,427.8 835.0,420.5 840.5,415.0 847.8,412.0 855.0,411.8 860.5,413.0 865.0,415.8 870.0,421.5 872.2,428.8 871.2,429.5 832.5,429.5ZM457.8,348.2 457.0,349.0 456.8,495.8 457.8,497.0 494.2,497.0 495.0,496.2 495.2,473.8 495.0,349.0 494.2,348.2ZM325.5,348.5 325.0,356.2 325.2,496.5 326.0,497.0 362.2,496.8 362.8,496.0 362.8,484.8 363.2,484.2 369.8,491.0 374.8,494.5 382.2,497.8 390.8,499.5 399.0,499.8 407.0,498.8 416.5,495.8 425.0,491.0 433.5,483.2 440.2,473.2 444.2,463.8 446.5,453.8 447.2,439.0 446.0,429.2 442.0,416.5 436.8,407.2 432.8,402.0 428.5,397.8 422.5,393.2 412.2,388.2 401.2,385.8 389.8,386.0 379.0,389.0 371.8,393.2 364.2,400.8 363.8,400.2 363.5,348.8 362.8,348.2ZM382.2,418.0 388.5,418.0 392.5,419.0 399.2,422.8 402.5,426.2 405.8,431.8 407.0,435.0 408.0,440.5 408.0,445.5 407.0,450.2 402.8,458.8 398.8,462.8 394.2,465.5 386.0,467.5 379.2,466.8 375.8,465.5 371.8,463.0 368.0,459.2 365.0,454.5 362.8,446.8 363.0,437.2 364.8,431.5 367.0,427.5 371.2,422.8 373.8,421.0 377.5,419.2ZM631.2,344.8 631.0,495.0 631.5,496.2 661.0,496.5 666.2,496.2 666.8,495.8 667.0,412.5 667.5,412.0 669.2,414.5 699.8,495.2 717.2,495.5 718.2,495.0 749.8,414.2 751.2,412.0 752.0,413.2 752.0,495.8 756.8,496.5 786.5,496.5 787.5,495.8 787.8,345.5 787.0,344.5 747.0,344.5 746.0,345.2 711.0,434.0 709.8,435.5 708.5,434.2 672.8,345.2 671.8,344.5ZM114.2,343.8 113.5,345.0 113.8,496.8 114.8,497.2 205.2,497.2 211.8,496.8 223.2,494.8 232.5,491.8 240.2,487.8 247.0,482.8 253.5,475.0 255.8,470.8 257.8,465.0 258.8,459.2 258.8,449.2 256.5,440.0 254.5,435.8 250.8,430.2 243.2,423.2 235.8,419.2 223.8,415.8 224.5,414.8 231.2,412.8 234.8,411.0 241.0,406.5 246.2,400.0 249.5,392.2 250.5,384.0 249.8,375.8 247.5,368.8 244.5,363.2 241.5,359.2 236.0,354.2 227.8,349.5 217.2,346.0 206.2,344.0 200.0,343.5ZM157.2,435.8 158.2,434.8 193.8,434.5 203.0,436.5 207.2,439.0 211.0,444.0 212.2,449.8 211.2,455.2 209.2,458.8 205.8,462.0 203.0,463.5 196.5,465.2 158.2,465.5 157.2,464.5ZM157.2,376.5 158.2,375.8 191.5,375.8 197.2,377.2 201.0,379.5 204.8,384.8 205.5,387.8 205.5,392.0 204.8,394.2 202.5,398.0 200.0,400.5 194.0,403.2 189.2,404.0 158.0,403.8 157.2,402.8ZM287.5,340.2 283.5,341.0 278.8,343.0 273.2,347.5 271.0,350.8 269.2,355.2 268.8,358.2 269.0,363.8 272.0,371.0 276.8,375.8 283.5,379.0 287.2,379.8 292.2,379.8 300.0,377.2 303.8,374.8 306.8,371.8 310.0,365.5 311.0,359.0 309.5,352.5 307.2,348.5 304.5,345.5 300.5,342.8 296.2,341.0ZM1715.2,330.5 1714.0,328.0 1710.5,324.8 1707.2,323.5 1701.5,323.5 1624.2,349.0 1554.5,373.2 1487.8,397.5 1482.8,400.5 1481.0,403.0 1480.2,405.2 1480.8,410.0 1482.0,412.2 1486.0,415.2 1533.0,432.8 1538.0,433.0 1631.8,377.0 1672.2,354.2 1675.0,353.8 1676.2,355.2 1676.2,356.8 1674.8,358.8 1649.8,377.8 1566.2,445.5 1563.2,448.5 1562.0,452.5 1558.2,498.8 1558.5,506.8 1560.8,507.0 1562.5,506.0 1600.0,472.5 1601.2,472.2 1649.0,506.8 1654.2,508.2 1658.8,507.8 1661.5,506.2 1663.5,504.2 1665.8,499.2 1682.0,444.8 1715.8,336.5Z"/></svg></a>
+  <div class="top-right"><button type="button" id="top-notify" class="side-toggle top-bell" aria-pressed="false" aria-label="Turn on notifications" title="Turn on notifications" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></button></div>
+  
 </header>
 
 <main>
@@ -364,6 +390,7 @@ html{scroll-behavior:smooth}
   function card(item, number) {
     const d = new Date(item.date);
     const row = el("article", "story");
+    row.dataset.id = item.id;                       // lets a notification or history entry find this post
     const meta = el("div", "meta");
     meta.append(el("span", "no", "No. " + (item.n != null ? item.n : number)));
     const t = el("time");
@@ -396,6 +423,42 @@ html{scroll-behavior:smooth}
     status.textContent = data.items.length ? "Page " + (page + 1) + " of " + pageCount() + "." : "No passages yet.";
   }
 
+  /* ---------- open one exact post: #post=<id> (from a notification or the history list) ---------- */
+  let pendingPost = "", networked = false, toastTimer;
+  function toast(msg) {
+    let t = $("toast");
+    if (!t) { t = el("div", "toast"); t.id = "toast"; t.setAttribute("role", "status"); document.body.append(t); }
+    t.textContent = msg; t.classList.add("show");
+    clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("show"), 3800);
+  }
+  window.bmToast = toast;
+  const postHash = () => { const m = /^#post=(.+)$/.exec(location.hash); try { return m ? decodeURIComponent(m[1]) : ""; } catch (e) { return ""; } };
+  const findCard = id => [...feed.querySelectorAll(".story")].find(n => n.dataset.id === id);
+  function openPost(id) {
+    const idx = data.items.findIndex(x => x.id === id);
+    if (idx < 0) return false;
+    const want = Math.floor(idx / PAGE_SIZE);
+    if (want !== page || !findCard(id)) { page = want; render(); saveState({ page }); }
+    const node = findCard(id);
+    if (!node) return false;
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    node.scrollIntoView({ block: "center", behavior: calm ? "auto" : "smooth" });
+    node.classList.remove("flash"); void node.offsetWidth; node.classList.add("flash");
+    setTimeout(() => node.classList.remove("flash"), 3200);
+    return true;
+  }
+  // Opens the post as soon as the passages are in. Once the live list has loaded (final) and the
+  // post is not there, it was posted too long ago to be on the page any more.
+  function settlePost(final) {
+    if (!pendingPost) return;
+    const found = openPost(pendingPost);
+    if (!found && !final) return;
+    pendingPost = "";
+    if (/^#post=/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search);   // so the same link works again
+    if (!found) toast("That passage is no longer on the page.");
+  }
+  addEventListener("hashchange", () => { const id = postHash(); if (id) { pendingPost = id; settlePost(networked); } });
+
   /* ---------- load from the site, quietly refresh in the background ---------- */
   function showError() {
     feed.replaceChildren();
@@ -424,10 +487,12 @@ html{scroll-behavior:smooth}
         const y = window.scrollY;                               // keep the reader's place when new passages arrive
         data = next;
         render();
-        if (y > 0) requestAnimationFrame(() => window.scrollTo({ top: y, behavior: "instant" }));
+        if (y > 0 && !pendingPost) requestAnimationFrame(() => window.scrollTo({ top: y, behavior: "instant" }));
       }
+      networked = true; settlePost(true);
       writeCache();
     } catch (e) {
+      networked = true; settlePost(true);
       if (hasCards()) status.textContent = "You are offline. Showing saved passages.";
       else showError();
     } finally {
@@ -530,11 +595,13 @@ html{scroll-behavior:smooth}
   /* ---------- start: show saved passages at once, restore the place, then update ---------- */
   const saved = readState(), cached = readJson(CACHE_KEY);
   page = Math.max(0, parseInt(saved.page, 10) || 0);
+  pendingPost = postHash();                                  // opened from a notification?
   if (Array.isArray(cached.items) && cached.items.length) {
     data = { items: filtered(cached.items), translation: cached.translation || "" };
     if (data.items.length) {
       render();
-      if (saved.scrollY > 0) requestAnimationFrame(() => window.scrollTo({ top: saved.scrollY, behavior: "instant" }));
+      if (saved.scrollY > 0 && !pendingPost) requestAnimationFrame(() => window.scrollTo({ top: saved.scrollY, behavior: "instant" }));
+      settlePost(false);
     }
   }
   load();
@@ -768,6 +835,253 @@ html{scroll-behavior:smooth}
     s.onerror = () => { gsiFailed = true; render(); document.dispatchEvent(new CustomEvent("bm:gsi")); };
     document.head.append(s);
   } else if (!profile) { gsiFailed = !!GOOGLE_CLIENT_ID; render(); }
+})();
+
+/* ---------- Notifications (Web Push) ----------
+   One tap on the sidebar's Notifications button asks the browser for permission and
+   subscribes this device. Each new passage then arrives as a notification that opens the
+   exact post. When the reader is signed in, the device is linked to their account, and every
+   notification is also backed up there ("Notification history"). */
+(() => {
+  "use strict";
+  /* The address of the push Worker (push-worker/worker.js). */
+  const PUSH_URL = "https://biblemessage-push.jesusphilemon7.workers.dev";
+  const WANT_KEY = "biblemessage-push-v1";   // remembers that this reader turned notifications on
+  const SYNC_EVERY = 24 * 3600 * 1000;       // re-confirm the subscription with the Worker once a day
+
+  const $ = id => document.getElementById(id);
+  const top = $("top-notify"), btn = $("side-notify"), stateEl = $("side-notify-state"), histBtn = $("side-notif-hist");
+  if (!btn || !stateEl || !PUSH_URL) return;
+  btn.hidden = false; if (top) top.hidden = false;
+
+  const base = PUSH_URL.replace(/\/+$/, "");
+  const auth = () => window.bmAuth;
+  const token = () => (auth() && auth().token()) || "";
+  const toast = m => { if (window.bmToast) window.bmToast(m); };
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const iosBrowser = /iPad|iPhone|iPod/.test(navigator.userAgent) && !navigator.standalone && !window.matchMedia("(display-mode: standalone)").matches;
+  const supported = "serviceWorker" in navigator && "PushManager" in window && "Notification" in window && location.protocol.startsWith("http");
+  let sub = null, busy = false, linkedFor = "", wasIn = false;
+
+  const readWant = () => { try { return JSON.parse(localStorage.getItem(WANT_KEY)) || {}; } catch (e) { return {}; } };
+  const writeWant = v => { try { if (v) localStorage.setItem(WANT_KEY, JSON.stringify(v)); else localStorage.removeItem(WANT_KEY); } catch (e) {} };
+
+  /* talks to the push Worker; sends the sign-in session when there is one */
+  async function call(path, method, body, mustBeSignedIn) {
+    const headers = { "Accept": "application/json" };
+    if (body) headers["Content-Type"] = "application/json";
+    if (token()) headers["Authorization"] = "Bearer " + token();
+    const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 15000);
+    try {
+      const res = await fetch(base + path, { method: method || "GET", mode: "cors", cache: "no-store", credentials: "omit", headers, body: body ? JSON.stringify(body) : undefined, signal: ctl.signal });
+      const data = await res.json().catch(() => ({}));
+      if (res.status === 401 && mustBeSignedIn && auth()) auth().signOut("Your sign-in expired. Please sign in again.");
+      if (!res.ok) throw new Error(data.error || "HTTP " + res.status);
+      return data;
+    } finally { clearTimeout(to); }
+  }
+
+  const getReg = () => Promise.race([
+    navigator.serviceWorker.ready,
+    new Promise((_, no) => setTimeout(() => no(new Error("The app is still starting. Please try again in a moment.")), 8000))
+  ]);
+  const toBytes = b64 => { const p = b64.replace(/-/g, "+").replace(/_/g, "/") + "=".repeat((4 - b64.length % 4) % 4); return Uint8Array.from(atob(p), c => c.charCodeAt(0)); };
+  const sameKey = (s, key) => { try { const a = new Uint8Array(s.options.applicationServerKey), b = toBytes(key); return a.length === b.length && a.every((v, i) => v === b[i]); } catch (e) { return true; } };
+
+  /* ---------- the button ---------- */
+  function render() {
+    const signedIn = !!token();
+    let text, off = false;
+    if (!supported) { text = iosBrowser ? "On iPhone, first add BibleMessage to your Home Screen" : "Not available on this browser"; off = true; }
+    else if (busy) text = "Working…";
+    else if (Notification.permission === "denied") { text = "Blocked. Allow notifications in your browser settings"; off = true; }
+    else if (sub) text = signedIn ? "On. Backed up to your account" : "On. Sign in to back them up";
+    else text = "Tap to turn on";
+    stateEl.textContent = text;
+    btn.disabled = off || busy;
+    btn.setAttribute("aria-pressed", String(!!sub));
+    btn.title = sub ? "Notifications are on (tap to turn off)" : "Turn on notifications";
+    histBtn.hidden = !signedIn;
+    if (top) { top.disabled = btn.disabled; top.setAttribute("aria-pressed", String(!!sub)); const l = sub ? "Notifications are on (tap to turn off)" : off ? text : "Turn on notifications"; top.title = l; top.setAttribute("aria-label", l); }
+  }
+
+  async function refreshState() {
+    sub = null;
+    if (supported && Notification.permission === "granted") {
+      try { sub = await (await getReg()).pushManager.getSubscription(); } catch (e) {}
+    }
+    render();
+  }
+
+  const friendly = e => {
+    if (e && e.name === "NotAllowedError") return "Notifications were blocked.";
+    if (e && (e.name === "AbortError" || /push service/i.test(e.message || ""))) return "Your browser could not reach its notification service. Please try again.";
+    if (e && e.name === "TypeError") return "Could not reach the notification service. Please check your connection.";
+    return (e && e.message) ? e.message : "Something went wrong. Please try again.";
+  };
+
+  /* ---------- turn on: one tap does everything ---------- */
+  async function subscribeNow(reg) {
+    const { publicKey } = await call("/vapid-public-key");
+    let s = await reg.pushManager.getSubscription();
+    if (s && !sameKey(s, publicKey)) { await s.unsubscribe(); s = null; }   // made with an old key
+    if (!s) s = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: toBytes(publicKey) });
+    const out = await call("/subscribe", "POST", { subscription: s.toJSON() });   // also links the device when signed in
+    if (out.linked) linkedFor = s.endpoint;
+    writeWant({ on: true, syncedAt: Date.now() });
+    return s;
+  }
+
+  async function turnOn() {
+    if (busy || !supported) return;
+    busy = true; render();
+    try {
+      // Asked first, straight from the tap, because browsers only allow the prompt then.
+      const perm = Notification.permission === "granted" ? "granted" : await Notification.requestPermission();
+      if (perm !== "granted") { toast("Notifications were not allowed."); return; }
+      sub = await subscribeNow(await getReg());
+      toast(token() ? "Notifications are on and backed up to your account." : "Notifications are on.");
+    } catch (e) {
+      console.warn("BibleMessage notifications:", e);
+      toast(friendly(e));
+    } finally { busy = false; render(); }
+  }
+
+  async function turnOff() {
+    if (busy || !sub) return;
+    if (!(await confirmBox("Turn off notifications?", "You will stop getting a notification for each new passage. You can turn them back on at any time.", "Turn off"))) return;
+    busy = true; render();
+    try {
+      const endpoint = sub.endpoint;
+      try { await call("/unsubscribe", "POST", { endpoint }); } catch (e) { console.warn(e); }
+      await sub.unsubscribe();
+      sub = null; linkedFor = ""; writeWant(null);
+      toast("Notifications are off.");
+    } catch (e) { toast(friendly(e)); }
+    finally { busy = false; render(); }
+  }
+
+  /* ---------- keep the account link right ---------- */
+  async function onAuth() {
+    const signedIn = !!token();
+    try {
+      if (signedIn && !wasIn) {
+        wasIn = true;
+        if (sub && linkedFor !== sub.endpoint) { await call("/link", "POST", { endpoint: sub.endpoint }, true); linkedFor = sub.endpoint; }
+      } else if (!signedIn && wasIn) {
+        wasIn = false; closeSheet();
+        const had = linkedFor; linkedFor = "";
+        if (sub || had) await call("/unlink", "POST", { endpoint: (sub && sub.endpoint) || had });   // the next person on this device is not linked
+      }
+    } catch (e) { console.warn("BibleMessage account link:", e); }
+    render();
+  }
+
+  // Quietly keeps things working: restores a subscription the browser dropped, and re-confirms it once a day.
+  async function keepAlive() {
+    const want = readWant();
+    if (!supported || !want.on || Notification.permission !== "granted") return;
+    try {
+      const reg = await getReg();
+      if (!sub) { sub = await subscribeNow(reg); render(); }
+      else if (Date.now() - (want.syncedAt || 0) > SYNC_EVERY) {
+        const out = await call("/subscribe", "POST", { subscription: sub.toJSON() });
+        if (out.linked) linkedFor = sub.endpoint;
+        writeWant({ on: true, syncedAt: Date.now() });
+      }
+    } catch (e) { console.warn("BibleMessage notifications keep-alive:", e); }
+  }
+
+  /* ---------- small dialog (same look as the sign-out one) ---------- */
+  function confirmBox(title, text, yesLabel) {
+    return new Promise(done => {
+      const overlay = el("div", "confirm");
+      overlay.setAttribute("role", "dialog"); overlay.setAttribute("aria-modal", "true"); overlay.setAttribute("aria-label", title);
+      const card = el("div", "confirm-card");
+      const actions = el("div", "confirm-actions");
+      const no = el("button", "ghost", "Cancel"), yes = el("button", null, yesLabel);
+      no.type = yes.type = "button";
+      actions.append(no, yes); card.append(el("h2", null, title), el("p", null, text), actions); overlay.append(card);
+      const end = v => { overlay.remove(); document.removeEventListener("keydown", onKey); (top && top.offsetParent ? top : btn).focus(); done(v); };
+      const onKey = e => { if (e.key === "Escape") end(false); };
+      no.addEventListener("click", () => end(false)); yes.addEventListener("click", () => end(true));
+      overlay.addEventListener("click", e => { if (e.target === overlay) end(false); });
+      document.addEventListener("keydown", onKey);
+      document.body.append(overlay); no.focus();
+    });
+  }
+
+  /* ---------- notification history (backed up to the account) ---------- */
+  const when = ms => { const d = new Date(Number(ms)); return isNaN(d) ? "" : d.toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }); };
+  function closeSheet() { const s = $("notif-sheet"); if (s) s.dispatchEvent(new Event("bm-close")); }
+
+  async function openSheet() {
+    if ($("notif-sheet")) return;
+    const overlay = el("div", "confirm"); overlay.id = "notif-sheet";
+    overlay.setAttribute("role", "dialog"); overlay.setAttribute("aria-modal", "true"); overlay.setAttribute("aria-labelledby", "notif-title");
+    const card = el("div", "confirm-card sheet-card");
+    const head = el("div", "sheet-head");
+    const h = el("h2", null, "Notification history"); h.id = "notif-title";
+    const close = el("button", "ghost", "Close"); close.type = "button";
+    head.append(h, close);
+    const list = el("div", "notif-list");
+    const foot = el("div", "confirm-actions");
+    const clear = el("button", "ghost", "Clear all"); clear.type = "button"; clear.hidden = true;
+    foot.append(clear);
+    card.append(head, list, foot); overlay.append(card);
+    const end = () => { overlay.remove(); document.removeEventListener("keydown", onKey); histBtn.focus(); };
+    const onKey = e => { if (e.key === "Escape") end(); };
+    close.addEventListener("click", end); overlay.addEventListener("bm-close", end);
+    overlay.addEventListener("click", e => { if (e.target === overlay) end(); });
+    document.addEventListener("keydown", onKey);
+    document.body.append(overlay); close.focus();
+
+    const note = text => { list.replaceChildren(el("p", "hist-note", text)); clear.hidden = true; };
+    async function load() {
+      note("Loading…");
+      try {
+        const out = await call("/notifications", "GET", null, true);
+        const items = out.notifications || [];
+        if (!items.length) { note("Nothing here yet. Each new passage you are notified about is saved here while you are signed in."); return; }
+        list.replaceChildren();
+        items.forEach(n => {
+          const row = el("button", "notif-item"); row.type = "button";
+          row.append(el("span", "n-title", n.title || "BibleMessage"), el("span", "n-body", n.body || ""), el("span", "n-meta", when(n.created_at)));
+          row.addEventListener("click", () => {
+            end();
+            const drawer = $("side-backdrop"); if (drawer) drawer.click();      // close the menu on a phone
+            location.hash = "#post=" + encodeURIComponent(n.post_id);            // opens that exact post
+          });
+          list.append(row);
+        });
+        clear.hidden = false;
+      } catch (e) {
+        if (!$("notif-sheet")) return;
+        note("Could not load your notifications" + (e && e.message ? " (" + e.message + ")" : "") + ".");
+      }
+    }
+    let armed = 0;
+    clear.addEventListener("click", async () => {
+      if (!armed) { clear.textContent = "Tap again to clear all"; armed = setTimeout(() => { armed = 0; clear.textContent = "Clear all"; }, 3000); return; }
+      clearTimeout(armed); armed = 0; clear.textContent = "Clear all";
+      try { await call("/notifications", "DELETE", null, true); await load(); } catch (e) { toast(friendly(e)); }
+    });
+    load();
+  }
+
+  /* ---------- wire it up ---------- */
+  const tap = () => { if (sub) turnOff(); else turnOn(); };
+  btn.addEventListener("click", tap); if (top) top.addEventListener("click", tap);
+  histBtn.addEventListener("click", openSheet);
+  document.addEventListener("bm:auth-changed", () => { render(); onAuth(); });
+  // A tap on a notification while the app is already open: jump to that post.
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.addEventListener("message", e => {
+      if (e.data && e.data.type === "bm-open" && /^#post=/.test(e.data.hash || "")) location.hash = e.data.hash;
+    });
+  }
+  render();
+  refreshState().then(() => { onAuth(); keepAlive(); });
 })();
 
 /* ---------- Ask AI (chats are saved to the account when signed in) ---------- */
@@ -1022,8 +1336,8 @@ html{scroll-behavior:smooth}
     const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 40000);
     try {
       const res = await fetch(ASSISTANT_URL, {
-        method: "POST", headers: { "Content-Type": "application/json", "Authorization": "Bearer " + auth().token() },
-        body: JSON.stringify({ ...payload, history: history.slice(-8) }), signal: ctl.signal
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...payload, history: history.slice(-8), sessionToken: auth().token() }), signal: ctl.signal
       });
       const json = await res.json().catch(() => ({}));
       if (res.status === 401) { auth().signOut("Your sign-in expired. Please sign in again."); throw new Error("signed out"); }

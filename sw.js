@@ -1,5 +1,5 @@
 /* BibleMessage service worker: opens instantly, and keeps the last headlines for offline reading. */
-const SHELL = "biblemessage-shell-v6";
+const SHELL = "biblemessage-shell-v7";
 const FILES = ["./", "index.html", "logo.svg", "logo-white.svg", "favicon.svg", "plane.svg", "manifest.webmanifest", "icons/biblemessage-192.png"];
 
 self.addEventListener("install", e => {
@@ -21,5 +21,44 @@ self.addEventListener("fetch", e => {
     const hit = await cache.match(req);  // everything else: cached copy, refreshed in the background
     const net = fetch(req).then(res => { if (res.ok) cache.put(req, res.clone()); return res; }).catch(() => hit);
     return hit || net;
+  })());
+});
+
+/* ---------- push notifications ----------
+   The Worker sends { title, body, url, tag }. The url is the exact post (#post=<id>),
+   so tapping the notification opens that passage. */
+self.addEventListener("push", e => {
+  let d = {};
+  try { d = e.data ? e.data.json() : {}; }
+  catch (err) { d = { body: e.data ? e.data.text() : "" }; }
+  e.waitUntil(self.registration.showNotification(d.title || "BibleMessage", {
+    body: d.body || "",
+    icon: "icons/biblemessage-192.png",
+    badge: "icons/biblemessage-192.png",
+    tag: d.tag || undefined,
+    timestamp: d.timestamp || Date.now(),
+    data: { url: d.url || "", postId: d.postId || "" }
+  }));
+});
+
+self.addEventListener("notificationclick", e => {
+  e.notification.close();
+  const scope = self.registration.scope;
+  let target = scope;
+  try {
+    const u = new URL((e.notification.data && e.notification.data.url) || scope, scope);
+    if (u.origin === new URL(scope).origin) target = u.href;      // only ever open this site
+  } catch (err) {}
+  e.waitUntil((async () => {
+    const wins = await self.clients.matchAll({ type: "window", includeUncontrolled: true });
+    const open = wins.find(c => new URL(c.url).origin === new URL(scope).origin);
+    if (open) {
+      try { await open.focus(); } catch (err) {}
+      const hash = new URL(target).hash;
+      open.postMessage({ type: "bm-open", hash });               // the page jumps to the post
+      if (open.navigate) { try { await open.navigate(target); } catch (err) {} }
+      return;
+    }
+    return self.clients.openWindow(target);
   })());
 });
