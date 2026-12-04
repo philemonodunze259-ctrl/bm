@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-04T04:19:39Z",
+ "generated": "2026-12-04T06:04:09Z",
  "translation": "KJV",
- "count": 123,
+ "count": 125,
  "items": [
+  {
+   "id": "2026-12-04T06:00:00Z",
+   "reference": "Isaiah 9:6",
+   "text": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-04T06:00:00Z",
+   "translation": "KJV",
+   "n": 125
+  },
+  {
+   "id": "2026-12-04T05:00:00Z",
+   "reference": "Romans 14:17",
+   "text": "For the kingdom of God is not meat and drink; but righteousness, and peace, and joy in the Holy Ghost.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-04T05:00:00Z",
+   "translation": "KJV",
+   "n": 124
+  },
   {
    "id": "2026-12-04T04:00:00Z",
    "reference": "Colossians 3:15",
