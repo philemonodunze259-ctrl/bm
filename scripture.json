@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-04T02:17:47Z",
+ "generated": "2026-12-04T04:19:39Z",
  "translation": "KJV",
- "count": 121,
+ "count": 123,
  "items": [
+  {
+   "id": "2026-12-04T04:00:00Z",
+   "reference": "Colossians 3:15",
+   "text": "And let the peace of God rule in your hearts, to the which also ye are called in one body; and be ye thankful.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-04T04:00:00Z",
+   "translation": "KJV",
+   "n": 123
+  },
+  {
+   "id": "2026-12-04T03:00:00Z",
+   "reference": "Hebrews 11:3",
+   "text": "Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-04T03:00:00Z",
+   "translation": "KJV",
+   "n": 122
+  },
   {
    "id": "2026-12-04T02:00:00Z",
    "reference": "Psalm 86:11",
