@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-04T18:02:04Z",
+ "generated": "2026-12-04T19:11:58Z",
  "translation": "KJV",
- "count": 115,
+ "count": 116,
  "items": [
+  {
+   "id": "2026-12-04T19:00:00Z",
+   "reference": "Romans 5:8",
+   "text": "But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-04T19:00:00Z",
+   "translation": "KJV",
+   "n": 116
+  },
   {
    "id": "2026-12-04T18:00:00Z",
    "reference": "Malachi 3:1",
