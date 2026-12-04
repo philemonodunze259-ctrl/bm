@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-04T19:11:58Z",
+ "generated": "2026-12-04T20:55:03Z",
  "translation": "KJV",
- "count": 116,
+ "count": 117,
  "items": [
+  {
+   "id": "2026-12-04T20:00:00Z",
+   "reference": "Psalm 113:3",
+   "text": "From the rising of the sun unto the going down of the same the LORD’S name is to be praised.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-04T20:00:00Z",
+   "translation": "KJV",
+   "n": 117
+  },
   {
    "id": "2026-12-04T19:00:00Z",
    "reference": "Romans 5:8",
