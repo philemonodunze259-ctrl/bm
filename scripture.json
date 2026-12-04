@@ -1,8 +1,248 @@
 {
- "generated": "2026-12-02T11:17:17Z",
+ "generated": "2026-12-04T09:13:44Z",
  "translation": "KJV",
- "count": 82,
+ "count": 106,
  "items": [
+  {
+   "id": "2026-12-04T09:00:00Z",
+   "reference": "Psalm 66:1-2",
+   "text": "Make a joyful noise unto God, all ye lands: Sing forth the honour of his name: make his praise glorious.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-04T09:00:00Z",
+   "translation": "KJV",
+   "n": 106
+  },
+  {
+   "id": "2026-12-04T08:00:00Z",
+   "reference": "1 John 3:18",
+   "text": "My little children, let us not love in word, neither in tongue; but in deed and in truth.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-04T08:00:00Z",
+   "translation": "KJV",
+   "n": 105
+  },
+  {
+   "id": "2026-12-04T07:00:00Z",
+   "reference": "Romans 15:4",
+   "text": "For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-04T07:00:00Z",
+   "translation": "KJV",
+   "n": 104
+  },
+  {
+   "id": "2026-12-04T06:00:00Z",
+   "reference": "Luke 1:30-33",
+   "text": "And the angel said unto her, Fear not, Mary: for thou hast found favour with God. And, behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS. He shall be great, and shall be called the Son of the Highest: and the Lord God shall give unto him the throne of his father David: And he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-04T06:00:00Z",
+   "translation": "KJV",
+   "n": 103
+  },
+  {
+   "id": "2026-12-04T05:00:00Z",
+   "reference": "Zephaniah 3:17",
+   "text": "The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-04T05:00:00Z",
+   "translation": "KJV",
+   "n": 102
+  },
+  {
+   "id": "2026-12-04T04:00:00Z",
+   "reference": "Colossians 3:15",
+   "text": "And let the peace of God rule in your hearts, to the which also ye are called in one body; and be ye thankful.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-04T04:00:00Z",
+   "translation": "KJV",
+   "n": 101
+  },
+  {
+   "id": "2026-12-04T03:00:00Z",
+   "reference": "Hebrews 12:2",
+   "text": "Looking unto Jesus the author and finisher of our faith; who for the joy that was set before him endured the cross, despising the shame, and is set down at the right hand of the throne of God.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-04T03:00:00Z",
+   "translation": "KJV",
+   "n": 100
+  },
+  {
+   "id": "2026-12-04T02:00:00Z",
+   "reference": "Psalm 37:5",
+   "text": "Commit thy way unto the LORD; trust also in him; and he shall bring it to pass.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-04T02:00:00Z",
+   "translation": "KJV",
+   "n": 99
+  },
+  {
+   "id": "2026-12-04T01:00:00Z",
+   "reference": "Proverbs 1:7",
+   "text": "The fear of the LORD is the beginning of knowledge: but fools despise wisdom and instruction.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-04T01:00:00Z",
+   "translation": "KJV",
+   "n": 98
+  },
+  {
+   "id": "2026-12-04T00:00:00Z",
+   "reference": "Romans 8:31",
+   "text": "What shall we then say to these things? If God be for us, who can be against us?",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-04T00:00:00Z",
+   "translation": "KJV",
+   "n": 97
+  },
+  {
+   "id": "2026-12-03T23:00:00Z",
+   "reference": "2 Corinthians 12:9",
+   "text": "And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-03T23:00:00Z",
+   "translation": "KJV",
+   "n": 96
+  },
+  {
+   "id": "2026-12-03T22:00:00Z",
+   "reference": "Psalm 147:1",
+   "text": "Praise ye the LORD: for it is good to sing praises unto our God; for it is pleasant; and praise is comely.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-03T22:00:00Z",
+   "translation": "KJV",
+   "n": 95
+  },
+  {
+   "id": "2026-12-03T21:00:00Z",
+   "reference": "1 John 4:19",
+   "text": "We love him, because he first loved us.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-03T21:00:00Z",
+   "translation": "KJV",
+   "n": 94
+  },
+  {
+   "id": "2026-12-03T20:00:00Z",
+   "reference": "Micah 7:7",
+   "text": "Therefore I will look unto the LORD; I will wait for the God of my salvation: my God will hear me.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-03T20:00:00Z",
+   "translation": "KJV",
+   "n": 93
+  },
+  {
+   "id": "2026-12-03T19:00:00Z",
+   "reference": "2 Corinthians 5:17",
+   "text": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-03T19:00:00Z",
+   "translation": "KJV",
+   "n": 92
+  },
+  {
+   "id": "2026-12-03T18:00:00Z",
+   "reference": "Jeremiah 33:14",
+   "text": "Behold, the days come, saith the LORD, that I will perform that good thing which I have promised unto the house of Israel and to the house of Judah.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-03T18:00:00Z",
+   "translation": "KJV",
+   "n": 91
+  },
+  {
+   "id": "2026-12-03T17:00:00Z",
+   "reference": "1 Chronicles 16:34",
+   "text": "O give thanks unto the LORD; for he is good; for his mercy endureth for ever.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-03T17:00:00Z",
+   "translation": "KJV",
+   "n": 90
+  },
+  {
+   "id": "2026-12-03T16:00:00Z",
+   "reference": "John 11:40",
+   "text": "Jesus saith unto her, Said I not unto thee, that, if thou wouldest believe, thou shouldest see the glory of God?",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-03T16:00:00Z",
+   "translation": "KJV",
+   "n": 89
+  },
+  {
+   "id": "2026-12-03T15:00:00Z",
+   "reference": "Psalm 86:11",
+   "text": "Teach me thy way, O LORD; I will walk in thy truth: unite my heart to fear thy name.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-03T15:00:00Z",
+   "translation": "KJV",
+   "n": 88
+  },
+  {
+   "id": "2026-12-03T14:00:00Z",
+   "reference": "Proverbs 21:23",
+   "text": "Whoso keepeth his mouth and his tongue keepeth his soul from troubles.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-03T14:00:00Z",
+   "translation": "KJV",
+   "n": 87
+  },
+  {
+   "id": "2026-12-03T13:00:00Z",
+   "reference": "Deuteronomy 31:8",
+   "text": "And the LORD, he it is that doth go before thee; he will be with thee, he will not fail thee, neither forsake thee: fear not, neither be dismayed.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-03T13:00:00Z",
+   "translation": "KJV",
+   "n": 86
+  },
+  {
+   "id": "2026-12-03T12:00:00Z",
+   "reference": "Isaiah 9:6",
+   "text": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-03T12:00:00Z",
+   "translation": "KJV",
+   "n": 85
+  },
+  {
+   "id": "2026-12-03T11:00:00Z",
+   "reference": "Psalm 8:1",
+   "text": "O LORD our Lord, how excellent is thy name in all the earth! who hast set thy glory above the heavens.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-03T11:00:00Z",
+   "translation": "KJV",
+   "n": 84
+  },
+  {
+   "id": "2026-12-03T10:00:00Z",
+   "reference": "John 15:12",
+   "text": "This is my commandment, That ye love one another, as I have loved you.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-03T10:00:00Z",
+   "translation": "KJV",
+   "n": 83
+  },
   {
    "id": "2026-12-02T11:00:00Z",
    "reference": "Hebrews 10:23",
