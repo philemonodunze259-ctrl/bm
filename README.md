@@ -108,15 +108,10 @@ This is separate from the account Worker in `worker/`, which verifies Google sig
 
 ## Notifications (push Worker)
 
-The sidebar's **Notifications** button subscribes the device with one tap. Each new passage arrives as a notification that opens that exact post (`#post=<id>`). Signed-in readers also get **Notification history**, backed up to their account.
+The bell in the header (and the sidebar's Notifications item) subscribes the device with one tap. A cron job checks `feeds/scripture.xml` every 10 minutes; each new passage is sent as a notification whose link is `#post=<id>`, so tapping it opens that exact post. Signed-in readers have their device tied to their account, and **Notification history** lists what was sent.
 
-1. Cloudflare → Workers → create a Worker named `biblemessage-push` and paste `push-worker/worker.js`.
-2. Bindings: D1 database `DB` (the same `biblemessage` database as the account Worker).
-3. Variables: `SITE_ORIGIN` = `https://philemonodunze259-ctrl.github.io`, `SITE_PATH` = `/bm`, `VAPID_PUBLIC_KEY`.
-4. Secrets: `VAPID_PRIVATE_JWK`, `VAPID_SUBJECT` (e.g. `mailto:you@example.com`), `SESSION_SECRET` (the **same value** as the account and assistant Workers).
-5. Triggers → Cron: `*/10 * * * *`.
-6. VAPID keys: open `push-worker/generate-vapid.html` in a browser, or reuse your DailyPulse keys.
-7. If the Worker's address differs from `https://biblemessage-push.jesusphilemon7.workers.dev`, change `PUSH_URL` in `index.html`.
-8. Deploy the Worker **before** publishing the site. Visit the Worker's address to see a status page; tables are created automatically. The first cron run sends the latest passage once.
-
-On iPhone, add BibleMessage to the Home Screen first (Safari requires it for push).
+Worker `biblemessage-push` (`push-worker/worker.js`):
+- Binding: D1 `DB`. Cron: `*/10 * * * *`.
+- Variables: `SITE_ORIGIN`, `SITE_PATH` = `/bm`, `NEWS_FEED_URL` = `https://philemonodunze259-ctrl.github.io/bm/feeds/scripture.xml`, `VAPID_PUBLIC_KEY`.
+- Secrets: `VAPID_PRIVATE_JWK`, `VAPID_SUBJECT` = `mailto:odunzephilemon0@gmail.com`. Optional: `PUSH_ADMIN_TOKEN` to protect `/send`.
+- Check `/feed-check` and `/diagnostics` on the Worker's address.
