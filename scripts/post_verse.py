@@ -327,7 +327,7 @@ def make_rss(items, label):
         when = format_datetime(parse_time(x["date"]))
         out.append("<item><title>{}</title><link>{}</link><guid isPermaLink=\"false\">{}</guid>"
                    "<pubDate>{}</pubDate><category>{}</category><description>{}</description></item>".format(
-                       html.escape(x["reference"] + " (" + x["translation"] + ")"), html.escape(base),
+                       html.escape(x["reference"] + " (" + x["translation"] + ")"), html.escape(base + "#post=" + quote(x["id"], safe="")),
                        html.escape(x["id"]), when, html.escape(item_label(x)), html.escape(x["text"])))
     out.append("</channel></rss>")
     return "\n".join(out) + "\n"
