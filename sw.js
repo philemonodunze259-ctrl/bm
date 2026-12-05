@@ -1,6 +1,6 @@
 /* BibleMessage service worker: opens instantly, and keeps the last headlines for offline reading. */
-const SHELL = "biblemessage-shell-v7";
-const FILES = ["./", "index.html", "logo.svg", "logo-white.svg", "favicon.svg", "plane.svg", "manifest.webmanifest", "icons/biblemessage-192.png"];
+const SHELL = "biblemessage-shell-v8";
+const FILES = ["./", "index.html", "logo.svg", "logo-white.svg", "favicon.svg", "plane.svg", "manifest.webmanifest", "icons/biblemessage-192.png", "icons/notification-badge.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(SHELL).then(c => Promise.all(FILES.map(f => c.add(f).catch(() => {})))).then(() => self.skipWaiting()));
@@ -34,7 +34,7 @@ self.addEventListener("push", e => {
   e.waitUntil(self.registration.showNotification(d.title || "BibleMessage", {
     body: d.body || "",
     icon: "icons/biblemessage-192.png",
-    badge: "icons/biblemessage-192.png",
+    badge: "icons/notification-badge.png",
     tag: d.tag || undefined,
     timestamp: d.timestamp || Date.now(),
     data: { url: d.url || "", postId: d.postId || "" }
