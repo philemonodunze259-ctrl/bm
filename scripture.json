@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-05T15:49:39Z",
+ "generated": "2026-12-05T16:53:46Z",
  "translation": "KJV",
- "count": 136,
+ "count": 137,
  "items": [
+  {
+   "id": "2026-12-05T16:00:00Z",
+   "reference": "Isaiah 25:9",
+   "text": "And it shall be said in that day, Lo, this is our God; we have waited for him, and he will save us: this is the LORD; we have waited for him, we will be glad and rejoice in his salvation.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-05T16:00:00Z",
+   "translation": "KJV",
+   "n": 137
+  },
   {
    "id": "2026-12-05T15:00:00Z",
    "reference": "Jeremiah 31:34",
