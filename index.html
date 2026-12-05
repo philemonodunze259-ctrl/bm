@@ -99,10 +99,11 @@ html{scroll-behavior:smooth}
 .ask-fab:hover{background:#f5f5f5}
 .ask-fab svg{width:1.9rem;height:1.9rem;display:block}
 .assist-open .ask-fab{display:none}
+.assist.kb .assist-card{height:100%;border-radius:0}
 .assist{position:fixed;inset:0;z-index:50;display:flex;align-items:flex-end;justify-content:flex-end;padding:0}
 .assist[hidden]{display:none}
 .assist-scrim{position:absolute;inset:0;background:rgba(0,0,0,.35)}
-.assist-card{position:relative;display:flex;flex-direction:column;width:100%;height:min(85vh,44rem);background:#fff;border-radius:24px 24px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.25);overflow:hidden}
+.assist-card{position:relative;display:flex;flex-direction:column;width:100%;height:min(calc(var(--vvh,100vh)*.85),44rem);background:#fff;border-radius:24px 24px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.25);overflow:hidden}
 .assist-head{display:flex;align-items:center;gap:.6rem;padding:.9rem 1rem .8rem 1.25rem;border-bottom:1px solid var(--line)}
 .assist-head svg{width:1.5rem;height:1.5rem;flex:none;color:#333}
 .assist-head h2{margin:0;font-size:1.1rem;font-weight:800;flex:1}
@@ -117,9 +118,10 @@ html{scroll-behavior:smooth}
 .chips button{background:#fff;color:#000;border:1px solid #cfcfcf;font-weight:600;font-size:.9rem;padding:.5rem 1rem;min-height:2.5rem;text-align:left}
 .chips button:hover{background:#f2f2f2}
 .assist-form{display:flex;gap:.6rem;padding:.75rem 1rem calc(.75rem + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#fff}
-.assist-form input{flex:1;min-width:0;font:inherit;font-size:16px;border:1px solid #cfcfcf;border-radius:999px;padding:.7rem 1.1rem;background:#fff;color:#000}
-.assist-form input:focus{outline:2px solid #000;outline-offset:1px}
-.assist-form button{padding:.6rem 1.25rem}
+.assist-form{align-items:flex-end}
+.assist-form textarea{flex:1;min-width:0;display:block;font:inherit;font-size:16px;line-height:1.4;border:1px solid #cfcfcf;border-radius:22px;padding:.7rem 1.1rem;background:#fff;color:#000;resize:none;height:2.9rem;max-height:9rem;overflow-y:auto}
+.assist-form textarea:focus{outline:2px solid #000;outline-offset:1px}
+.assist-form button{padding:.6rem 1.25rem;flex:none;min-height:2.9rem}
 .assist-form button:disabled{opacity:.45;cursor:default}
 .assist-icon{width:2.5rem;height:2.5rem;min-height:0;padding:0;border-radius:50%;background:#fff;color:#333;border:1px solid #cfcfcf;flex:none}
 .assist-icon:hover{background:#f2f2f2}
@@ -321,7 +323,7 @@ html{scroll-behavior:smooth}
     <div class="assist-hist" id="assist-hist" aria-label="Your saved chats"></div>
     <div class="assist-gate" id="assist-gate" aria-live="polite"></div>
     <form class="assist-form" id="assist-form" autocomplete="off">
-      <input id="assist-input" type="text" maxlength="1500" placeholder="Ask about the Bible" aria-label="Your question" enterkeyhint="send">
+      <textarea id="assist-input" rows="1" maxlength="1500" placeholder="Ask about the Bible" aria-label="Your question" enterkeyhint="enter" autocapitalize="sentences"></textarea>
       <button type="submit" id="assist-send">Send</button>
     </form>
   </div>
@@ -1382,7 +1384,7 @@ html{scroll-behavior:smooth}
       closeHistory();
       log.querySelectorAll(".chips").forEach(c => c.remove());
       addBubble("me", question);
-      input.value = "";
+      input.value = ""; input.style.height = "";
       if (!ASSISTANT_URL) { addBubble("bot", NOT_CONNECTED); return; }
       const wait = addBubble("bot typing", "Thinking…");
       try {
@@ -1440,6 +1442,25 @@ html{scroll-behavior:smooth}
   newBtn.addEventListener("click", startNewChat);
   histBtn.addEventListener("click", () => card.classList.contains("hist-open") ? closeHistory() : openHistory());
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !box.hidden) closePanel(); });
+  // The text box grows as you type. On a phone the Enter key adds a new line (use Send to ask);
+  // on a computer Enter sends and Shift+Enter adds a new line.
+  const grow = () => { input.style.height = "auto"; input.style.height = Math.min(input.scrollHeight + 2, 144) + "px"; };
+  const touch = window.matchMedia("(pointer: coarse)");
+  input.addEventListener("input", grow);
+  input.addEventListener("keydown", e => {
+    if (e.key === "Enter" && !e.shiftKey && !e.isComposing && !touch.matches) { e.preventDefault(); form.requestSubmit(); }
+  });
+  // Keep the chat above the on-screen keyboard so there is room to type.
+  if (window.visualViewport) {
+    const fit = () => {
+      const vv = window.visualViewport, open = vv.height < window.innerHeight * 0.8 && !window.matchMedia("(min-width: 700px)").matches;
+      box.style.setProperty("--vvh", vv.height + "px");
+      box.classList.toggle("kb", open);
+      box.style.top = open ? vv.offsetTop + "px" : ""; box.style.height = open ? vv.height + "px" : ""; box.style.bottom = open ? "auto" : "";
+      if (open) setTimeout(() => { log.scrollTop = log.scrollHeight; }, 0);
+    };
+    window.visualViewport.addEventListener("resize", fit); window.visualViewport.addEventListener("scroll", fit); fit();
+  }
   form.addEventListener("submit", e => { e.preventDefault(); ask(input.value); });
 
   // Follow the sign-in: restore saved chats when signed in, forget them when signed out.
