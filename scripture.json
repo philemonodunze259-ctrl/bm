@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-05T07:16:59Z",
+ "generated": "2026-12-05T10:57:42Z",
  "translation": "KJV",
- "count": 128,
+ "count": 131,
  "items": [
+  {
+   "id": "2026-12-05T10:00:00Z",
+   "reference": "Proverbs 25:11",
+   "text": "A word fitly spoken is like apples of gold in pictures of silver.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-05T10:00:00Z",
+   "translation": "KJV",
+   "n": 131
+  },
+  {
+   "id": "2026-12-05T09:00:00Z",
+   "reference": "2 Timothy 1:7",
+   "text": "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-05T09:00:00Z",
+   "translation": "KJV",
+   "n": 130
+  },
+  {
+   "id": "2026-12-05T08:00:00Z",
+   "reference": "Habakkuk 3:19",
+   "text": "The LORD God is my strength, and he will make my feet like hinds’ feet, and he will make me to walk upon mine high places. To the chief singer on my stringed instruments.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-05T08:00:00Z",
+   "translation": "KJV",
+   "n": 129
+  },
   {
    "id": "2026-12-05T07:00:00Z",
    "reference": "Psalm 150:6",
