@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-05T16:53:46Z",
+ "generated": "2026-12-05T17:50:44Z",
  "translation": "KJV",
- "count": 137,
+ "count": 138,
  "items": [
+  {
+   "id": "2026-12-05T17:00:00Z",
+   "reference": "1 John 4:8",
+   "text": "He that loveth not knoweth not God; for God is love.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-05T17:00:00Z",
+   "translation": "KJV",
+   "n": 138
+  },
   {
    "id": "2026-12-05T16:00:00Z",
    "reference": "Isaiah 25:9",
