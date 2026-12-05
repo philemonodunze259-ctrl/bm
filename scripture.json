@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-05T17:50:44Z",
+ "generated": "2026-12-05T18:55:15Z",
  "translation": "KJV",
- "count": 138,
+ "count": 139,
  "items": [
+  {
+   "id": "2026-12-05T18:00:00Z",
+   "reference": "Psalm 24:7",
+   "text": "Lift up your heads, O ye gates; and be ye lift up, ye everlasting doors; and the King of glory shall come in.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-05T18:00:00Z",
+   "translation": "KJV",
+   "n": 139
+  },
   {
    "id": "2026-12-05T17:00:00Z",
    "reference": "1 John 4:8",
