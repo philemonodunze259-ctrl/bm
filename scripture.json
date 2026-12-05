@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-05T03:01:52Z",
+ "generated": "2026-12-05T04:07:35Z",
  "translation": "KJV",
- "count": 124,
+ "count": 125,
  "items": [
+  {
+   "id": "2026-12-05T04:00:00Z",
+   "reference": "1 John 1:9",
+   "text": "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-05T04:00:00Z",
+   "translation": "KJV",
+   "n": 125
+  },
   {
    "id": "2026-12-05T03:00:00Z",
    "reference": "Acts 13:52",
