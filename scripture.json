@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-05T19:57:58Z",
+ "generated": "2026-12-05T20:52:56Z",
  "translation": "KJV",
- "count": 140,
+ "count": 141,
  "items": [
+  {
+   "id": "2026-12-05T20:00:00Z",
+   "reference": "Proverbs 3:25-26",
+   "text": "Be not afraid of sudden fear, neither of the desolation of the wicked, when it cometh. For the LORD shall be thy confidence, and shall keep thy foot from being taken.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-05T20:00:00Z",
+   "translation": "KJV",
+   "n": 141
+  },
   {
    "id": "2026-12-05T19:00:00Z",
    "reference": "Colossians 1:11",
