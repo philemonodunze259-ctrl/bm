@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-05T18:55:15Z",
+ "generated": "2026-12-05T19:57:58Z",
  "translation": "KJV",
- "count": 139,
+ "count": 140,
  "items": [
+  {
+   "id": "2026-12-05T19:00:00Z",
+   "reference": "Colossians 1:11",
+   "text": "Strengthened with all might, according to his glorious power, unto all patience and longsuffering with joyfulness;",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-05T19:00:00Z",
+   "translation": "KJV",
+   "n": 140
+  },
   {
    "id": "2026-12-05T18:00:00Z",
    "reference": "Psalm 24:7",
