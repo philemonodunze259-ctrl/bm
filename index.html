@@ -218,8 +218,14 @@ html{scroll-behavior:smooth}
 .sheet-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:.5rem}
 .sheet-head h2{margin:0}
 .notif-list{flex:1;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:.5rem;padding:.25rem}
-.notif-item{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:.15rem;width:100%;min-height:0;padding:.7rem .9rem;border:1px solid var(--line);border-radius:16px;background:#fff;color:#000;text-align:left;font-weight:400}
+.notif-item{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:.25rem;height:auto;width:100%;min-height:0;padding:.7rem .9rem;border:1px solid var(--line);border-radius:16px;background:#fff;color:#000;text-align:left;font-weight:400}
 .notif-item:hover{background:#f2f2f2;color:#000}
+.notif-row{display:flex;align-items:stretch;gap:.4rem;flex:none}
+.notif-row .notif-item{flex:1;min-width:0;width:auto}
+.notif-del{flex:none;width:2.75rem;min-height:0;padding:0;background:#fff;color:#000;border:1px solid var(--line);border-radius:16px}
+.notif-del:hover{background:#f2f2f2;color:#000}
+.notif-del svg{width:1.15rem;height:1.15rem}
+.n-title,.n-body,.n-meta{display:block;flex:none;max-width:100%}
 .n-title{font-weight:800}
 .n-body{color:#333;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .n-meta{color:var(--soft);font-size:.8rem;font-weight:600}
@@ -1024,7 +1030,9 @@ html{scroll-behavior:smooth}
     head.append(h, close);
     const list = el("div", "notif-list");
     const foot = el("div", "confirm-actions");
-    card.append(head, list); overlay.append(card);
+    const clear = el("button", "ghost", "Delete all"); clear.type = "button"; clear.hidden = true;
+    foot.append(clear);
+    card.append(head, list, foot); overlay.append(card);
     const end = () => { overlay.remove(); document.removeEventListener("keydown", onKey); histBtn.focus(); };
     const onKey = e => { if (e.key === "Escape") end(); };
     close.addEventListener("click", end); overlay.addEventListener("bm-close", end);
@@ -1032,15 +1040,23 @@ html{scroll-behavior:smooth}
     document.addEventListener("keydown", onKey);
     document.body.append(overlay); close.focus();
 
-    const note = text => { list.replaceChildren(el("p", "hist-note", text)); };
+    const note = text => { list.replaceChildren(el("p", "hist-note", text)); clear.hidden = true; };
+    // Deleting hides a notification on this device (the Worker keeps one shared history).
+    const HIDE_KEY = "biblemessage-notif-hidden-v1";
+    const hidden = () => { try { return new Set(JSON.parse(localStorage.getItem(HIDE_KEY)) || []); } catch (e) { return new Set(); } };
+    const hide = ids => { const h = hidden(); ids.forEach(i => h.add(String(i))); try { localStorage.setItem(HIDE_KEY, JSON.stringify([...h].slice(-500))); } catch (e) {} };
+    let shown = [];
     async function load() {
       note("Loading…");
       try {
         const out = await call("/notifications?limit=50", "GET");
-        const items = out.notifications || [];
+        const gone = hidden();
+        const items = (out.notifications || []).filter(n => !gone.has(String(n.id)));
+        shown = items;
         if (!items.length) { note("Nothing here yet. Each passage that is sent as a notification will be listed here."); return; }
         list.replaceChildren();
         items.forEach(n => {
+          const wrap = el("div", "notif-row");
           const row = el("button", "notif-item"); row.type = "button";
           row.append(el("span", "n-title", n.title || "BibleMessage"), el("span", "n-body", n.body || ""), el("span", "n-meta", when(n.created_at)));
           const m = /#post=([^&]+)/.exec(n.url || "");
@@ -1050,13 +1066,29 @@ html{scroll-behavior:smooth}
             if (m) location.hash = "#post=" + m[1];                              // opens that exact post
             else if (n.url) window.open(n.url, "_blank", "noopener");
           });
-          list.append(row);
+          const del = el("button", "notif-del"); del.type = "button";
+          del.setAttribute("aria-label", "Delete this notification"); del.title = "Delete";
+          del.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14M10 11v6M14 11v6"/></svg>';
+          del.addEventListener("click", () => {
+            hide([n.id]); shown = shown.filter(x => x !== n); wrap.remove();
+            if (!shown.length) note("Nothing here yet. Each passage that is sent as a notification will be listed here.");
+          });
+          wrap.append(row, del);
+          list.append(wrap);
         });
+        clear.hidden = false;
       } catch (e) {
         if (!$("notif-sheet")) return;
         note("Could not load your notifications" + (e && e.message ? " (" + e.message + ")" : "") + ".");
       }
     }
+    let armed = 0;
+    clear.addEventListener("click", () => {
+      if (!armed) { clear.textContent = "Tap again to delete all"; armed = setTimeout(() => { armed = 0; clear.textContent = "Delete all"; }, 3000); return; }
+      clearTimeout(armed); armed = 0; clear.textContent = "Delete all";
+      hide(shown.map(n => n.id)); shown = [];
+      note("Nothing here yet. Each passage that is sent as a notification will be listed here.");
+    });
     load();
   }
 
