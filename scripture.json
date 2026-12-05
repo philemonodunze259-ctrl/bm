@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-05T04:07:35Z",
+ "generated": "2026-12-05T06:02:24Z",
  "translation": "KJV",
- "count": 125,
+ "count": 127,
  "items": [
+  {
+   "id": "2026-12-05T06:00:00Z",
+   "reference": "Titus 2:11",
+   "text": "For the grace of God that bringeth salvation hath appeared to all men,",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-05T06:00:00Z",
+   "translation": "KJV",
+   "n": 127
+  },
+  {
+   "id": "2026-12-05T05:00:00Z",
+   "reference": "Colossians 1:27",
+   "text": "To whom God would make known what is the riches of the glory of this mystery among the Gentiles; which is Christ in you, the hope of glory:",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-05T05:00:00Z",
+   "translation": "KJV",
+   "n": 126
+  },
   {
    "id": "2026-12-05T04:00:00Z",
    "reference": "1 John 1:9",
