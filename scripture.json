@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-05T06:02:24Z",
+ "generated": "2026-12-05T07:16:59Z",
  "translation": "KJV",
- "count": 127,
+ "count": 128,
  "items": [
+  {
+   "id": "2026-12-05T07:00:00Z",
+   "reference": "Psalm 150:6",
+   "text": "Let every thing that hath breath praise the LORD. Praise ye the LORD.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-05T07:00:00Z",
+   "translation": "KJV",
+   "n": 128
+  },
   {
    "id": "2026-12-05T06:00:00Z",
    "reference": "Titus 2:11",
