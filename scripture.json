@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-04T23:56:58Z",
+ "generated": "2026-12-05T01:25:41Z",
  "translation": "KJV",
- "count": 120,
+ "count": 122,
  "items": [
+  {
+   "id": "2026-12-05T01:00:00Z",
+   "reference": "Romans 1:17",
+   "text": "For therein is the righteousness of God revealed from faith to faith: as it is written, The just shall live by faith.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-05T01:00:00Z",
+   "translation": "KJV",
+   "n": 122
+  },
+  {
+   "id": "2026-12-05T00:00:00Z",
+   "reference": "John 16:13",
+   "text": "Howbeit when he, the Spirit of truth, is come, he will guide you into all truth: for he shall not speak of himself; but whatsoever he shall hear, that shall he speak: and he will shew you things to come.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-05T00:00:00Z",
+   "translation": "KJV",
+   "n": 121
+  },
   {
    "id": "2026-12-04T23:00:00Z",
    "reference": "Proverbs 11:2",
