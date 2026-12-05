@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-05T22:48:41Z",
+ "generated": "2026-12-05T23:46:12Z",
  "translation": "KJV",
- "count": 143,
+ "count": 144,
  "items": [
+  {
+   "id": "2026-12-05T23:00:00Z",
+   "reference": "Mark 10:27",
+   "text": "And Jesus looking upon them saith, With men it is impossible, but not with God: for with God all things are possible.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-05T23:00:00Z",
+   "translation": "KJV",
+   "n": 144
+  },
   {
    "id": "2026-12-05T22:00:00Z",
    "reference": "Isaiah 30:21",
