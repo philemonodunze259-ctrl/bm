@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-05T21:50:52Z",
+ "generated": "2026-12-05T22:48:41Z",
  "translation": "KJV",
- "count": 142,
+ "count": 143,
  "items": [
+  {
+   "id": "2026-12-05T22:00:00Z",
+   "reference": "Isaiah 30:21",
+   "text": "And thine ears shall hear a word behind thee, saying, This is the way, walk ye in it, when ye turn to the right hand, and when ye turn to the left.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-05T22:00:00Z",
+   "translation": "KJV",
+   "n": 143
+  },
   {
    "id": "2026-12-05T21:00:00Z",
    "reference": "Ecclesiastes 4:9",
