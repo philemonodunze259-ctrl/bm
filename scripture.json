@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-06T19:57:05Z",
+ "generated": "2026-12-06T20:53:15Z",
  "translation": "KJV",
- "count": 164,
+ "count": 165,
  "items": [
+  {
+   "id": "2026-12-06T20:00:00Z",
+   "reference": "Isaiah 48:17",
+   "text": "Thus saith the LORD, thy Redeemer, the Holy One of Israel; I am the LORD thy God which teacheth thee to profit, which leadeth thee by the way that thou shouldest go.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-06T20:00:00Z",
+   "translation": "KJV",
+   "n": 165
+  },
   {
    "id": "2026-12-06T19:00:00Z",
    "reference": "Proverbs 22:6",
