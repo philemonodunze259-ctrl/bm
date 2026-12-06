@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-06T07:13:58Z",
+ "generated": "2026-12-06T08:54:48Z",
  "translation": "KJV",
- "count": 152,
+ "count": 153,
  "items": [
+  {
+   "id": "2026-12-06T08:00:00Z",
+   "reference": "Proverbs 18:15",
+   "text": "The heart of the prudent getteth knowledge; and the ear of the wise seeketh knowledge.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-06T08:00:00Z",
+   "translation": "KJV",
+   "n": 153
+  },
   {
    "id": "2026-12-06T07:00:00Z",
    "reference": "Joshua 1:9",
