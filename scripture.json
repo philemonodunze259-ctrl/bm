@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-06T21:52:08Z",
+ "generated": "2026-12-06T22:50:10Z",
  "translation": "KJV",
- "count": 166,
+ "count": 167,
  "items": [
+  {
+   "id": "2026-12-06T22:00:00Z",
+   "reference": "Psalm 30:12",
+   "text": "To the end that my glory may sing praise to thee, and not be silent. O LORD my God, I will give thanks unto thee for ever.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-06T22:00:00Z",
+   "translation": "KJV",
+   "n": 167
+  },
   {
    "id": "2026-12-06T21:00:00Z",
    "reference": "1 Peter 1:7",
