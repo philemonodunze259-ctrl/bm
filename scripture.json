@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-06T15:50:15Z",
+ "generated": "2026-12-06T16:52:03Z",
  "translation": "KJV",
- "count": 160,
+ "count": 161,
  "items": [
+  {
+   "id": "2026-12-06T16:00:00Z",
+   "reference": "Isaiah 40:28",
+   "text": "Hast thou not known? hast thou not heard, that the everlasting God, the LORD, the Creator of the ends of the earth, fainteth not, neither is weary? there is no searching of his understanding.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-06T16:00:00Z",
+   "translation": "KJV",
+   "n": 161
+  },
   {
    "id": "2026-12-06T15:00:00Z",
    "reference": "Galatians 5:14",
