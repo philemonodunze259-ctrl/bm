@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-06T05:06:57Z",
+ "generated": "2026-12-06T07:13:58Z",
  "translation": "KJV",
- "count": 150,
+ "count": 152,
  "items": [
+  {
+   "id": "2026-12-06T07:00:00Z",
+   "reference": "Joshua 1:9",
+   "text": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-06T07:00:00Z",
+   "translation": "KJV",
+   "n": 152
+  },
+  {
+   "id": "2026-12-06T06:00:00Z",
+   "reference": "Luke 1:46-47",
+   "text": "And Mary said, My soul doth magnify the Lord, And my spirit hath rejoiced in God my Saviour.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-06T06:00:00Z",
+   "translation": "KJV",
+   "n": 151
+  },
   {
    "id": "2026-12-06T05:00:00Z",
    "reference": "Psalm 29:2",
