@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-06T03:59:24Z",
+ "generated": "2026-12-06T05:06:57Z",
  "translation": "KJV",
- "count": 148,
+ "count": 150,
  "items": [
+  {
+   "id": "2026-12-06T05:00:00Z",
+   "reference": "Psalm 29:2",
+   "text": "Give unto the LORD the glory due unto his name; worship the LORD in the beauty of holiness.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-06T05:00:00Z",
+   "translation": "KJV",
+   "n": 150
+  },
+  {
+   "id": "2026-12-06T04:00:00Z",
+   "reference": "1 John 4:7",
+   "text": "Beloved, let us love one another: for love is of God; and every one that loveth is born of God, and knoweth God.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-06T04:00:00Z",
+   "translation": "KJV",
+   "n": 149
+  },
   {
    "id": "2026-12-06T03:00:00Z",
    "reference": "1 Timothy 4:10",
