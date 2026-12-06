@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-06T10:55:37Z",
+ "generated": "2026-12-06T11:51:38Z",
  "translation": "KJV",
- "count": 155,
+ "count": 156,
  "items": [
+  {
+   "id": "2026-12-06T11:00:00Z",
+   "reference": "Isaiah 12:4",
+   "text": "And in that day shall ye say, Praise the LORD, call upon his name, declare his doings among the people, make mention that his name is exalted.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-06T11:00:00Z",
+   "translation": "KJV",
+   "n": 156
+  },
   {
    "id": "2026-12-06T10:00:00Z",
    "reference": "Luke 1:37",
