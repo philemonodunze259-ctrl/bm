@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-06T18:53:53Z",
+ "generated": "2026-12-06T19:57:05Z",
  "translation": "KJV",
- "count": 163,
+ "count": 164,
  "items": [
+  {
+   "id": "2026-12-06T19:00:00Z",
+   "reference": "Proverbs 22:6",
+   "text": "Train up a child in the way he should go: and when he is old, he will not depart from it.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-06T19:00:00Z",
+   "translation": "KJV",
+   "n": 164
+  },
   {
    "id": "2026-12-06T18:00:00Z",
    "reference": "Romans 13:11",
