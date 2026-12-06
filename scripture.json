@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-06T14:05:16Z",
+ "generated": "2026-12-06T15:50:15Z",
  "translation": "KJV",
- "count": 159,
+ "count": 160,
  "items": [
+  {
+   "id": "2026-12-06T15:00:00Z",
+   "reference": "Galatians 5:14",
+   "text": "For all the law is fulfilled in one word, even in this; Thou shalt love thy neighbour as thyself.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-06T15:00:00Z",
+   "translation": "KJV",
+   "n": 160
+  },
   {
    "id": "2026-12-06T14:00:00Z",
    "reference": "2 Corinthians 4:17",
