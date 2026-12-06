@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-06T08:54:48Z",
+ "generated": "2026-12-06T09:56:08Z",
  "translation": "KJV",
- "count": 153,
+ "count": 154,
  "items": [
+  {
+   "id": "2026-12-06T09:00:00Z",
+   "reference": "Psalm 31:3",
+   "text": "For thou art my rock and my fortress; therefore for thy name’s sake lead me, and guide me.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-06T09:00:00Z",
+   "translation": "KJV",
+   "n": 154
+  },
   {
    "id": "2026-12-06T08:00:00Z",
    "reference": "Proverbs 18:15",
