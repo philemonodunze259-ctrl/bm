@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-06T11:51:38Z",
+ "generated": "2026-12-06T12:59:12Z",
  "translation": "KJV",
- "count": 156,
+ "count": 157,
  "items": [
+  {
+   "id": "2026-12-06T12:00:00Z",
+   "reference": "Zechariah 9:9",
+   "text": "Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-06T12:00:00Z",
+   "translation": "KJV",
+   "n": 157
+  },
   {
    "id": "2026-12-06T11:00:00Z",
    "reference": "Isaiah 12:4",
