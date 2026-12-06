@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-05T23:46:12Z",
+ "generated": "2026-12-06T01:11:42Z",
  "translation": "KJV",
- "count": 144,
+ "count": 146,
  "items": [
+  {
+   "id": "2026-12-06T01:00:00Z",
+   "reference": "Romans 14:17",
+   "text": "For the kingdom of God is not meat and drink; but righteousness, and peace, and joy in the Holy Ghost.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-06T01:00:00Z",
+   "translation": "KJV",
+   "n": 146
+  },
+  {
+   "id": "2026-12-06T00:00:00Z",
+   "reference": "Psalm 118:1",
+   "text": "O give thanks unto the LORD; for he is good: because his mercy endureth for ever.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-06T00:00:00Z",
+   "translation": "KJV",
+   "n": 145
+  },
   {
    "id": "2026-12-05T23:00:00Z",
    "reference": "Mark 10:27",
