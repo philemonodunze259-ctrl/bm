@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-06T17:50:24Z",
+ "generated": "2026-12-06T18:53:53Z",
  "translation": "KJV",
- "count": 162,
+ "count": 163,
  "items": [
+  {
+   "id": "2026-12-06T18:00:00Z",
+   "reference": "Romans 13:11",
+   "text": "And that, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we believed.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-06T18:00:00Z",
+   "translation": "KJV",
+   "n": 163
+  },
   {
    "id": "2026-12-06T17:00:00Z",
    "reference": "Psalm 46:1",
