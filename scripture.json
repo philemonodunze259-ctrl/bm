@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-06T20:53:15Z",
+ "generated": "2026-12-06T21:52:08Z",
  "translation": "KJV",
- "count": 165,
+ "count": 166,
  "items": [
+  {
+   "id": "2026-12-06T21:00:00Z",
+   "reference": "1 Peter 1:7",
+   "text": "That the trial of your faith, being much more precious than of gold that perisheth, though it be tried with fire, might be found unto praise and honour and glory at the appearing of Jesus Christ:",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-06T21:00:00Z",
+   "translation": "KJV",
+   "n": 166
+  },
   {
    "id": "2026-12-06T20:00:00Z",
    "reference": "Isaiah 48:17",
