@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-07T10:22:33Z",
+ "generated": "2026-12-07T12:02:18Z",
  "translation": "KJV",
- "count": 179,
+ "count": 181,
  "items": [
+  {
+   "id": "2026-12-07T12:00:00Z",
+   "reference": "Micah 5:2",
+   "text": "But thou, Bethlehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-07T12:00:00Z",
+   "translation": "KJV",
+   "n": 181
+  },
+  {
+   "id": "2026-12-07T11:00:00Z",
+   "reference": "Daniel 9:9",
+   "text": "To the Lord our God belong mercies and forgivenesses, though we have rebelled against him;",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-07T11:00:00Z",
+   "translation": "KJV",
+   "n": 180
+  },
   {
    "id": "2026-12-07T10:00:00Z",
    "reference": "Isaiah 55:12",
