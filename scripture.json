@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-07T06:18:34Z",
+ "generated": "2026-12-07T08:48:42Z",
  "translation": "KJV",
- "count": 175,
+ "count": 177,
  "items": [
+  {
+   "id": "2026-12-07T08:00:00Z",
+   "reference": "Mark 9:23",
+   "text": "Jesus said unto him, If thou canst believe, all things are possible to him that believeth.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-07T08:00:00Z",
+   "translation": "KJV",
+   "n": 177
+  },
+  {
+   "id": "2026-12-07T07:00:00Z",
+   "reference": "Proverbs 4:18",
+   "text": "But the path of the just is as the shining light, that shineth more and more unto the perfect day.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-07T07:00:00Z",
+   "translation": "KJV",
+   "n": 176
+  },
   {
    "id": "2026-12-07T06:00:00Z",
    "reference": "Luke 21:28",
