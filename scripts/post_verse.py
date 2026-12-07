@@ -299,6 +299,14 @@ def next_reading(track, ptr, canon, translation, chapter_cache, pause):
 
 # ---------------------------------------------------------------- RSS
 def site_url():
+    # A custom domain (the CNAME file) wins over the github.io address.
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "CNAME"), encoding="utf-8") as f:
+            host = f.read().strip()
+        if host:
+            return f"https://{host}/"
+    except OSError:
+        pass
     repo = os.environ.get("GITHUB_REPOSITORY", "")
     if "/" in repo:
         owner, name = repo.split("/", 1)
