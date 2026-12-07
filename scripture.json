@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-07T20:58:58Z",
+ "generated": "2026-12-07T22:03:23Z",
  "translation": "KJV",
- "count": 189,
+ "count": 191,
  "items": [
+  {
+   "id": "2026-12-07T22:00:00Z",
+   "reference": "Acts 3:19",
+   "text": "Repent ye therefore, and be converted, that your sins may be blotted out, when the times of refreshing shall come from the presence of the Lord;",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-07T22:00:00Z",
+   "translation": "KJV",
+   "n": 191
+  },
+  {
+   "id": "2026-12-07T21:00:00Z",
+   "reference": "Psalm 100:2",
+   "text": "Serve the LORD with gladness: come before his presence with singing.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-07T21:00:00Z",
+   "translation": "KJV",
+   "n": 190
+  },
   {
    "id": "2026-12-07T20:00:00Z",
    "reference": "Philippians 1:3",
