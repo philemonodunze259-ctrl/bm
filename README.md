@@ -112,6 +112,6 @@ The bell in the header (and the sidebar's Notifications item) subscribes the dev
 
 Worker `biblemessage-push` (`push-worker/worker.js`):
 - Binding: D1 `DB`. Cron: `*/10 * * * *`.
-- Variables: `SITE_ORIGIN`, `SITE_PATH` = `/bm`, `NEWS_FEED_URL` = `https://philemonodunze259-ctrl.github.io/bm/feeds/scripture.xml`, `VAPID_PUBLIC_KEY`.
+- Variables: `SITE_ORIGIN`, `SITE_PATH` = `/bm`, `NEWS_FEED_URL` = `https://biblemessage.com.ng/feeds/scripture.xml`, `VAPID_PUBLIC_KEY`.
 - Secrets: `VAPID_PRIVATE_JWK`, `VAPID_SUBJECT` = `mailto:odunzephilemon0@gmail.com`. Optional: `PUSH_ADMIN_TOKEN` to protect `/send`.
 - Check `/feed-check` and `/diagnostics` on the Worker's address.
