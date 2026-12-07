@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-06T23:47:51Z",
+ "generated": "2026-12-07T01:14:34Z",
  "translation": "KJV",
- "count": 168,
+ "count": 170,
  "items": [
+  {
+   "id": "2026-12-07T01:00:00Z",
+   "reference": "Titus 2:13",
+   "text": "Looking for that blessed hope, and the glorious appearing of the great God and our Saviour Jesus Christ;",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-07T01:00:00Z",
+   "translation": "KJV",
+   "n": 170
+  },
+  {
+   "id": "2026-12-07T00:00:00Z",
+   "reference": "Mark 11:25",
+   "text": "And when ye stand praying, forgive, if ye have ought against any: that your Father also which is in heaven may forgive you your trespasses.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-07T00:00:00Z",
+   "translation": "KJV",
+   "n": 169
+  },
   {
    "id": "2026-12-06T23:00:00Z",
    "reference": "Romans 15:13",
