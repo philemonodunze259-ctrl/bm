@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-07T04:17:54Z",
+ "generated": "2026-12-07T06:18:34Z",
  "translation": "KJV",
- "count": 173,
+ "count": 175,
  "items": [
+  {
+   "id": "2026-12-07T06:00:00Z",
+   "reference": "Luke 21:28",
+   "text": "And when these things begin to come to pass, then look up, and lift up your heads; for your redemption draweth nigh.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-07T06:00:00Z",
+   "translation": "KJV",
+   "n": 175
+  },
+  {
+   "id": "2026-12-07T05:00:00Z",
+   "reference": "Acts 18:9",
+   "text": "Then spake the Lord to Paul in the night by a vision, Be not afraid, but speak, and hold not thy peace:",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-07T05:00:00Z",
+   "translation": "KJV",
+   "n": 174
+  },
   {
    "id": "2026-12-07T04:00:00Z",
    "reference": "Deuteronomy 33:25",
