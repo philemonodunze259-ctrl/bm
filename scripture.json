@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-07T08:48:42Z",
+ "generated": "2026-12-07T10:22:33Z",
  "translation": "KJV",
- "count": 177,
+ "count": 179,
  "items": [
+  {
+   "id": "2026-12-07T10:00:00Z",
+   "reference": "Isaiah 55:12",
+   "text": "For ye shall go out with joy, and be led forth with peace: the mountains and the hills shall break forth before you into singing, and all the trees of the field shall clap their hands.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-07T10:00:00Z",
+   "translation": "KJV",
+   "n": 179
+  },
+  {
+   "id": "2026-12-07T09:00:00Z",
+   "reference": "Psalm 136:26",
+   "text": "O give thanks unto the God of heaven: for his mercy endureth for ever.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-07T09:00:00Z",
+   "translation": "KJV",
+   "n": 178
+  },
   {
    "id": "2026-12-07T08:00:00Z",
    "reference": "Mark 9:23",
