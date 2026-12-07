@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-07T03:01:34Z",
+ "generated": "2026-12-07T04:17:54Z",
  "translation": "KJV",
- "count": 172,
+ "count": 173,
  "items": [
+  {
+   "id": "2026-12-07T04:00:00Z",
+   "reference": "Deuteronomy 33:25",
+   "text": "Thy shoes shall be iron and brass; and as thy days, so shall thy strength be.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-07T04:00:00Z",
+   "translation": "KJV",
+   "n": 173
+  },
   {
    "id": "2026-12-07T03:00:00Z",
    "reference": "Isaiah 6:3",
