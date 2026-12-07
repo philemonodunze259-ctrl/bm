@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-07T22:03:23Z",
+ "generated": "2026-12-07T23:11:56Z",
  "translation": "KJV",
- "count": 191,
+ "count": 192,
  "items": [
+  {
+   "id": "2026-12-07T23:00:00Z",
+   "reference": "1 Corinthians 13:13",
+   "text": "And now abideth faith, hope, charity, these three; but the greatest of these is charity.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-07T23:00:00Z",
+   "translation": "KJV",
+   "n": 192
+  },
   {
    "id": "2026-12-07T22:00:00Z",
    "reference": "Acts 3:19",
