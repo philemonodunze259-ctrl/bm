@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-07T14:43:11Z",
+ "generated": "2026-12-07T15:08:36Z",
  "translation": "KJV",
- "count": 183,
+ "count": 184,
  "items": [
+  {
+   "id": "2026-12-07T15:00:00Z",
+   "reference": "Ephesians 6:10",
+   "text": "Finally, my brethren, be strong in the Lord, and in the power of his might.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-07T15:00:00Z",
+   "translation": "KJV",
+   "n": 184
+  },
   {
    "id": "2026-12-07T14:00:00Z",
    "reference": "Revelation 5:12",
