@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-07T13:25:19Z",
+ "generated": "2026-12-07T14:43:11Z",
  "translation": "KJV",
- "count": 182,
+ "count": 183,
  "items": [
+  {
+   "id": "2026-12-07T14:00:00Z",
+   "reference": "Revelation 5:12",
+   "text": "Saying with a loud voice, Worthy is the Lamb that was slain to receive power, and riches, and wisdom, and strength, and honour, and glory, and blessing.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-07T14:00:00Z",
+   "translation": "KJV",
+   "n": 183
+  },
   {
    "id": "2026-12-07T13:00:00Z",
    "reference": "Psalm 103:11",
