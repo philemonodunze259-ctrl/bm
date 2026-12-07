@@ -902,19 +902,10 @@ html{scroll-behavior:smooth}
     } finally { clearTimeout(to); }
   }
 
-  // Finds (or starts) the service worker and waits until it is active. Push needs it.
-  async function getReg() {
-    let reg = await navigator.serviceWorker.getRegistration();
-    if (!reg) {
-      try { reg = await navigator.serviceWorker.register("sw.js"); }
-      catch (e) { throw new Error("Could not start the notification service" + (e && e.message ? " (" + e.message + ")" : "") + ". Please reload the page and try again."); }
-    }
-    if (reg.active) return reg;
-    return Promise.race([
-      navigator.serviceWorker.ready,
-      new Promise((_, no) => setTimeout(() => no(new Error("The app is still starting. Please reload the page and try again.")), 20000))
-    ]);
-  }
+  const getReg = () => Promise.race([
+    navigator.serviceWorker.ready,
+    new Promise((_, no) => setTimeout(() => no(new Error("The app is still starting. Please try again in a moment.")), 8000))
+  ]);
   const toBytes = b64 => { const p = b64.replace(/-/g, "+").replace(/_/g, "/") + "=".repeat((4 - b64.length % 4) % 4); return Uint8Array.from(atob(p), c => c.charCodeAt(0)); };
   const sameKey = (s, key) => { try { const a = new Uint8Array(s.options.applicationServerKey), b = toBytes(key); return a.length === b.length && a.every((v, i) => v === b[i]); } catch (e) { return true; } };
 
