@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-07T15:08:36Z",
+ "generated": "2026-12-07T17:07:15Z",
  "translation": "KJV",
- "count": 184,
+ "count": 186,
  "items": [
+  {
+   "id": "2026-12-07T17:00:00Z",
+   "reference": "James 1:5",
+   "text": "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-07T17:00:00Z",
+   "translation": "KJV",
+   "n": 186
+  },
+  {
+   "id": "2026-12-07T16:00:00Z",
+   "reference": "Deuteronomy 31:6",
+   "text": "Be strong and of a good courage, fear not, nor be afraid of them: for the LORD thy God, he it is that doth go with thee; he will not fail thee, nor forsake thee.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-07T16:00:00Z",
+   "translation": "KJV",
+   "n": 185
+  },
   {
    "id": "2026-12-07T15:00:00Z",
    "reference": "Ephesians 6:10",
