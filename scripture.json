@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-08T06:05:42Z",
+ "generated": "2026-12-08T08:33:03Z",
  "translation": "KJV",
- "count": 199,
+ "count": 201,
  "items": [
+  {
+   "id": "2026-12-08T08:00:00Z",
+   "reference": "Proverbs 15:13",
+   "text": "A merry heart maketh a cheerful countenance: but by sorrow of the heart the spirit is broken.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-08T08:00:00Z",
+   "translation": "KJV",
+   "n": 201
+  },
+  {
+   "id": "2026-12-08T07:00:00Z",
+   "reference": "1 Thessalonians 5:18",
+   "text": "In every thing give thanks: for this is the will of God in Christ Jesus concerning you.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-08T07:00:00Z",
+   "translation": "KJV",
+   "n": 200
+  },
   {
    "id": "2026-12-08T06:00:00Z",
    "reference": "Jeremiah 33:14",
