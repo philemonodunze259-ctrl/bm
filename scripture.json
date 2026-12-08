@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-08T14:23:22Z",
+ "generated": "2026-12-08T16:08:36Z",
  "translation": "KJV",
- "count": 207,
+ "count": 209,
  "items": [
+  {
+   "id": "2026-12-08T16:00:00Z",
+   "reference": "Isaiah 42:16",
+   "text": "And I will bring the blind by a way that they knew not; I will lead them in paths that they have not known: I will make darkness light before them, and crooked things straight. These things will I do unto them, and not forsake them.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-08T16:00:00Z",
+   "translation": "KJV",
+   "n": 209
+  },
+  {
+   "id": "2026-12-08T15:00:00Z",
+   "reference": "Proverbs 14:12",
+   "text": "There is a way which seemeth right unto a man, but the end thereof are the ways of death.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-08T15:00:00Z",
+   "translation": "KJV",
+   "n": 208
+  },
   {
    "id": "2026-12-08T14:00:00Z",
    "reference": "Revelation 1:17",
