@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-08T08:33:03Z",
+ "generated": "2026-12-08T10:14:59Z",
  "translation": "KJV",
- "count": 201,
+ "count": 203,
  "items": [
+  {
+   "id": "2026-12-08T10:00:00Z",
+   "reference": "1 Peter 1:13",
+   "text": "Wherefore gird up the loins of your mind, be sober, and hope to the end for the grace that is to be brought unto you at the revelation of Jesus Christ;",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-08T10:00:00Z",
+   "translation": "KJV",
+   "n": 203
+  },
+  {
+   "id": "2026-12-08T09:00:00Z",
+   "reference": "Psalm 103:12",
+   "text": "As far as the east is from the west, so far hath he removed our transgressions from us.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-08T09:00:00Z",
+   "translation": "KJV",
+   "n": 202
+  },
   {
    "id": "2026-12-08T08:00:00Z",
    "reference": "Proverbs 15:13",
