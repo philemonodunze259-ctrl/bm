@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-08T02:59:41Z",
+ "generated": "2026-12-08T04:08:09Z",
  "translation": "KJV",
- "count": 195,
+ "count": 197,
  "items": [
+  {
+   "id": "2026-12-08T04:00:00Z",
+   "reference": "Proverbs 12:18",
+   "text": "There is that speaketh like the piercings of a sword: but the tongue of the wise is health.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-08T04:00:00Z",
+   "translation": "KJV",
+   "n": 197
+  },
+  {
+   "id": "2026-12-08T03:00:00Z",
+   "reference": "Isaiah 41:10",
+   "text": "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-08T03:00:00Z",
+   "translation": "KJV",
+   "n": 196
+  },
   {
    "id": "2026-12-08T02:00:00Z",
    "reference": "Zechariah 4:6",
