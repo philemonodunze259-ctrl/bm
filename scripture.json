@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-08T21:59:32Z",
+ "generated": "2026-12-08T23:02:25Z",
  "translation": "KJV",
- "count": 214,
+ "count": 216,
  "items": [
+  {
+   "id": "2026-12-08T23:00:00Z",
+   "reference": "Psalm 99:5",
+   "text": "Exalt ye the LORD our God, and worship at his footstool; for he is holy.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-08T23:00:00Z",
+   "translation": "KJV",
+   "n": 216
+  },
+  {
+   "id": "2026-12-08T22:00:00Z",
+   "reference": "John 14:21",
+   "text": "He that hath my commandments, and keepeth them, he it is that loveth me: and he that loveth me shall be loved of my Father, and I will love him, and will manifest myself to him.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-08T22:00:00Z",
+   "translation": "KJV",
+   "n": 215
+  },
   {
    "id": "2026-12-08T21:00:00Z",
    "reference": "Romans 12:12",
