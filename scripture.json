@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-08T04:08:09Z",
+ "generated": "2026-12-08T06:05:42Z",
  "translation": "KJV",
- "count": 197,
+ "count": 199,
  "items": [
+  {
+   "id": "2026-12-08T06:00:00Z",
+   "reference": "Jeremiah 33:14",
+   "text": "Behold, the days come, saith the LORD, that I will perform that good thing which I have promised unto the house of Israel and to the house of Judah.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-08T06:00:00Z",
+   "translation": "KJV",
+   "n": 199
+  },
+  {
+   "id": "2026-12-08T05:00:00Z",
+   "reference": "Psalm 119:130",
+   "text": "The entrance of thy words giveth light; it giveth understanding unto the simple.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-08T05:00:00Z",
+   "translation": "KJV",
+   "n": 198
+  },
   {
    "id": "2026-12-08T04:00:00Z",
    "reference": "Proverbs 12:18",
