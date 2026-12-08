@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-08T10:14:59Z",
+ "generated": "2026-12-08T12:07:03Z",
  "translation": "KJV",
- "count": 203,
+ "count": 205,
  "items": [
+  {
+   "id": "2026-12-08T12:00:00Z",
+   "reference": "Luke 1:30-33",
+   "text": "And the angel said unto her, Fear not, Mary: for thou hast found favour with God. And, behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS. He shall be great, and shall be called the Son of the Highest: and the Lord God shall give unto him the throne of his father David: And he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-08T12:00:00Z",
+   "translation": "KJV",
+   "n": 205
+  },
+  {
+   "id": "2026-12-08T11:00:00Z",
+   "reference": "John 13:35",
+   "text": "By this shall all men know that ye are my disciples, if ye have love one to another.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-08T11:00:00Z",
+   "translation": "KJV",
+   "n": 204
+  },
   {
    "id": "2026-12-08T10:00:00Z",
    "reference": "1 Peter 1:13",
