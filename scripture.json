@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-08T16:08:36Z",
+ "generated": "2026-12-08T17:57:33Z",
  "translation": "KJV",
- "count": 209,
+ "count": 210,
  "items": [
+  {
+   "id": "2026-12-08T17:00:00Z",
+   "reference": "2 Corinthians 5:7",
+   "text": "(For we walk by faith, not by sight:)",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-08T17:00:00Z",
+   "translation": "KJV",
+   "n": 210
+  },
   {
    "id": "2026-12-08T16:00:00Z",
    "reference": "Isaiah 42:16",
