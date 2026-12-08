@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-08T12:07:03Z",
+ "generated": "2026-12-08T14:23:22Z",
  "translation": "KJV",
- "count": 205,
+ "count": 207,
  "items": [
+  {
+   "id": "2026-12-08T14:00:00Z",
+   "reference": "Revelation 1:17",
+   "text": "And when I saw him, I fell at his feet as dead. And he laid his right hand upon me, saying unto me, Fear not; I am the first and the last:",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-08T14:00:00Z",
+   "translation": "KJV",
+   "n": 207
+  },
+  {
+   "id": "2026-12-08T13:00:00Z",
+   "reference": "Psalm 118:14",
+   "text": "The LORD is my strength and song, and is become my salvation.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-08T13:00:00Z",
+   "translation": "KJV",
+   "n": 206
+  },
   {
    "id": "2026-12-08T12:00:00Z",
    "reference": "Luke 1:30-33",
