@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-08T20:12:18Z",
+ "generated": "2026-12-08T21:59:32Z",
  "translation": "KJV",
- "count": 213,
+ "count": 214,
  "items": [
+  {
+   "id": "2026-12-08T21:00:00Z",
+   "reference": "Romans 12:12",
+   "text": "Rejoicing in hope; patient in tribulation; continuing instant in prayer;",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-08T21:00:00Z",
+   "translation": "KJV",
+   "n": 214
+  },
   {
    "id": "2026-12-08T20:00:00Z",
    "reference": "Isaiah 44:22",
