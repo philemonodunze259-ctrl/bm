@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-09T06:44:43Z",
+ "generated": "2026-12-09T09:07:30Z",
  "translation": "KJV",
- "count": 223,
+ "count": 226,
  "items": [
+  {
+   "id": "2026-12-09T09:00:00Z",
+   "reference": "Matthew 22:37-39",
+   "text": "Jesus said unto him, Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind. This is the first and great commandment. And the second is like unto it, Thou shalt love thy neighbour as thyself.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-09T09:00:00Z",
+   "translation": "KJV",
+   "n": 226
+  },
+  {
+   "id": "2026-12-09T08:00:00Z",
+   "reference": "Jeremiah 17:7",
+   "text": "Blessed is the man that trusteth in the LORD, and whose hope the LORD is.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-09T08:00:00Z",
+   "translation": "KJV",
+   "n": 225
+  },
+  {
+   "id": "2026-12-09T07:00:00Z",
+   "reference": "Psalm 32:5",
+   "text": "I acknowledged my sin unto thee, and mine iniquity have I not hid. I said, I will confess my transgressions unto the LORD; and thou forgavest the iniquity of my sin. Selah.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-09T07:00:00Z",
+   "translation": "KJV",
+   "n": 224
+  },
   {
    "id": "2026-12-09T06:00:00Z",
    "reference": "Isaiah 11:1-2",
