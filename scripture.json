@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-09T13:39:14Z",
+ "generated": "2026-12-09T15:43:51Z",
  "translation": "KJV",
- "count": 230,
+ "count": 232,
  "items": [
+  {
+   "id": "2026-12-09T15:00:00Z",
+   "reference": "Matthew 21:22",
+   "text": "And all things, whatsoever ye shall ask in prayer, believing, ye shall receive.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-09T15:00:00Z",
+   "translation": "KJV",
+   "n": 232
+  },
+  {
+   "id": "2026-12-09T14:00:00Z",
+   "reference": "Psalm 119:133",
+   "text": "Order my steps in thy word: and let not any iniquity have dominion over me.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-09T14:00:00Z",
+   "translation": "KJV",
+   "n": 231
+  },
   {
    "id": "2026-12-09T13:00:00Z",
    "reference": "Proverbs 3:7",
