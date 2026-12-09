@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-09T19:04:07Z",
+ "generated": "2026-12-09T20:28:32Z",
  "translation": "KJV",
- "count": 236,
+ "count": 237,
  "items": [
+  {
+   "id": "2026-12-09T20:00:00Z",
+   "reference": "John 13:34",
+   "text": "A new commandment I give unto you, That ye love one another; as I have loved you, that ye also love one another.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-09T20:00:00Z",
+   "translation": "KJV",
+   "n": 237
+  },
   {
    "id": "2026-12-09T19:00:00Z",
    "reference": "Romans 5:5",
