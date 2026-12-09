@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-09T09:07:30Z",
+ "generated": "2026-12-09T11:44:10Z",
  "translation": "KJV",
- "count": 226,
+ "count": 228,
  "items": [
+  {
+   "id": "2026-12-09T11:00:00Z",
+   "reference": "Philippians 4:13",
+   "text": "I can do all things through Christ which strengtheneth me.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-09T11:00:00Z",
+   "translation": "KJV",
+   "n": 228
+  },
+  {
+   "id": "2026-12-09T10:00:00Z",
+   "reference": "Psalm 100:3",
+   "text": "Know ye that the LORD he is God: it is he that hath made us, and not we ourselves; we are his people, and the sheep of his pasture.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-09T10:00:00Z",
+   "translation": "KJV",
+   "n": 227
+  },
   {
    "id": "2026-12-09T09:00:00Z",
    "reference": "Matthew 22:37-39",
