@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-09T04:34:39Z",
+ "generated": "2026-12-09T06:44:43Z",
  "translation": "KJV",
- "count": 221,
+ "count": 223,
  "items": [
+  {
+   "id": "2026-12-09T06:00:00Z",
+   "reference": "Isaiah 11:1-2",
+   "text": "And there shall come forth a rod out of the stem of Jesse, and a Branch shall grow out of his roots: And the spirit of the LORD shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the LORD;",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-09T06:00:00Z",
+   "translation": "KJV",
+   "n": 223
+  },
+  {
+   "id": "2026-12-09T05:00:00Z",
+   "reference": "Colossians 4:2",
+   "text": "Continue in prayer, and watch in the same with thanksgiving;",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-09T05:00:00Z",
+   "translation": "KJV",
+   "n": 222
+  },
   {
    "id": "2026-12-09T04:00:00Z",
    "reference": "Galatians 3:26",
