@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-09T20:28:32Z",
+ "generated": "2026-12-09T22:15:59Z",
  "translation": "KJV",
- "count": 237,
+ "count": 239,
  "items": [
+  {
+   "id": "2026-12-09T22:00:00Z",
+   "reference": "Exodus 15:2",
+   "text": "The LORD is my strength and song, and he is become my salvation: he is my God, and I will prepare him an habitation; my father’s God, and I will exalt him.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-09T22:00:00Z",
+   "translation": "KJV",
+   "n": 239
+  },
+  {
+   "id": "2026-12-09T21:00:00Z",
+   "reference": "Psalm 95:1",
+   "text": "O come, let us sing unto the LORD: let us make a joyful noise to the rock of our salvation.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-09T21:00:00Z",
+   "translation": "KJV",
+   "n": 238
+  },
   {
    "id": "2026-12-09T20:00:00Z",
    "reference": "John 13:34",
