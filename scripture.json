@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-09T02:23:06Z",
+ "generated": "2026-12-09T04:34:39Z",
  "translation": "KJV",
- "count": 219,
+ "count": 221,
  "items": [
+  {
+   "id": "2026-12-09T04:00:00Z",
+   "reference": "Galatians 3:26",
+   "text": "For ye are all the children of God by faith in Christ Jesus.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-09T04:00:00Z",
+   "translation": "KJV",
+   "n": 221
+  },
+  {
+   "id": "2026-12-09T03:00:00Z",
+   "reference": "Psalm 37:23",
+   "text": "The steps of a good man are ordered by the LORD: and he delighteth in his way.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-09T03:00:00Z",
+   "translation": "KJV",
+   "n": 220
+  },
   {
    "id": "2026-12-09T02:00:00Z",
    "reference": "Proverbs 8:11",
