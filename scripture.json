@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-09T11:44:10Z",
+ "generated": "2026-12-09T13:39:14Z",
  "translation": "KJV",
- "count": 228,
+ "count": 230,
  "items": [
+  {
+   "id": "2026-12-09T13:00:00Z",
+   "reference": "Proverbs 3:7",
+   "text": "Be not wise in thine own eyes: fear the LORD, and depart from evil.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-09T13:00:00Z",
+   "translation": "KJV",
+   "n": 230
+  },
+  {
+   "id": "2026-12-09T12:00:00Z",
+   "reference": "Isaiah 7:14",
+   "text": "Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-09T12:00:00Z",
+   "translation": "KJV",
+   "n": 229
+  },
   {
    "id": "2026-12-09T11:00:00Z",
    "reference": "Philippians 4:13",
