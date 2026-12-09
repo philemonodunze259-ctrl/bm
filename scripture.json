@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-09T15:43:51Z",
+ "generated": "2026-12-09T17:34:06Z",
  "translation": "KJV",
- "count": 232,
+ "count": 234,
  "items": [
+  {
+   "id": "2026-12-09T17:00:00Z",
+   "reference": "Isaiah 12:3",
+   "text": "Therefore with joy shall ye draw water out of the wells of salvation.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-09T17:00:00Z",
+   "translation": "KJV",
+   "n": 234
+  },
+  {
+   "id": "2026-12-09T16:00:00Z",
+   "reference": "Psalm 106:1",
+   "text": "Praise ye the LORD. O give thanks unto the LORD; for he is good: for his mercy endureth for ever.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-09T16:00:00Z",
+   "translation": "KJV",
+   "n": 233
+  },
   {
    "id": "2026-12-09T15:00:00Z",
    "reference": "Matthew 21:22",
