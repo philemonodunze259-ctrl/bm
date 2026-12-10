@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-10T04:51:59Z",
+ "generated": "2026-12-10T06:51:12Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-10T06:00:00Z",
+   "reference": "Isaiah 9:6",
+   "text": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-10T06:00:00Z",
+   "translation": "KJV",
+   "n": 247
+  },
+  {
+   "id": "2026-12-10T05:00:00Z",
+   "reference": "Luke 15:20",
+   "text": "And he arose, and came to his father. But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-10T05:00:00Z",
+   "translation": "KJV",
+   "n": 246
+  },
   {
    "id": "2026-12-10T04:00:00Z",
    "reference": "Psalm 126:5",
@@ -2382,26 +2402,6 @@
    "date": "2026-11-29T09:00:00Z",
    "translation": "KJV",
    "n": 10
-  },
-  {
-   "id": "2026-11-29T08:00:00Z",
-   "reference": "Philippians 2:10-11",
-   "text": "That at the name of Jesus every knee should bow, of things in heaven, and things in earth, and things under the earth; And that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-11-29T08:00:00Z",
-   "translation": "KJV",
-   "n": 9
-  },
-  {
-   "id": "2026-11-29T07:00:00Z",
-   "reference": "Ephesians 3:17-19",
-   "text": "That Christ may dwell in your hearts by faith; that ye, being rooted and grounded in love, May be able to comprehend with all saints what is the breadth, and length, and depth, and height; And to know the love of Christ, which passeth knowledge, that ye might be filled with all the fulness of God.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-11-29T07:00:00Z",
-   "translation": "KJV",
-   "n": 8
   }
  ]
 }
