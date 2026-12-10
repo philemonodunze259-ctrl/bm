@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-10T17:38:50Z",
+ "generated": "2026-12-10T19:28:05Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-10T19:00:00Z",
+   "reference": "Psalm 24:1",
+   "text": "The earth is the LORD’S, and the fulness thereof; the world, and they that dwell therein.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-10T19:00:00Z",
+   "translation": "KJV",
+   "n": 260
+  },
+  {
+   "id": "2026-12-10T18:00:00Z",
+   "reference": "Isaiah 60:1",
+   "text": "Arise, shine; for thy light is come, and the glory of the LORD is risen upon thee.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-10T18:00:00Z",
+   "translation": "KJV",
+   "n": 259
+  },
   {
    "id": "2026-12-10T17:00:00Z",
    "reference": "Romans 5:3-5",
@@ -2382,26 +2402,6 @@
    "date": "2026-11-29T22:00:00Z",
    "translation": "KJV",
    "n": 21
-  },
-  {
-   "id": "2026-11-29T21:00:00Z",
-   "reference": "Luke 12:32",
-   "text": "Fear not, little flock; for it is your Father’s good pleasure to give you the kingdom.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-11-29T21:00:00Z",
-   "translation": "KJV",
-   "n": 20
-  },
-  {
-   "id": "2026-11-29T20:00:00Z",
-   "reference": "2 Samuel 22:33",
-   "text": "God is my strength and power: and he maketh my way perfect.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-11-29T20:00:00Z",
-   "translation": "KJV",
-   "n": 19
   }
  ]
 }
