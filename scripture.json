@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-10T06:51:12Z",
+ "generated": "2026-12-10T09:15:06Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-10T09:00:00Z",
+   "reference": "Isaiah 40:31",
+   "text": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-10T09:00:00Z",
+   "translation": "KJV",
+   "n": 250
+  },
+  {
+   "id": "2026-12-10T08:00:00Z",
+   "reference": "Psalm 47:1",
+   "text": "O clap your hands, all ye people; shout unto God with the voice of triumph.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-10T08:00:00Z",
+   "translation": "KJV",
+   "n": 249
+  },
+  {
+   "id": "2026-12-10T07:00:00Z",
+   "reference": "1 John 4:18",
+   "text": "There is no fear in love; but perfect love casteth out fear: because fear hath torment. He that feareth is not made perfect in love.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-10T07:00:00Z",
+   "translation": "KJV",
+   "n": 248
+  },
   {
    "id": "2026-12-10T06:00:00Z",
    "reference": "Isaiah 9:6",
@@ -2372,36 +2402,6 @@
    "date": "2026-11-29T12:00:00Z",
    "translation": "KJV",
    "n": 6
-  },
-  {
-   "id": "2026-11-29T11:00:00Z",
-   "reference": "Proverbs 4:23",
-   "text": "Keep thy heart with all diligence; for out of it are the issues of life.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-11-29T11:00:00Z",
-   "translation": "KJV",
-   "n": 12
-  },
-  {
-   "id": "2026-11-29T10:00:00Z",
-   "reference": "Isaiah 54:4",
-   "text": "Fear not; for thou shalt not be ashamed: neither be thou confounded; for thou shalt not be put to shame: for thou shalt forget the shame of thy youth, and shalt not remember the reproach of thy widowhood any more.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-11-29T10:00:00Z",
-   "translation": "KJV",
-   "n": 11
-  },
-  {
-   "id": "2026-11-29T09:00:00Z",
-   "reference": "Nehemiah 8:10",
-   "text": "Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the LORD is your strength.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-11-29T09:00:00Z",
-   "translation": "KJV",
-   "n": 10
   }
  ]
 }
