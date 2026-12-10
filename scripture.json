@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-10T19:28:05Z",
+ "generated": "2026-12-10T21:19:44Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-10T21:00:00Z",
+   "reference": "Psalm 27:3",
+   "text": "Though an host should encamp against me, my heart shall not fear: though war should rise against me, in this will I be confident.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-10T21:00:00Z",
+   "translation": "KJV",
+   "n": 262
+  },
+  {
+   "id": "2026-12-10T20:00:00Z",
+   "reference": "Isaiah 12:2",
+   "text": "Behold, God is my salvation; I will trust, and not be afraid: for the LORD JEHOVAH is my strength and my song; he also is become my salvation.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-10T20:00:00Z",
+   "translation": "KJV",
+   "n": 261
+  },
   {
    "id": "2026-12-10T19:00:00Z",
    "reference": "Psalm 24:1",
@@ -2382,26 +2402,6 @@
    "date": "2026-11-30T00:00:00Z",
    "translation": "KJV",
    "n": 23
-  },
-  {
-   "id": "2026-11-29T23:00:00Z",
-   "reference": "Psalm 32:8",
-   "text": "I will instruct thee and teach thee in the way which thou shalt go: I will guide thee with mine eye.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-11-29T23:00:00Z",
-   "translation": "KJV",
-   "n": 22
-  },
-  {
-   "id": "2026-11-29T22:00:00Z",
-   "reference": "Proverbs 16:18",
-   "text": "Pride goeth before destruction, and an haughty spirit before a fall.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-11-29T22:00:00Z",
-   "translation": "KJV",
-   "n": 21
   }
  ]
 }
