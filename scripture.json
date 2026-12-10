@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-10T02:57:28Z",
+ "generated": "2026-12-10T04:51:59Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-10T04:00:00Z",
+   "reference": "Psalm 126:5",
+   "text": "They that sow in tears shall reap in joy.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-10T04:00:00Z",
+   "translation": "KJV",
+   "n": 245
+  },
+  {
+   "id": "2026-12-10T03:00:00Z",
+   "reference": "Psalm 100:5",
+   "text": "For the LORD is good; his mercy is everlasting; and his truth endureth to all generations.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-10T03:00:00Z",
+   "translation": "KJV",
+   "n": 244
+  },
   {
    "id": "2026-12-10T02:00:00Z",
    "reference": "Mark 5:36",
@@ -2382,26 +2402,6 @@
    "date": "2026-11-29T07:00:00Z",
    "translation": "KJV",
    "n": 8
-  },
-  {
-   "id": "2026-11-29T06:00:00Z",
-   "reference": "Zechariah 9:9",
-   "text": "Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-11-29T06:00:00Z",
-   "translation": "KJV",
-   "n": 5
-  },
-  {
-   "id": "2026-11-28T18:00:00Z",
-   "reference": "Isaiah 32:17",
-   "text": "And the work of righteousness shall be peace; and the effect of righteousness quietness and assurance for ever.",
-   "theme": "peace",
-   "season": null,
-   "date": "2026-11-28T18:00:00Z",
-   "translation": "KJV",
-   "n": 4
   }
  ]
 }
