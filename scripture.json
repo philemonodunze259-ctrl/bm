@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-10T15:47:44Z",
+ "generated": "2026-12-10T17:38:50Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-10T17:00:00Z",
+   "reference": "Romans 5:3-5",
+   "text": "And not only so, but we glory in tribulations also: knowing that tribulation worketh patience; And patience, experience; and experience, hope: And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-10T17:00:00Z",
+   "translation": "KJV",
+   "n": 258
+  },
+  {
+   "id": "2026-12-10T16:00:00Z",
+   "reference": "Luke 6:37",
+   "text": "Judge not, and ye shall not be judged: condemn not, and ye shall not be condemned: forgive, and ye shall be forgiven:",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-10T16:00:00Z",
+   "translation": "KJV",
+   "n": 257
+  },
   {
    "id": "2026-12-10T15:00:00Z",
    "reference": "Psalm 126:3",
@@ -2382,26 +2402,6 @@
    "date": "2026-11-29T20:00:00Z",
    "translation": "KJV",
    "n": 19
-  },
-  {
-   "id": "2026-11-29T19:00:00Z",
-   "reference": "Psalm 33:1",
-   "text": "Rejoice in the LORD, O ye righteous: for praise is comely for the upright.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-11-29T19:00:00Z",
-   "translation": "KJV",
-   "n": 18
-  },
-  {
-   "id": "2026-11-29T18:00:00Z",
-   "reference": "John 14:1",
-   "text": "Let not your heart be troubled: ye believe in God, believe also in me.",
-   "theme": "comfort",
-   "season": null,
-   "date": "2026-11-29T18:00:00Z",
-   "translation": "KJV",
-   "n": 7
   }
  ]
 }
