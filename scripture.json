@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-09T22:15:59Z",
+ "generated": "2026-12-10T00:09:55Z",
  "translation": "KJV",
- "count": 239,
+ "count": 240,
  "items": [
+  {
+   "id": "2026-12-10T00:00:00Z",
+   "reference": "Proverbs 15:1",
+   "text": "A soft answer turneth away wrath: but grievous words stir up anger.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-10T00:00:00Z",
+   "translation": "KJV",
+   "n": 241
+  },
+  {
+   "id": "2026-12-09T23:00:00Z",
+   "reference": "Isaiah 43:2",
+   "text": "When thou passest through the waters, I will be with thee; and through the rivers, they shall not overflow thee: when thou walkest through the fire, thou shalt not be burned; neither shall the flame kindle upon thee.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-09T23:00:00Z",
+   "translation": "KJV",
+   "n": 240
+  },
   {
    "id": "2026-12-09T22:00:00Z",
    "reference": "Exodus 15:2",
@@ -2382,16 +2402,6 @@
    "date": "2026-11-28T06:00:00Z",
    "translation": "KJV",
    "n": 2
-  },
-  {
-   "id": "2026-11-27T18:00:00Z",
-   "reference": "Hebrews 6:19",
-   "text": "Which hope we have as an anchor of the soul, both sure and stedfast, and which entereth into that within the veil;",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-11-27T18:00:00Z",
-   "translation": "KJV",
-   "n": 1
   }
  ]
 }
