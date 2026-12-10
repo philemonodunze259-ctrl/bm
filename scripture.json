@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-10T13:50:13Z",
+ "generated": "2026-12-10T15:47:44Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-10T15:00:00Z",
+   "reference": "Psalm 126:3",
+   "text": "The LORD hath done great things for us; whereof we are glad.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-10T15:00:00Z",
+   "translation": "KJV",
+   "n": 256
+  },
+  {
+   "id": "2026-12-10T14:00:00Z",
+   "reference": "Psalm 103:2",
+   "text": "Bless the LORD, O my soul, and forget not all his benefits:",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-10T14:00:00Z",
+   "translation": "KJV",
+   "n": 255
+  },
   {
    "id": "2026-12-10T13:00:00Z",
    "reference": "Hebrews 11:6",
@@ -2382,26 +2402,6 @@
    "date": "2026-11-29T18:00:00Z",
    "translation": "KJV",
    "n": 7
-  },
-  {
-   "id": "2026-11-29T17:00:00Z",
-   "reference": "Romans 8:28",
-   "text": "And we know that all things work together for good to them that love God, to them who are the called according to his purpose.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-11-29T17:00:00Z",
-   "translation": "KJV",
-   "n": 17
-  },
-  {
-   "id": "2026-11-29T16:00:00Z",
-   "reference": "Ephesians 1:7",
-   "text": "In whom we have redemption through his blood, the forgiveness of sins, according to the riches of his grace;",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-11-29T16:00:00Z",
-   "translation": "KJV",
-   "n": 16
   }
  ]
 }
