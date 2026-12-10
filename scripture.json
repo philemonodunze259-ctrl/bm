@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-10T00:09:55Z",
+ "generated": "2026-12-10T02:57:28Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-10T02:00:00Z",
+   "reference": "Mark 5:36",
+   "text": "As soon as Jesus heard the word that was spoken, he saith unto the ruler of the synagogue, Be not afraid, only believe.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-10T02:00:00Z",
+   "translation": "KJV",
+   "n": 243
+  },
+  {
+   "id": "2026-12-10T01:00:00Z",
+   "reference": "Psalm 119:11",
+   "text": "Thy word have I hid in mine heart, that I might not sin against thee.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-10T01:00:00Z",
+   "translation": "KJV",
+   "n": 242
+  },
   {
    "id": "2026-12-10T00:00:00Z",
    "reference": "Proverbs 15:1",
@@ -2382,26 +2402,6 @@
    "date": "2026-11-28T18:00:00Z",
    "translation": "KJV",
    "n": 4
-  },
-  {
-   "id": "2026-11-28T12:00:00Z",
-   "reference": "Psalm 28:7",
-   "text": "The LORD is my strength and my shield; my heart trusted in him, and I am helped: therefore my heart greatly rejoiceth; and with my song will I praise him.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-11-28T12:00:00Z",
-   "translation": "KJV",
-   "n": 3
-  },
-  {
-   "id": "2026-11-28T06:00:00Z",
-   "reference": "2 Thessalonians 3:16",
-   "text": "Now the Lord of peace himself give you peace always by all means. The Lord be with you all.",
-   "theme": "peace",
-   "season": null,
-   "date": "2026-11-28T06:00:00Z",
-   "translation": "KJV",
-   "n": 2
   }
  ]
 }
