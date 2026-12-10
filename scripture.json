@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-10T09:15:06Z",
+ "generated": "2026-12-10T11:47:56Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-10T11:00:00Z",
+   "reference": "Proverbs 4:7",
+   "text": "Wisdom is the principal thing; therefore get wisdom: and with all thy getting get understanding.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-10T11:00:00Z",
+   "translation": "KJV",
+   "n": 252
+  },
+  {
+   "id": "2026-12-10T10:00:00Z",
+   "reference": "Psalm 118:6",
+   "text": "The LORD is on my side; I will not fear: what can man do unto me?",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-10T10:00:00Z",
+   "translation": "KJV",
+   "n": 251
+  },
   {
    "id": "2026-12-10T09:00:00Z",
    "reference": "Isaiah 40:31",
@@ -2382,26 +2402,6 @@
    "date": "2026-11-29T14:00:00Z",
    "translation": "KJV",
    "n": 14
-  },
-  {
-   "id": "2026-11-29T13:00:00Z",
-   "reference": "Matthew 8:13",
-   "text": "And Jesus said unto the centurion, Go thy way; and as thou hast believed, so be it done unto thee. And his servant was healed in the selfsame hour.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-11-29T13:00:00Z",
-   "translation": "KJV",
-   "n": 13
-  },
-  {
-   "id": "2026-11-29T12:00:00Z",
-   "reference": "Matthew 14:27",
-   "text": "But straightway Jesus spake unto them, saying, Be of good cheer; it is I; be not afraid.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-11-29T12:00:00Z",
-   "translation": "KJV",
-   "n": 6
   }
  ]
 }
