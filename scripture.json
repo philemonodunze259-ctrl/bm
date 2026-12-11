@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-11T15:39:27Z",
+ "generated": "2026-12-11T17:34:23Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-11T17:00:00Z",
+   "reference": "Psalm 96:1",
+   "text": "O sing unto the LORD a new song: sing unto the LORD, all the earth.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-11T17:00:00Z",
+   "translation": "KJV",
+   "n": 282
+  },
+  {
+   "id": "2026-12-11T16:00:00Z",
+   "reference": "1 Peter 4:8",
+   "text": "And above all things have fervent charity among yourselves: for charity shall cover the multitude of sins.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-11T16:00:00Z",
+   "translation": "KJV",
+   "n": 281
+  },
   {
    "id": "2026-12-11T15:00:00Z",
    "reference": "Romans 8:24-25",
@@ -2382,26 +2402,6 @@
    "date": "2026-11-30T20:00:00Z",
    "translation": "KJV",
    "n": 43
-  },
-  {
-   "id": "2026-11-30T19:00:00Z",
-   "reference": "Hebrews 13:6",
-   "text": "So that we may boldly say, The Lord is my helper, and I will not fear what man shall do unto me.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-11-30T19:00:00Z",
-   "translation": "KJV",
-   "n": 42
-  },
-  {
-   "id": "2026-11-30T18:00:00Z",
-   "reference": "Luke 1:46-47",
-   "text": "And Mary said, My soul doth magnify the Lord, And my spirit hath rejoiced in God my Saviour.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-11-30T18:00:00Z",
-   "translation": "KJV",
-   "n": 41
   }
  ]
 }
