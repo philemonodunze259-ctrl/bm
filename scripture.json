@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-11T07:51:09Z",
+ "generated": "2026-12-11T09:53:14Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-11T09:00:00Z",
+   "reference": "Proverbs 13:20",
+   "text": "He that walketh with wise men shall be wise: but a companion of fools shall be destroyed.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-11T09:00:00Z",
+   "translation": "KJV",
+   "n": 274
+  },
+  {
+   "id": "2026-12-11T08:00:00Z",
+   "reference": "Psalm 56:3",
+   "text": "What time I am afraid, I will trust in thee.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-11T08:00:00Z",
+   "translation": "KJV",
+   "n": 273
+  },
   {
    "id": "2026-12-11T07:00:00Z",
    "reference": "Psalm 62:7",
@@ -2382,26 +2402,6 @@
    "date": "2026-11-30T12:00:00Z",
    "translation": "KJV",
    "n": 35
-  },
-  {
-   "id": "2026-11-30T11:00:00Z",
-   "reference": "Mark 11:24",
-   "text": "Therefore I say unto you, What things soever ye desire, when ye pray, believe that ye receive them, and ye shall havethem.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-11-30T11:00:00Z",
-   "translation": "KJV",
-   "n": 34
-  },
-  {
-   "id": "2026-11-30T10:00:00Z",
-   "reference": "Isaiah 58:11",
-   "text": "And the LORD shall guide thee continually, and satisfy thy soul in drought, and make fat thy bones: and thou shalt be like a watered garden, and like a spring of water, whose waters fail not.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-11-30T10:00:00Z",
-   "translation": "KJV",
-   "n": 33
   }
  ]
 }
