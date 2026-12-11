@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-11T13:40:27Z",
+ "generated": "2026-12-11T15:39:27Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-11T15:00:00Z",
+   "reference": "Romans 8:24-25",
+   "text": "For we are saved by hope: but hope that is seen is not hope: for what a man seeth, why doth he yet hope for? But if we hope for that we see not, then do we with patience wait for it.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-11T15:00:00Z",
+   "translation": "KJV",
+   "n": 280
+  },
+  {
+   "id": "2026-12-11T14:00:00Z",
+   "reference": "Colossians 3:13",
+   "text": "Forbearing one another, and forgiving one another, if any man have a quarrel against any: even as Christ forgave you, so also do ye.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-11T14:00:00Z",
+   "translation": "KJV",
+   "n": 279
+  },
   {
    "id": "2026-12-11T13:00:00Z",
    "reference": "Psalm 32:11",
@@ -2382,26 +2402,6 @@
    "date": "2026-11-30T18:00:00Z",
    "translation": "KJV",
    "n": 41
-  },
-  {
-   "id": "2026-11-30T17:00:00Z",
-   "reference": "Psalm 139:14",
-   "text": "I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works; and that my soul knoweth right well.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-11-30T17:00:00Z",
-   "translation": "KJV",
-   "n": 40
-  },
-  {
-   "id": "2026-11-30T16:00:00Z",
-   "reference": "Romans 12:10",
-   "text": "Be kindly affectioned one to another with brotherly love; in honour preferring one another;",
-   "theme": "love",
-   "season": null,
-   "date": "2026-11-30T16:00:00Z",
-   "translation": "KJV",
-   "n": 39
   }
  ]
 }
