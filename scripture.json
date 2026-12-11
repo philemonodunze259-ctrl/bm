@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-11T11:37:36Z",
+ "generated": "2026-12-11T13:40:27Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-11T13:00:00Z",
+   "reference": "Psalm 32:11",
+   "text": "Be glad in the LORD, and rejoice, ye righteous: and shout for joy, all ye that are upright in heart.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-11T13:00:00Z",
+   "translation": "KJV",
+   "n": 278
+  },
+  {
+   "id": "2026-12-11T12:00:00Z",
+   "reference": "Malachi 3:1",
+   "text": "Behold, I will send my messenger, and he shall prepare the way before me: and the Lord, whom ye seek, shall suddenly come to his temple, even the messenger of the covenant, whom ye delight in: behold, he shall come, saith the LORD of hosts.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-11T12:00:00Z",
+   "translation": "KJV",
+   "n": 277
+  },
   {
    "id": "2026-12-11T11:00:00Z",
    "reference": "Hebrews 11:1",
@@ -2382,26 +2402,6 @@
    "date": "2026-11-30T16:00:00Z",
    "translation": "KJV",
    "n": 39
-  },
-  {
-   "id": "2026-11-30T15:00:00Z",
-   "reference": "Lamentations 3:25",
-   "text": "The LORD is good unto them that wait for him, to the soul that seeketh him.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-11-30T15:00:00Z",
-   "translation": "KJV",
-   "n": 38
-  },
-  {
-   "id": "2026-11-30T14:00:00Z",
-   "reference": "Isaiah 43:25",
-   "text": "I, even I, am he that blotteth out thy transgressions for mine own sake, and will not remember thy sins.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-11-30T14:00:00Z",
-   "translation": "KJV",
-   "n": 37
   }
  ]
 }
