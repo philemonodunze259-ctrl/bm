@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-10T23:25:40Z",
+ "generated": "2026-12-11T01:39:36Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-11T01:00:00Z",
+   "reference": "Psalm 138:1",
+   "text": "I will praise thee with my whole heart: before the gods will I sing praise unto thee.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-11T01:00:00Z",
+   "translation": "KJV",
+   "n": 266
+  },
+  {
+   "id": "2026-12-11T00:00:00Z",
+   "reference": "1 John 5:4",
+   "text": "For whatsoever is born of God overcometh the world: and this is the victory that overcometh the world, even our faith.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-11T00:00:00Z",
+   "translation": "KJV",
+   "n": 265
+  },
   {
    "id": "2026-12-10T23:00:00Z",
    "reference": "Psalm 119:105",
@@ -2382,26 +2402,6 @@
    "date": "2026-11-30T04:00:00Z",
    "translation": "KJV",
    "n": 27
-  },
-  {
-   "id": "2026-11-30T03:00:00Z",
-   "reference": "Romans 8:1",
-   "text": "There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-11-30T03:00:00Z",
-   "translation": "KJV",
-   "n": 26
-  },
-  {
-   "id": "2026-11-30T02:00:00Z",
-   "reference": "John 16:24",
-   "text": "Hitherto have ye asked nothing in my name: ask, and ye shall receive, that your joy may be full.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-11-30T02:00:00Z",
-   "translation": "KJV",
-   "n": 25
   }
  ]
 }
