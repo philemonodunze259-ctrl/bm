@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-11T19:23:47Z",
+ "generated": "2026-12-11T21:12:49Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-11T21:00:00Z",
+   "reference": "Psalm 25:12",
+   "text": "What man is he that feareth the LORD? him shall he teach in the way that he shall choose.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-11T21:00:00Z",
+   "translation": "KJV",
+   "n": 286
+  },
+  {
+   "id": "2026-12-11T20:00:00Z",
+   "reference": "Proverbs 18:21",
+   "text": "Death and life are in the power of the tongue: and they that love it shall eat the fruit thereof.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-11T20:00:00Z",
+   "translation": "KJV",
+   "n": 285
+  },
   {
    "id": "2026-12-11T19:00:00Z",
    "reference": "Psalm 46:2",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-01T00:00:00Z",
    "translation": "KJV",
    "n": 47
-  },
-  {
-   "id": "2026-11-30T23:00:00Z",
-   "reference": "Hebrews 13:15",
-   "text": "By him therefore let us offer the sacrifice of praise to God continually, that is, the fruit of our lips giving thanks to his name.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-11-30T23:00:00Z",
-   "translation": "KJV",
-   "n": 46
-  },
-  {
-   "id": "2026-11-30T22:00:00Z",
-   "reference": "James 1:6",
-   "text": "But let him ask in faith, nothing wavering. For he that wavereth is like a wave of the sea driven with the wind and tossed.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-11-30T22:00:00Z",
-   "translation": "KJV",
-   "n": 45
   }
  ]
 }
