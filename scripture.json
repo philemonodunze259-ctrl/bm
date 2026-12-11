@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-11T03:41:57Z",
+ "generated": "2026-12-11T05:42:53Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-11T05:00:00Z",
+   "reference": "1 Corinthians 16:14",
+   "text": "Let all your things be done with charity.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-11T05:00:00Z",
+   "translation": "KJV",
+   "n": 270
+  },
+  {
+   "id": "2026-12-11T04:00:00Z",
+   "reference": "Lamentations 3:24",
+   "text": "The LORD is my portion, saith my soul; therefore will I hope in him.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-11T04:00:00Z",
+   "translation": "KJV",
+   "n": 269
+  },
   {
    "id": "2026-12-11T03:00:00Z",
    "reference": "Romans 4:7",
@@ -2382,26 +2402,6 @@
    "date": "2026-11-30T08:00:00Z",
    "translation": "KJV",
    "n": 31
-  },
-  {
-   "id": "2026-11-30T07:00:00Z",
-   "reference": "Nahum 1:7",
-   "text": "The LORD is good, a strong hold in the day of trouble; and he knoweth them that trust in him.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-11-30T07:00:00Z",
-   "translation": "KJV",
-   "n": 30
-  },
-  {
-   "id": "2026-11-30T06:00:00Z",
-   "reference": "Isaiah 11:1-2",
-   "text": "And there shall come forth a rod out of the stem of Jesse, and a Branch shall grow out of his roots: And the spirit of the LORD shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the LORD;",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-11-30T06:00:00Z",
-   "translation": "KJV",
-   "n": 29
   }
  ]
 }
