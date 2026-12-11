@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-11T05:42:53Z",
+ "generated": "2026-12-11T07:51:09Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-11T07:00:00Z",
+   "reference": "Psalm 62:7",
+   "text": "In God is my salvation and my glory: the rock of my strength, and my refuge, is in God.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-11T07:00:00Z",
+   "translation": "KJV",
+   "n": 272
+  },
+  {
+   "id": "2026-12-11T06:00:00Z",
+   "reference": "Zechariah 9:9",
+   "text": "Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-11T06:00:00Z",
+   "translation": "KJV",
+   "n": 271
+  },
   {
    "id": "2026-12-11T05:00:00Z",
    "reference": "1 Corinthians 16:14",
@@ -2382,26 +2402,6 @@
    "date": "2026-11-30T10:00:00Z",
    "translation": "KJV",
    "n": 33
-  },
-  {
-   "id": "2026-11-30T09:00:00Z",
-   "reference": "Proverbs 9:10",
-   "text": "The fear of the LORD is the beginning of wisdom: and the knowledge of the holy is understanding.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-11-30T09:00:00Z",
-   "translation": "KJV",
-   "n": 32
-  },
-  {
-   "id": "2026-11-30T08:00:00Z",
-   "reference": "1 Chronicles 28:20",
-   "text": "And David said to Solomon his son, Be strong and of good courage, and do it: fear not, nor be dismayed: for the LORD God, even my God, will be with thee; he will not fail thee, nor forsake thee, until thou hast finished all the work for the service of the house of the LORD.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-11-30T08:00:00Z",
-   "translation": "KJV",
-   "n": 31
   }
  ]
 }
