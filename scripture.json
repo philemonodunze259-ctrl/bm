@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-12T21:06:39Z",
+ "generated": "2026-12-12T23:03:55Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-12T23:00:00Z",
+   "reference": "Isaiah 55:7",
+   "text": "Let the wicked forsake his way, and the unrighteous man his thoughts: and let him return unto the LORD, and he will have mercy upon him; and to our God, for he will abundantly pardon.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-12T23:00:00Z",
+   "translation": "KJV",
+   "n": 312
+  },
+  {
+   "id": "2026-12-12T22:00:00Z",
+   "reference": "Psalm 118:24",
+   "text": "This is the day which the LORD hath made; we will rejoice and be glad in it.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-12T22:00:00Z",
+   "translation": "KJV",
+   "n": 311
+  },
   {
    "id": "2026-12-12T21:00:00Z",
    "reference": "Psalm 116:12",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-02T02:00:00Z",
    "translation": "KJV",
    "n": 73
-  },
-  {
-   "id": "2026-12-02T01:00:00Z",
-   "reference": "Romans 13:10",
-   "text": "Love worketh no ill to his neighbour: therefore love is the fulfilling of the law.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-02T01:00:00Z",
-   "translation": "KJV",
-   "n": 72
-  },
-  {
-   "id": "2026-12-02T00:00:00Z",
-   "reference": "Psalm 42:11",
-   "text": "Why art thou cast down, O my soul? and why art thou disquieted within me? hope thou in God: for I shall yet praise him, who is the health of my countenance, and my God.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-02T00:00:00Z",
-   "translation": "KJV",
-   "n": 71
   }
  ]
 }
