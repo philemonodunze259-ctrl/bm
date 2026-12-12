@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-12T01:36:59Z",
+ "generated": "2026-12-12T03:30:13Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-12T03:00:00Z",
+   "reference": "John 15:13",
+   "text": "Greater love hath no man than this, that a man lay down his life for his friends.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-12T03:00:00Z",
+   "translation": "KJV",
+   "n": 292
+  },
+  {
+   "id": "2026-12-12T02:00:00Z",
+   "reference": "Lamentations 3:22-23",
+   "text": "It is of the LORD’S mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-12T02:00:00Z",
+   "translation": "KJV",
+   "n": 291
+  },
   {
    "id": "2026-12-12T01:00:00Z",
    "reference": "Hebrews 8:12",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-01T06:00:00Z",
    "translation": "KJV",
    "n": 53
-  },
-  {
-   "id": "2026-12-01T05:00:00Z",
-   "reference": "Psalm 68:35",
-   "text": "O God, thou art terrible out of thy holy places: the God of Israel is he that giveth strength and power unto his people. Blessed be God.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-01T05:00:00Z",
-   "translation": "KJV",
-   "n": 52
-  },
-  {
-   "id": "2026-12-01T04:00:00Z",
-   "reference": "John 4:24",
-   "text": "God is a Spirit: and they that worship him must worship him in spirit and in truth.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-01T04:00:00Z",
-   "translation": "KJV",
-   "n": 51
   }
  ]
 }
