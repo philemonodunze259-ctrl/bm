@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-12T11:08:36Z",
+ "generated": "2026-12-12T13:20:38Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-12T13:00:00Z",
+   "reference": "Romans 8:18",
+   "text": "For I reckon that the sufferings of this present time are not worthy to be compared with the glory which shall be revealed in us.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-12T13:00:00Z",
+   "translation": "KJV",
+   "n": 302
+  },
+  {
+   "id": "2026-12-12T12:00:00Z",
+   "reference": "Isaiah 40:3",
+   "text": "The voice of him that crieth in the wilderness, Prepare ye the way of the LORD, make straight in the desert a highway for our God.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-12T12:00:00Z",
+   "translation": "KJV",
+   "n": 301
+  },
   {
    "id": "2026-12-12T11:00:00Z",
    "reference": "Psalm 43:4",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-01T16:00:00Z",
    "translation": "KJV",
    "n": 63
-  },
-  {
-   "id": "2026-12-01T15:00:00Z",
-   "reference": "Hebrews 12:28",
-   "text": "Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably with reverence and godly fear:",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-01T15:00:00Z",
-   "translation": "KJV",
-   "n": 62
-  },
-  {
-   "id": "2026-12-01T14:00:00Z",
-   "reference": "Psalm 63:3",
-   "text": "Because thy lovingkindness is better than life, my lips shall praise thee.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-01T14:00:00Z",
-   "translation": "KJV",
-   "n": 61
   }
  ]
 }
