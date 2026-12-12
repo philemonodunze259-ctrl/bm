@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-12T09:26:33Z",
+ "generated": "2026-12-12T11:08:36Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-12T11:00:00Z",
+   "reference": "Psalm 43:4",
+   "text": "Then will I go unto the altar of God, unto God my exceeding joy: yea, upon the harp will I praise thee, O God my God.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-12T11:00:00Z",
+   "translation": "KJV",
+   "n": 300
+  },
+  {
+   "id": "2026-12-12T10:00:00Z",
+   "reference": "Psalm 92:1",
+   "text": "It is a good thing to give thanks unto the LORD, and to sing praises unto thy name, O most High:",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-12T10:00:00Z",
+   "translation": "KJV",
+   "n": 299
+  },
   {
    "id": "2026-12-12T09:00:00Z",
    "reference": "Habakkuk 2:4",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-01T14:00:00Z",
    "translation": "KJV",
    "n": 61
-  },
-  {
-   "id": "2026-12-01T13:00:00Z",
-   "reference": "Proverbs 23:18",
-   "text": "For surely there is an end; and thine expectation shall not be cut off.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-01T13:00:00Z",
-   "translation": "KJV",
-   "n": 60
-  },
-  {
-   "id": "2026-12-01T12:00:00Z",
-   "reference": "Isaiah 40:3",
-   "text": "The voice of him that crieth in the wilderness, Prepare ye the way of the LORD, make straight in the desert a highway for our God.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-01T12:00:00Z",
-   "translation": "KJV",
-   "n": 59
   }
  ]
 }
