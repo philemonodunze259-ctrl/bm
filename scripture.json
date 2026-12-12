@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-12T07:36:00Z",
+ "generated": "2026-12-12T09:26:33Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-12T09:00:00Z",
+   "reference": "Habakkuk 2:4",
+   "text": "Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-12T09:00:00Z",
+   "translation": "KJV",
+   "n": 298
+  },
+  {
+   "id": "2026-12-12T08:00:00Z",
+   "reference": "Psalm 5:8",
+   "text": "Lead me, O LORD, in thy righteousness because of mine enemies; make thy way straight before my face.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-12T08:00:00Z",
+   "translation": "KJV",
+   "n": 297
+  },
   {
    "id": "2026-12-12T07:00:00Z",
    "reference": "Proverbs 17:17",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-01T12:00:00Z",
    "translation": "KJV",
    "n": 59
-  },
-  {
-   "id": "2026-12-01T11:00:00Z",
-   "reference": "1 Peter 1:8",
-   "text": "Whom having not seen, ye love; in whom, though now ye see him not, yet believing, ye rejoice with joy unspeakable and full of glory:",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-01T11:00:00Z",
-   "translation": "KJV",
-   "n": 58
-  },
-  {
-   "id": "2026-12-01T10:00:00Z",
-   "reference": "Psalm 95:2",
-   "text": "Let us come before his presence with thanksgiving, and make a joyful noise unto him with psalms.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-01T10:00:00Z",
-   "translation": "KJV",
-   "n": 57
   }
  ]
 }
