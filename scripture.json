@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-12T03:30:13Z",
+ "generated": "2026-12-12T05:30:43Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-12T05:00:00Z",
+   "reference": "Isaiah 41:13",
+   "text": "For I the LORD thy God will hold thy right hand, saying unto thee, Fear not; I will help thee.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-12T05:00:00Z",
+   "translation": "KJV",
+   "n": 294
+  },
+  {
+   "id": "2026-12-12T04:00:00Z",
+   "reference": "Psalm 96:9",
+   "text": "O worship the LORD in the beauty of holiness: fear before him, all the earth.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-12T04:00:00Z",
+   "translation": "KJV",
+   "n": 293
+  },
   {
    "id": "2026-12-12T03:00:00Z",
    "reference": "John 15:13",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-01T08:00:00Z",
    "translation": "KJV",
    "n": 55
-  },
-  {
-   "id": "2026-12-01T07:00:00Z",
-   "reference": "Proverbs 27:17",
-   "text": "Iron sharpeneth iron; so a man sharpeneth the countenance of his friend.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-01T07:00:00Z",
-   "translation": "KJV",
-   "n": 54
-  },
-  {
-   "id": "2026-12-01T06:00:00Z",
-   "reference": "Romans 13:11",
-   "text": "And that, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we believed.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-01T06:00:00Z",
-   "translation": "KJV",
-   "n": 53
   }
  ]
 }
