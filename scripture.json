@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-13T07:05:20Z",
+ "generated": "2026-12-13T09:50:07Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-13T09:00:00Z",
+   "reference": "Psalm 4:7",
+   "text": "Thou hast put gladness in my heart, more than in the time that their corn and their wine increased.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-13T09:00:00Z",
+   "translation": "KJV",
+   "n": 322
+  },
+  {
+   "id": "2026-12-13T08:00:00Z",
+   "reference": "Psalm 69:30",
+   "text": "I will praise the name of God with a song, and will magnify him with thanksgiving.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-13T08:00:00Z",
+   "translation": "KJV",
+   "n": 321
+  },
   {
    "id": "2026-12-13T07:00:00Z",
    "reference": "Hebrews 11:8",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-03T10:00:00Z",
    "translation": "KJV",
    "n": 83
-  },
-  {
-   "id": "2026-12-02T11:00:00Z",
-   "reference": "Hebrews 10:23",
-   "text": "Let us hold fast the profession of our faith without wavering; (for he is faithful that promised;)",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-02T11:00:00Z",
-   "translation": "KJV",
-   "n": 82
-  },
-  {
-   "id": "2026-12-02T10:00:00Z",
-   "reference": "Colossians 2:13",
-   "text": "And you, being dead in your sins and the uncircumcision of your flesh, hath he quickened together with him, having forgiven you all trespasses;",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-02T10:00:00Z",
-   "translation": "KJV",
-   "n": 81
   }
  ]
 }
