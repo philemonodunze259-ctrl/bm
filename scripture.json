@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-12T23:03:55Z",
+ "generated": "2026-12-13T00:10:21Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-13T00:00:00Z",
+   "reference": "Psalm 130:5",
+   "text": "I wait for the LORD, my soul doth wait, and in his word do I hope.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-13T00:00:00Z",
+   "translation": "KJV",
+   "n": 313
+  },
   {
    "id": "2026-12-12T23:00:00Z",
    "reference": "Isaiah 55:7",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-02T03:00:00Z",
    "translation": "KJV",
    "n": 74
-  },
-  {
-   "id": "2026-12-02T02:00:00Z",
-   "reference": "Revelation 4:11",
-   "text": "Thou art worthy, O Lord, to receive glory and honour and power: for thou hast created all things, and for thy pleasure they are and were created.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-02T02:00:00Z",
-   "translation": "KJV",
-   "n": 73
   }
  ]
 }
