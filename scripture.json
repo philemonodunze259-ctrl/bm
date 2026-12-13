@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-13T09:50:07Z",
+ "generated": "2026-12-13T11:23:55Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-13T11:00:00Z",
+   "reference": "Psalm 33:22",
+   "text": "Let thy mercy, O LORD, be upon us, according as we hope in thee.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-13T11:00:00Z",
+   "translation": "KJV",
+   "n": 324
+  },
+  {
+   "id": "2026-12-13T10:00:00Z",
+   "reference": "Matthew 6:14",
+   "text": "For if ye forgive men their trespasses, your heavenly Father will also forgive you:",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-13T10:00:00Z",
+   "translation": "KJV",
+   "n": 323
+  },
   {
    "id": "2026-12-13T09:00:00Z",
    "reference": "Psalm 4:7",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-03T12:00:00Z",
    "translation": "KJV",
    "n": 85
-  },
-  {
-   "id": "2026-12-03T11:00:00Z",
-   "reference": "Psalm 8:1",
-   "text": "O LORD our Lord, how excellent is thy name in all the earth! who hast set thy glory above the heavens.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-03T11:00:00Z",
-   "translation": "KJV",
-   "n": 84
-  },
-  {
-   "id": "2026-12-03T10:00:00Z",
-   "reference": "John 15:12",
-   "text": "This is my commandment, That ye love one another, as I have loved you.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-03T10:00:00Z",
-   "translation": "KJV",
-   "n": 83
   }
  ]
 }
