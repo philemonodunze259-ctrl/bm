@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-13T13:24:26Z",
+ "generated": "2026-12-13T15:10:33Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-13T15:00:00Z",
+   "reference": "Psalm 27:14",
+   "text": "Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-13T15:00:00Z",
+   "translation": "KJV",
+   "n": 328
+  },
+  {
+   "id": "2026-12-13T14:00:00Z",
+   "reference": "Psalm 18:2",
+   "text": "The LORD is my rock, and my fortress, and my deliverer; my God, my strength, in whom I will trust; my buckler, and the horn of my salvation, and my high tower.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-13T14:00:00Z",
+   "translation": "KJV",
+   "n": 327
+  },
   {
    "id": "2026-12-13T13:00:00Z",
    "reference": "Psalm 145:3",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-03T16:00:00Z",
    "translation": "KJV",
    "n": 89
-  },
-  {
-   "id": "2026-12-03T15:00:00Z",
-   "reference": "Psalm 86:11",
-   "text": "Teach me thy way, O LORD; I will walk in thy truth: unite my heart to fear thy name.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-03T15:00:00Z",
-   "translation": "KJV",
-   "n": 88
-  },
-  {
-   "id": "2026-12-03T14:00:00Z",
-   "reference": "Proverbs 21:23",
-   "text": "Whoso keepeth his mouth and his tongue keepeth his soul from troubles.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-03T14:00:00Z",
-   "translation": "KJV",
-   "n": 87
   }
  ]
 }
