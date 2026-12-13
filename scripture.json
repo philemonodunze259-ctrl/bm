@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-13T04:53:18Z",
+ "generated": "2026-12-13T07:05:20Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-13T07:00:00Z",
+   "reference": "Hebrews 11:8",
+   "text": "By faith Abraham, when he was called to go out into a place which he should after receive for an inheritance, obeyed; and he went out, not knowing whither he went.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-13T07:00:00Z",
+   "translation": "KJV",
+   "n": 320
+  },
+  {
+   "id": "2026-12-13T06:00:00Z",
+   "reference": "Luke 21:28",
+   "text": "And when these things begin to come to pass, then look up, and lift up your heads; for your redemption draweth nigh.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-13T06:00:00Z",
+   "translation": "KJV",
+   "n": 319
+  },
+  {
+   "id": "2026-12-13T05:00:00Z",
+   "reference": "Proverbs 10:12",
+   "text": "Hatred stirreth up strifes: but love covereth all sins.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-13T05:00:00Z",
+   "translation": "KJV",
+   "n": 318
+  },
   {
    "id": "2026-12-13T04:00:00Z",
    "reference": "Psalm 3:6",
@@ -2372,36 +2402,6 @@
    "date": "2026-12-02T10:00:00Z",
    "translation": "KJV",
    "n": 81
-  },
-  {
-   "id": "2026-12-02T09:00:00Z",
-   "reference": "Philippians 4:4",
-   "text": "Rejoice in the Lord alway: and again I say, Rejoice.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-02T09:00:00Z",
-   "translation": "KJV",
-   "n": 80
-  },
-  {
-   "id": "2026-12-02T08:00:00Z",
-   "reference": "Psalm 145:2",
-   "text": "Every day will I bless thee; and I will praise thy name for ever and ever.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-02T08:00:00Z",
-   "translation": "KJV",
-   "n": 79
-  },
-  {
-   "id": "2026-12-02T07:00:00Z",
-   "reference": "2 Timothy 4:7",
-   "text": "I have fought a good fight, I have finished my course, I have kept the faith:",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-02T07:00:00Z",
-   "translation": "KJV",
-   "n": 78
   }
  ]
 }
