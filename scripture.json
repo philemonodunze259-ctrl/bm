@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-13T15:10:33Z",
+ "generated": "2026-12-13T17:12:58Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-13T17:00:00Z",
+   "reference": "Psalm 27:11",
+   "text": "Teach me thy way, O LORD, and lead me in a plain path, because of mine enemies.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-13T17:00:00Z",
+   "translation": "KJV",
+   "n": 330
+  },
+  {
+   "id": "2026-12-13T16:00:00Z",
+   "reference": "Proverbs 2:6",
+   "text": "For the LORD giveth wisdom: out of his mouth cometh knowledge and understanding.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-13T16:00:00Z",
+   "translation": "KJV",
+   "n": 329
+  },
   {
    "id": "2026-12-13T15:00:00Z",
    "reference": "Psalm 27:14",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-03T18:00:00Z",
    "translation": "KJV",
    "n": 91
-  },
-  {
-   "id": "2026-12-03T17:00:00Z",
-   "reference": "1 Chronicles 16:34",
-   "text": "O give thanks unto the LORD; for he is good; for his mercy endureth for ever.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-03T17:00:00Z",
-   "translation": "KJV",
-   "n": 90
-  },
-  {
-   "id": "2026-12-03T16:00:00Z",
-   "reference": "John 11:40",
-   "text": "Jesus saith unto her, Said I not unto thee, that, if thou wouldest believe, thou shouldest see the glory of God?",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-03T16:00:00Z",
-   "translation": "KJV",
-   "n": 89
   }
  ]
 }
