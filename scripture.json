@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-13T11:23:55Z",
+ "generated": "2026-12-13T13:24:26Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-13T13:00:00Z",
+   "reference": "Psalm 145:3",
+   "text": "Great is the LORD, and greatly to be praised; and his greatness is unsearchable.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-13T13:00:00Z",
+   "translation": "KJV",
+   "n": 326
+  },
+  {
+   "id": "2026-12-13T12:00:00Z",
+   "reference": "Isaiah 11:1-2",
+   "text": "And there shall come forth a rod out of the stem of Jesse, and a Branch shall grow out of his roots: And the spirit of the LORD shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the LORD;",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-13T12:00:00Z",
+   "translation": "KJV",
+   "n": 325
+  },
   {
    "id": "2026-12-13T11:00:00Z",
    "reference": "Psalm 33:22",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-03T14:00:00Z",
    "translation": "KJV",
    "n": 87
-  },
-  {
-   "id": "2026-12-03T13:00:00Z",
-   "reference": "Deuteronomy 31:8",
-   "text": "And the LORD, he it is that doth go before thee; he will be with thee, he will not fail thee, neither forsake thee: fear not, neither be dismayed.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-03T13:00:00Z",
-   "translation": "KJV",
-   "n": 86
-  },
-  {
-   "id": "2026-12-03T12:00:00Z",
-   "reference": "Isaiah 9:6",
-   "text": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-03T12:00:00Z",
-   "translation": "KJV",
-   "n": 85
   }
  ]
 }
