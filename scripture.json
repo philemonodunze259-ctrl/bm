@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-13T00:10:21Z",
+ "generated": "2026-12-13T02:49:55Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-13T02:00:00Z",
+   "reference": "Psalm 95:6",
+   "text": "O come, let us worship and bow down: let us kneel before the LORD our maker.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-13T02:00:00Z",
+   "translation": "KJV",
+   "n": 315
+  },
+  {
+   "id": "2026-12-13T01:00:00Z",
+   "reference": "1 John 4:16",
+   "text": "And we have known and believed the love that God hath to us. God is love; and he that dwelleth in love dwelleth in God, and God in him.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-13T01:00:00Z",
+   "translation": "KJV",
+   "n": 314
+  },
   {
    "id": "2026-12-13T00:00:00Z",
    "reference": "Psalm 130:5",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-02T05:00:00Z",
    "translation": "KJV",
    "n": 76
-  },
-  {
-   "id": "2026-12-02T04:00:00Z",
-   "reference": "1 Corinthians 16:13",
-   "text": "Watch ye, stand fast in the faith, quit you like men, be strong.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-02T04:00:00Z",
-   "translation": "KJV",
-   "n": 75
-  },
-  {
-   "id": "2026-12-02T03:00:00Z",
-   "reference": "Proverbs 18:10",
-   "text": "The name of the LORD is a strong tower: the righteous runneth into it, and is safe.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-02T03:00:00Z",
-   "translation": "KJV",
-   "n": 74
   }
  ]
 }
