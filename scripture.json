@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-13T19:13:20Z",
+ "generated": "2026-12-13T20:59:38Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-13T20:00:00Z",
+   "reference": "Psalm 30:5",
+   "text": "For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-13T20:00:00Z",
+   "translation": "KJV",
+   "n": 333
+  },
   {
    "id": "2026-12-13T19:00:00Z",
    "reference": "Psalm 105:1",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-03T21:00:00Z",
    "translation": "KJV",
    "n": 94
-  },
-  {
-   "id": "2026-12-03T20:00:00Z",
-   "reference": "Micah 7:7",
-   "text": "Therefore I will look unto the LORD; I will wait for the God of my salvation: my God will hear me.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-03T20:00:00Z",
-   "translation": "KJV",
-   "n": 93
   }
  ]
 }
