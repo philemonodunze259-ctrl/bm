@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-13T20:59:38Z",
+ "generated": "2026-12-13T22:10:27Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-13T22:00:00Z",
+   "reference": "Psalm 39:7",
+   "text": "And now, Lord, what wait I for? my hope is in thee.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-13T22:00:00Z",
+   "translation": "KJV",
+   "n": 335
+  },
+  {
+   "id": "2026-12-13T21:00:00Z",
+   "reference": "Matthew 18:21-22",
+   "text": "Then came Peter to him, and said, Lord, how oft shall my brother sin against me, and I forgive him? till seven times? Jesus saith unto him, I say not unto thee, Until seven times: but, Until seventy times seven.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-13T21:00:00Z",
+   "translation": "KJV",
+   "n": 334
+  },
   {
    "id": "2026-12-13T20:00:00Z",
    "reference": "Psalm 30:5",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-03T23:00:00Z",
    "translation": "KJV",
    "n": 96
-  },
-  {
-   "id": "2026-12-03T22:00:00Z",
-   "reference": "Psalm 147:1",
-   "text": "Praise ye the LORD: for it is good to sing praises unto our God; for it is pleasant; and praise is comely.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-03T22:00:00Z",
-   "translation": "KJV",
-   "n": 95
-  },
-  {
-   "id": "2026-12-03T21:00:00Z",
-   "reference": "1 John 4:19",
-   "text": "We love him, because he first loved us.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-03T21:00:00Z",
-   "translation": "KJV",
-   "n": 94
   }
  ]
 }
