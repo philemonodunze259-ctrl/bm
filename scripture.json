@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-14T18:22:34Z",
+ "generated": "2026-12-14T20:25:43Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-14T20:00:00Z",
+   "reference": "Psalm 71:14",
+   "text": "But I will hope continually, and will yet praise thee more and more.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-14T20:00:00Z",
+   "translation": "KJV",
+   "n": 357
+  },
+  {
+   "id": "2026-12-14T19:00:00Z",
+   "reference": "Isaiah 1:18",
+   "text": "Come now, and let us reason together, saith the LORD: though your sins be as scarlet, they shall be as white as snow; though they be red like crimson, they shall be as wool.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-14T19:00:00Z",
+   "translation": "KJV",
+   "n": 356
+  },
   {
    "id": "2026-12-14T18:00:00Z",
    "reference": "Titus 2:11",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-04T21:00:00Z",
    "translation": "KJV",
    "n": 118
-  },
-  {
-   "id": "2026-12-04T20:00:00Z",
-   "reference": "Psalm 113:3",
-   "text": "From the rising of the sun unto the going down of the same the LORD’S name is to be praised.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-04T20:00:00Z",
-   "translation": "KJV",
-   "n": 117
-  },
-  {
-   "id": "2026-12-04T19:00:00Z",
-   "reference": "Romans 5:8",
-   "text": "But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-04T19:00:00Z",
-   "translation": "KJV",
-   "n": 116
   }
  ]
 }
