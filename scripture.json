@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-14T14:58:37Z",
+ "generated": "2026-12-14T16:42:07Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-14T16:00:00Z",
+   "reference": "Romans 10:17",
+   "text": "So then faith cometh by hearing, and hearing by the word of God.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-14T16:00:00Z",
+   "translation": "KJV",
+   "n": 353
+  },
+  {
+   "id": "2026-12-14T15:00:00Z",
+   "reference": "Proverbs 11:14",
+   "text": "Where no counsel is, the people fall: but in the multitude of counsellors there is safety.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-14T15:00:00Z",
+   "translation": "KJV",
+   "n": 352
+  },
   {
    "id": "2026-12-14T14:00:00Z",
    "reference": "Proverbs 24:3",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-04T17:00:00Z",
    "translation": "KJV",
    "n": 114
-  },
-  {
-   "id": "2026-12-04T16:00:00Z",
-   "reference": "John 15:11",
-   "text": "These things have I spoken unto you, that my joy might remain in you, and that your joy might be full.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-04T16:00:00Z",
-   "translation": "KJV",
-   "n": 113
-  },
-  {
-   "id": "2026-12-04T15:00:00Z",
-   "reference": "Psalm 7:17",
-   "text": "I will praise the LORD according to his righteousness: and will sing praise to the name of the LORD most high.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-04T15:00:00Z",
-   "translation": "KJV",
-   "n": 112
   }
  ]
 }
