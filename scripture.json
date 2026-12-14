@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-14T12:46:27Z",
+ "generated": "2026-12-14T14:58:37Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-14T14:00:00Z",
+   "reference": "Proverbs 24:3",
+   "text": "Through wisdom is an house builded; and by understanding it is established:",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-14T14:00:00Z",
+   "translation": "KJV",
+   "n": 351
+  },
+  {
+   "id": "2026-12-14T13:00:00Z",
+   "reference": "Psalm 23:4",
+   "text": "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-14T13:00:00Z",
+   "translation": "KJV",
+   "n": 350
+  },
   {
    "id": "2026-12-14T12:00:00Z",
    "reference": "Isaiah 9:6",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-04T15:00:00Z",
    "translation": "KJV",
    "n": 112
-  },
-  {
-   "id": "2026-12-04T14:00:00Z",
-   "reference": "Hebrews 11:3",
-   "text": "Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-04T14:00:00Z",
-   "translation": "KJV",
-   "n": 111
-  },
-  {
-   "id": "2026-12-04T13:00:00Z",
-   "reference": "Proverbs 16:9",
-   "text": "A man’s heart deviseth his way: but the LORD directeth his steps.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-04T13:00:00Z",
-   "translation": "KJV",
-   "n": 110
   }
  ]
 }
