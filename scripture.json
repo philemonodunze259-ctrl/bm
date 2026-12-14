@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-13T22:10:27Z",
+ "generated": "2026-12-14T00:02:08Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-14T00:00:00Z",
+   "reference": "Psalm 84:10",
+   "text": "For a day in thy courts is better than a thousand. I had rather be a doorkeeper in the house of my God, than to dwell in the tents of wickedness.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-14T00:00:00Z",
+   "translation": "KJV",
+   "n": 337
+  },
+  {
+   "id": "2026-12-13T23:00:00Z",
+   "reference": "1 John 3:1",
+   "text": "Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: therefore the world knoweth us not, because it knew him not.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-13T23:00:00Z",
+   "translation": "KJV",
+   "n": 336
+  },
   {
    "id": "2026-12-13T22:00:00Z",
    "reference": "Psalm 39:7",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-04T01:00:00Z",
    "translation": "KJV",
    "n": 98
-  },
-  {
-   "id": "2026-12-04T00:00:00Z",
-   "reference": "Romans 8:31",
-   "text": "What shall we then say to these things? If God be for us, who can be against us?",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-04T00:00:00Z",
-   "translation": "KJV",
-   "n": 97
-  },
-  {
-   "id": "2026-12-03T23:00:00Z",
-   "reference": "2 Corinthians 12:9",
-   "text": "And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-03T23:00:00Z",
-   "translation": "KJV",
-   "n": 96
   }
  ]
 }
