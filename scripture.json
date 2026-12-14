@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-14T03:41:37Z",
+ "generated": "2026-12-14T05:53:24Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-14T05:00:00Z",
+   "reference": "Galatians 2:20",
+   "text": "I am crucified with Christ: nevertheless I live; yet not I, but Christ liveth in me: and the life which I now live in the flesh I live by the faith of the Son of God, who loved me, and gave himself for me.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-14T05:00:00Z",
+   "translation": "KJV",
+   "n": 342
+  },
+  {
+   "id": "2026-12-14T04:00:00Z",
+   "reference": "Psalm 25:4-5",
+   "text": "Shew me thy ways, O LORD; teach me thy paths. Lead me in thy truth, and teach me: for thou art the God of my salvation; on thee do I wait all the day.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-14T04:00:00Z",
+   "translation": "KJV",
+   "n": 341
+  },
   {
    "id": "2026-12-14T03:00:00Z",
    "reference": "Proverbs 16:3",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-04T06:00:00Z",
    "translation": "KJV",
    "n": 103
-  },
-  {
-   "id": "2026-12-04T05:00:00Z",
-   "reference": "Zephaniah 3:17",
-   "text": "The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-04T05:00:00Z",
-   "translation": "KJV",
-   "n": 102
-  },
-  {
-   "id": "2026-12-04T04:00:00Z",
-   "reference": "Colossians 3:15",
-   "text": "And let the peace of God rule in your hearts, to the which also ye are called in one body; and be ye thankful.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-04T04:00:00Z",
-   "translation": "KJV",
-   "n": 101
   }
  ]
 }
