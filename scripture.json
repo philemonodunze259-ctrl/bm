@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-14T20:25:43Z",
+ "generated": "2026-12-14T22:08:31Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-14T22:00:00Z",
+   "reference": "Psalm 135:3",
+   "text": "Praise the LORD; for the LORD is good: sing praises unto his name; for it is pleasant.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-14T22:00:00Z",
+   "translation": "KJV",
+   "n": 359
+  },
+  {
+   "id": "2026-12-14T21:00:00Z",
+   "reference": "Jeremiah 31:3",
+   "text": "The LORD hath appeared of old unto me, saying, Yea, I have loved thee with an everlasting love: therefore with lovingkindness have I drawn thee.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-14T21:00:00Z",
+   "translation": "KJV",
+   "n": 358
+  },
   {
    "id": "2026-12-14T20:00:00Z",
    "reference": "Psalm 71:14",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-04T23:00:00Z",
    "translation": "KJV",
    "n": 120
-  },
-  {
-   "id": "2026-12-04T22:00:00Z",
-   "reference": "Mark 6:50",
-   "text": "For they all saw him, and were troubled. And immediately he talked with them, and saith unto them, Be of good cheer: it is I; be not afraid.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-04T22:00:00Z",
-   "translation": "KJV",
-   "n": 119
-  },
-  {
-   "id": "2026-12-04T21:00:00Z",
-   "reference": "Isaiah 33:2",
-   "text": "O LORD, be gracious unto us; we have waited for thee: be thou their arm every morning, our salvation also in the time of trouble.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-04T21:00:00Z",
-   "translation": "KJV",
-   "n": 118
   }
  ]
 }
