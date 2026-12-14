@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-14T05:53:24Z",
+ "generated": "2026-12-14T08:21:53Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-14T08:00:00Z",
+   "reference": "Psalm 130:4",
+   "text": "But there is forgiveness with thee, that thou mayest be feared.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-14T08:00:00Z",
+   "translation": "KJV",
+   "n": 345
+  },
+  {
+   "id": "2026-12-14T07:00:00Z",
+   "reference": "Psalm 51:12",
+   "text": "Restore unto me the joy of thy salvation; and uphold me with thy free spirit.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-14T07:00:00Z",
+   "translation": "KJV",
+   "n": 344
+  },
+  {
+   "id": "2026-12-14T06:00:00Z",
+   "reference": "Isaiah 60:1",
+   "text": "Arise, shine; for thy light is come, and the glory of the LORD is risen upon thee.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-14T06:00:00Z",
+   "translation": "KJV",
+   "n": 343
+  },
   {
    "id": "2026-12-14T05:00:00Z",
    "reference": "Galatians 2:20",
@@ -2372,36 +2402,6 @@
    "date": "2026-12-04T09:00:00Z",
    "translation": "KJV",
    "n": 106
-  },
-  {
-   "id": "2026-12-04T08:00:00Z",
-   "reference": "1 John 3:18",
-   "text": "My little children, let us not love in word, neither in tongue; but in deed and in truth.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-04T08:00:00Z",
-   "translation": "KJV",
-   "n": 105
-  },
-  {
-   "id": "2026-12-04T07:00:00Z",
-   "reference": "Romans 15:4",
-   "text": "For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-04T07:00:00Z",
-   "translation": "KJV",
-   "n": 104
-  },
-  {
-   "id": "2026-12-04T06:00:00Z",
-   "reference": "Luke 1:30-33",
-   "text": "And the angel said unto her, Fear not, Mary: for thou hast found favour with God. And, behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS. He shall be great, and shall be called the Son of the Highest: and the Lord God shall give unto him the throne of his father David: And he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-04T06:00:00Z",
-   "translation": "KJV",
-   "n": 103
   }
  ]
 }
