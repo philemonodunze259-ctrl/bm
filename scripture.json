@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-14T00:02:08Z",
+ "generated": "2026-12-14T01:44:27Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-14T01:00:00Z",
+   "reference": "Psalm 144:1",
+   "text": "Blessed be the LORD my strength, which teacheth my hands to war, and my fingers to fight:",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-14T01:00:00Z",
+   "translation": "KJV",
+   "n": 338
+  },
   {
    "id": "2026-12-14T00:00:00Z",
    "reference": "Psalm 84:10",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-04T02:00:00Z",
    "translation": "KJV",
    "n": 99
-  },
-  {
-   "id": "2026-12-04T01:00:00Z",
-   "reference": "Proverbs 1:7",
-   "text": "The fear of the LORD is the beginning of knowledge: but fools despise wisdom and instruction.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-04T01:00:00Z",
-   "translation": "KJV",
-   "n": 98
   }
  ]
 }
