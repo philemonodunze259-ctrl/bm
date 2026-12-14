@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-14T16:42:07Z",
+ "generated": "2026-12-14T18:22:34Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-14T18:00:00Z",
+   "reference": "Titus 2:11",
+   "text": "For the grace of God that bringeth salvation hath appeared to all men,",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-14T18:00:00Z",
+   "translation": "KJV",
+   "n": 355
+  },
+  {
+   "id": "2026-12-14T17:00:00Z",
+   "reference": "Psalm 107:1",
+   "text": "O give thanks unto the LORD, for he is good: for his mercy endureth for ever.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-14T17:00:00Z",
+   "translation": "KJV",
+   "n": 354
+  },
   {
    "id": "2026-12-14T16:00:00Z",
    "reference": "Romans 10:17",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-04T19:00:00Z",
    "translation": "KJV",
    "n": 116
-  },
-  {
-   "id": "2026-12-04T18:00:00Z",
-   "reference": "Malachi 3:1",
-   "text": "Behold, I will send my messenger, and he shall prepare the way before me: and the Lord, whom ye seek, shall suddenly come to his temple, even the messenger of the covenant, whom ye delight in: behold, he shall come, saith the LORD of hosts.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-04T18:00:00Z",
-   "translation": "KJV",
-   "n": 115
-  },
-  {
-   "id": "2026-12-04T17:00:00Z",
-   "reference": "Micah 7:18-19",
-   "text": "Who is a God like unto thee, that pardoneth iniquity, and passeth by the transgression of the remnant of his heritage? he retaineth not his anger for ever, because he delighteth in mercy. He will turn again, he will have compassion upon us; he will subdue our iniquities; and thou wilt cast all their sins into the depths of the sea.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-04T17:00:00Z",
-   "translation": "KJV",
-   "n": 114
   }
  ]
 }
