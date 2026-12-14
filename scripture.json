@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-14T10:56:03Z",
+ "generated": "2026-12-14T12:46:27Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-14T12:00:00Z",
+   "reference": "Isaiah 9:6",
+   "text": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-14T12:00:00Z",
+   "translation": "KJV",
+   "n": 349
+  },
+  {
+   "id": "2026-12-14T11:00:00Z",
+   "reference": "Psalm 67:3",
+   "text": "Let the people praise thee, O God; let all the people praise thee.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-14T11:00:00Z",
+   "translation": "KJV",
+   "n": 348
+  },
   {
    "id": "2026-12-14T10:00:00Z",
    "reference": "Romans 8:38-39",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-04T13:00:00Z",
    "translation": "KJV",
    "n": 110
-  },
-  {
-   "id": "2026-12-04T12:00:00Z",
-   "reference": "Luke 1:78-79",
-   "text": "Through the tender mercy of our God; whereby the dayspring from on high hath visited us, To give light to them that sit in darkness and in the shadow of death, to guide our feet into the way of peace.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-04T12:00:00Z",
-   "translation": "KJV",
-   "n": 109
-  },
-  {
-   "id": "2026-12-04T11:00:00Z",
-   "reference": "Isaiah 51:7",
-   "text": "Hearken unto me, ye that know righteousness, the people in whose heart is my law; fear ye not the reproach of men, neither be ye afraid of their revilings.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-04T11:00:00Z",
-   "translation": "KJV",
-   "n": 108
   }
  ]
 }
