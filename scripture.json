@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-15T10:50:50Z",
+ "generated": "2026-12-15T12:34:41Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-15T12:00:00Z",
+   "reference": "Malachi 3:1",
+   "text": "Behold, I will send my messenger, and he shall prepare the way before me: and the Lord, whom ye seek, shall suddenly come to his temple, even the messenger of the covenant, whom ye delight in: behold, he shall come, saith the LORD of hosts.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-15T12:00:00Z",
+   "translation": "KJV",
+   "n": 373
+  },
+  {
+   "id": "2026-12-15T11:00:00Z",
+   "reference": "Joshua 1:7",
+   "text": "Only be thou strong and very courageous, that thou mayest observe to do according to all the law, which Moses my servant commanded thee: turn not from it to the right hand or to the left, that thou mayest prosper whithersoever thou goest.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-15T11:00:00Z",
+   "translation": "KJV",
+   "n": 372
+  },
   {
    "id": "2026-12-15T10:00:00Z",
    "reference": "Psalm 27:1",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-05T13:00:00Z",
    "translation": "KJV",
    "n": 134
-  },
-  {
-   "id": "2026-12-05T12:00:00Z",
-   "reference": "Isaiah 60:1",
-   "text": "Arise, shine; for thy light is come, and the glory of the LORD is risen upon thee.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-05T12:00:00Z",
-   "translation": "KJV",
-   "n": 133
-  },
-  {
-   "id": "2026-12-05T11:00:00Z",
-   "reference": "Psalm 48:14",
-   "text": "For this God is our God for ever and ever: he will be our guide even unto death.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-05T11:00:00Z",
-   "translation": "KJV",
-   "n": 132
   }
  ]
 }
