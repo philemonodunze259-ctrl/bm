@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-15T14:54:41Z",
+ "generated": "2026-12-15T16:40:59Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-15T16:00:00Z",
+   "reference": "Psalm 90:14",
+   "text": "O satisfy us early with thy mercy; that we may rejoice and be glad all our days.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-15T16:00:00Z",
+   "translation": "KJV",
+   "n": 377
+  },
+  {
+   "id": "2026-12-15T15:00:00Z",
+   "reference": "Psalm 9:1",
+   "text": "I will praise thee, O LORD, with my whole heart; I will shew forth all thy marvellous works.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-15T15:00:00Z",
+   "translation": "KJV",
+   "n": 376
+  },
   {
    "id": "2026-12-15T14:00:00Z",
    "reference": "Hebrews 12:2",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-05T17:00:00Z",
    "translation": "KJV",
    "n": 138
-  },
-  {
-   "id": "2026-12-05T16:00:00Z",
-   "reference": "Isaiah 25:9",
-   "text": "And it shall be said in that day, Lo, this is our God; we have waited for him, and he will save us: this is the LORD; we have waited for him, we will be glad and rejoice in his salvation.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-05T16:00:00Z",
-   "translation": "KJV",
-   "n": 137
-  },
-  {
-   "id": "2026-12-05T15:00:00Z",
-   "reference": "Jeremiah 31:34",
-   "text": "And they shall teach no more every man his neighbour, and every man his brother, saying, Know the LORD: for they shall all know me, from the least of them unto the greatest of them, saith the LORD; for I will forgive their iniquity, and I will remember their sin no more.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-05T15:00:00Z",
-   "translation": "KJV",
-   "n": 136
   }
  ]
 }
