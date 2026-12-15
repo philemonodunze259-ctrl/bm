@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-15T06:41:13Z",
+ "generated": "2026-12-15T09:03:11Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-15T09:00:00Z",
+   "reference": "Psalm 103:1",
+   "text": "Bless the LORD, O my soul: and all that is within me, bless his holy name.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-15T09:00:00Z",
+   "translation": "KJV",
+   "n": 370
+  },
+  {
+   "id": "2026-12-15T08:00:00Z",
+   "reference": "1 Corinthians 13:4-7",
+   "text": "Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up, Doth not behave itself unseemly, seeketh not her own, is not easily provoked, thinketh no evil; Rejoiceth not in iniquity, but rejoiceth in the truth; Beareth all things, believeth all things, hopeth all things, endureth all things.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-15T08:00:00Z",
+   "translation": "KJV",
+   "n": 369
+  },
+  {
+   "id": "2026-12-15T07:00:00Z",
+   "reference": "Psalm 62:5",
+   "text": "My soul, wait thou only upon God; for my expectation is from him.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-15T07:00:00Z",
+   "translation": "KJV",
+   "n": 368
+  },
   {
    "id": "2026-12-15T06:00:00Z",
    "reference": "Luke 1:46-47",
@@ -2372,36 +2402,6 @@
    "date": "2026-12-05T10:00:00Z",
    "translation": "KJV",
    "n": 131
-  },
-  {
-   "id": "2026-12-05T09:00:00Z",
-   "reference": "2 Timothy 1:7",
-   "text": "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-05T09:00:00Z",
-   "translation": "KJV",
-   "n": 130
-  },
-  {
-   "id": "2026-12-05T08:00:00Z",
-   "reference": "Habakkuk 3:19",
-   "text": "The LORD God is my strength, and he will make my feet like hinds’ feet, and he will make me to walk upon mine high places. To the chief singer on my stringed instruments.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-05T08:00:00Z",
-   "translation": "KJV",
-   "n": 129
-  },
-  {
-   "id": "2026-12-05T07:00:00Z",
-   "reference": "Psalm 150:6",
-   "text": "Let every thing that hath breath praise the LORD. Praise ye the LORD.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-05T07:00:00Z",
-   "translation": "KJV",
-   "n": 128
   }
  ]
 }
