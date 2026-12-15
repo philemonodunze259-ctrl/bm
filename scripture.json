@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-15T09:03:11Z",
+ "generated": "2026-12-15T10:50:50Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-15T10:00:00Z",
+   "reference": "Psalm 27:1",
+   "text": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-15T10:00:00Z",
+   "translation": "KJV",
+   "n": 371
+  },
   {
    "id": "2026-12-15T09:00:00Z",
    "reference": "Psalm 103:1",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-05T11:00:00Z",
    "translation": "KJV",
    "n": 132
-  },
-  {
-   "id": "2026-12-05T10:00:00Z",
-   "reference": "Proverbs 25:11",
-   "text": "A word fitly spoken is like apples of gold in pictures of silver.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-05T10:00:00Z",
-   "translation": "KJV",
-   "n": 131
   }
  ]
 }
