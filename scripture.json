@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-15T16:40:59Z",
+ "generated": "2026-12-15T18:21:59Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-15T18:00:00Z",
+   "reference": "Luke 1:78-79",
+   "text": "Through the tender mercy of our God; whereby the dayspring from on high hath visited us, To give light to them that sit in darkness and in the shadow of death, to guide our feet into the way of peace.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-15T18:00:00Z",
+   "translation": "KJV",
+   "n": 379
+  },
+  {
+   "id": "2026-12-15T17:00:00Z",
+   "reference": "Psalm 32:1",
+   "text": "Blessed is he whose transgression is forgiven, whose sin is covered.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-15T17:00:00Z",
+   "translation": "KJV",
+   "n": 378
+  },
   {
    "id": "2026-12-15T16:00:00Z",
    "reference": "Psalm 90:14",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-05T19:00:00Z",
    "translation": "KJV",
    "n": 140
-  },
-  {
-   "id": "2026-12-05T18:00:00Z",
-   "reference": "Psalm 24:7",
-   "text": "Lift up your heads, O ye gates; and be ye lift up, ye everlasting doors; and the King of glory shall come in.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-05T18:00:00Z",
-   "translation": "KJV",
-   "n": 139
-  },
-  {
-   "id": "2026-12-05T17:00:00Z",
-   "reference": "1 John 4:8",
-   "text": "He that loveth not knoweth not God; for God is love.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-05T17:00:00Z",
-   "translation": "KJV",
-   "n": 138
   }
  ]
 }
