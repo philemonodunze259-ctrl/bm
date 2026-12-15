@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-14T22:08:31Z",
+ "generated": "2026-12-15T00:13:47Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-15T00:00:00Z",
+   "reference": "Psalm 112:7",
+   "text": "He shall not be afraid of evil tidings: his heart is fixed, trusting in the LORD.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-15T00:00:00Z",
+   "translation": "KJV",
+   "n": 361
+  },
+  {
+   "id": "2026-12-14T23:00:00Z",
+   "reference": "Psalm 138:3",
+   "text": "In the day when I cried thou answeredst me, and strengthenedst me with strength in my soul.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-14T23:00:00Z",
+   "translation": "KJV",
+   "n": 360
+  },
   {
    "id": "2026-12-14T22:00:00Z",
    "reference": "Psalm 135:3",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-05T01:00:00Z",
    "translation": "KJV",
    "n": 122
-  },
-  {
-   "id": "2026-12-05T00:00:00Z",
-   "reference": "John 16:13",
-   "text": "Howbeit when he, the Spirit of truth, is come, he will guide you into all truth: for he shall not speak of himself; but whatsoever he shall hear, that shall he speak: and he will shew you things to come.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-05T00:00:00Z",
-   "translation": "KJV",
-   "n": 121
-  },
-  {
-   "id": "2026-12-04T23:00:00Z",
-   "reference": "Proverbs 11:2",
-   "text": "When pride cometh, then cometh shame: but with the lowly is wisdom.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-04T23:00:00Z",
-   "translation": "KJV",
-   "n": 120
   }
  ]
 }
