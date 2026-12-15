@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-15T12:34:41Z",
+ "generated": "2026-12-15T14:54:41Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-15T14:00:00Z",
+   "reference": "Hebrews 12:2",
+   "text": "Looking unto Jesus the author and finisher of our faith; who for the joy that was set before him endured the cross, despising the shame, and is set down at the right hand of the throne of God.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-15T14:00:00Z",
+   "translation": "KJV",
+   "n": 375
+  },
+  {
+   "id": "2026-12-15T13:00:00Z",
+   "reference": "John 8:12",
+   "text": "Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-15T13:00:00Z",
+   "translation": "KJV",
+   "n": 374
+  },
   {
    "id": "2026-12-15T12:00:00Z",
    "reference": "Malachi 3:1",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-05T15:00:00Z",
    "translation": "KJV",
    "n": 136
-  },
-  {
-   "id": "2026-12-05T14:00:00Z",
-   "reference": "1 Thessalonians 5:16",
-   "text": "Rejoice evermore.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-05T14:00:00Z",
-   "translation": "KJV",
-   "n": 135
-  },
-  {
-   "id": "2026-12-05T13:00:00Z",
-   "reference": "2 Corinthians 4:15",
-   "text": "For all things are for your sakes, that the abundant grace might through the thanksgiving of many redound to the glory of God.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-05T13:00:00Z",
-   "translation": "KJV",
-   "n": 134
   }
  ]
 }
