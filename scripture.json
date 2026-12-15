@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-15T18:21:59Z",
+ "generated": "2026-12-15T20:21:13Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-15T20:00:00Z",
+   "reference": "Psalm 34:1",
+   "text": "I will bless the LORD at all times: his praise shall continually be in my mouth.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-15T20:00:00Z",
+   "translation": "KJV",
+   "n": 381
+  },
+  {
+   "id": "2026-12-15T19:00:00Z",
+   "reference": "1 John 4:10",
+   "text": "Herein is love, not that we loved God, but that he loved us, and sent his Son to be the propitiation for our sins.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-15T19:00:00Z",
+   "translation": "KJV",
+   "n": 380
+  },
   {
    "id": "2026-12-15T18:00:00Z",
    "reference": "Luke 1:78-79",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-05T21:00:00Z",
    "translation": "KJV",
    "n": 142
-  },
-  {
-   "id": "2026-12-05T20:00:00Z",
-   "reference": "Proverbs 3:25-26",
-   "text": "Be not afraid of sudden fear, neither of the desolation of the wicked, when it cometh. For the LORD shall be thy confidence, and shall keep thy foot from being taken.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-05T20:00:00Z",
-   "translation": "KJV",
-   "n": 141
-  },
-  {
-   "id": "2026-12-05T19:00:00Z",
-   "reference": "Colossians 1:11",
-   "text": "Strengthened with all might, according to his glorious power, unto all patience and longsuffering with joyfulness;",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-05T19:00:00Z",
-   "translation": "KJV",
-   "n": 140
   }
  ]
 }
