@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-15T20:21:13Z",
+ "generated": "2026-12-15T22:18:46Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-15T22:00:00Z",
+   "reference": "Deuteronomy 31:8",
+   "text": "And the LORD, he it is that doth go before thee; he will be with thee, he will not fail thee, neither forsake thee: fear not, neither be dismayed.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-15T22:00:00Z",
+   "translation": "KJV",
+   "n": 383
+  },
+  {
+   "id": "2026-12-15T21:00:00Z",
+   "reference": "Psalm 119:28",
+   "text": "My soul melteth for heaviness: strengthen thou me according unto thy word.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-15T21:00:00Z",
+   "translation": "KJV",
+   "n": 382
+  },
   {
    "id": "2026-12-15T20:00:00Z",
    "reference": "Psalm 34:1",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-05T23:00:00Z",
    "translation": "KJV",
    "n": 144
-  },
-  {
-   "id": "2026-12-05T22:00:00Z",
-   "reference": "Isaiah 30:21",
-   "text": "And thine ears shall hear a word behind thee, saying, This is the way, walk ye in it, when ye turn to the right hand, and when ye turn to the left.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-05T22:00:00Z",
-   "translation": "KJV",
-   "n": 143
-  },
-  {
-   "id": "2026-12-05T21:00:00Z",
-   "reference": "Ecclesiastes 4:9",
-   "text": "Two are better than one; because they have a good reward for their labour.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-05T21:00:00Z",
-   "translation": "KJV",
-   "n": 142
   }
  ]
 }
