@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-16T19:41:32Z",
+ "generated": "2026-12-16T20:44:28Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-16T20:00:00Z",
+   "reference": "Isaiah 54:4",
+   "text": "Fear not; for thou shalt not be ashamed: neither be thou confounded; for thou shalt not be put to shame: for thou shalt forget the shame of thy youth, and shalt not remember the reproach of thy widowhood any more.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-16T20:00:00Z",
+   "translation": "KJV",
+   "n": 405
+  },
   {
    "id": "2026-12-16T19:00:00Z",
    "reference": "2 Samuel 22:33",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-06T21:00:00Z",
    "translation": "KJV",
    "n": 166
-  },
-  {
-   "id": "2026-12-06T20:00:00Z",
-   "reference": "Isaiah 48:17",
-   "text": "Thus saith the LORD, thy Redeemer, the Holy One of Israel; I am the LORD thy God which teacheth thee to profit, which leadeth thee by the way that thou shouldest go.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-06T20:00:00Z",
-   "translation": "KJV",
-   "n": 165
   }
  ]
 }
