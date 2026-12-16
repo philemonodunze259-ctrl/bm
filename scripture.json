@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-16T09:54:23Z",
+ "generated": "2026-12-16T10:52:44Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-16T10:00:00Z",
+   "reference": "Psalm 111:10",
+   "text": "The fear of the LORD is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-16T10:00:00Z",
+   "translation": "KJV",
+   "n": 395
+  },
   {
    "id": "2026-12-16T09:00:00Z",
    "reference": "1 Chronicles 28:20",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-06T11:00:00Z",
    "translation": "KJV",
    "n": 156
-  },
-  {
-   "id": "2026-12-06T10:00:00Z",
-   "reference": "Luke 1:37",
-   "text": "For with God nothing shall be impossible.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-06T10:00:00Z",
-   "translation": "KJV",
-   "n": 155
   }
  ]
 }
