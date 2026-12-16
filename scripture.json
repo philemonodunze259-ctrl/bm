@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-16T05:44:18Z",
+ "generated": "2026-12-16T06:56:17Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-16T06:00:00Z",
+   "reference": "Romans 13:11",
+   "text": "And that, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we believed.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-16T06:00:00Z",
+   "translation": "KJV",
+   "n": 391
+  },
   {
    "id": "2026-12-16T05:00:00Z",
    "reference": "Psalm 119:114",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-06T07:00:00Z",
    "translation": "KJV",
    "n": 152
-  },
-  {
-   "id": "2026-12-06T06:00:00Z",
-   "reference": "Luke 1:46-47",
-   "text": "And Mary said, My soul doth magnify the Lord, And my spirit hath rejoiced in God my Saviour.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-06T06:00:00Z",
-   "translation": "KJV",
-   "n": 151
   }
  ]
 }
