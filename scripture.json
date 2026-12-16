@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-16T06:56:17Z",
+ "generated": "2026-12-16T07:58:47Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-16T07:00:00Z",
+   "reference": "Psalm 63:1",
+   "text": "O God, thou art my God; early will I seek thee: my soul thirsteth for thee, my flesh longeth for thee in a dry and thirsty land, where no water is;",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-16T07:00:00Z",
+   "translation": "KJV",
+   "n": 392
+  },
   {
    "id": "2026-12-16T06:00:00Z",
    "reference": "Romans 13:11",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-06T08:00:00Z",
    "translation": "KJV",
    "n": 153
-  },
-  {
-   "id": "2026-12-06T07:00:00Z",
-   "reference": "Joshua 1:9",
-   "text": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-06T07:00:00Z",
-   "translation": "KJV",
-   "n": 152
   }
  ]
 }
