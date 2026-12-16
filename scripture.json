@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-16T22:38:00Z",
+ "generated": "2026-12-16T23:36:42Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-16T23:00:00Z",
+   "reference": "2 Timothy 4:7",
+   "text": "I have fought a good fight, I have finished my course, I have kept the faith:",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-16T23:00:00Z",
+   "translation": "KJV",
+   "n": 408
+  },
   {
    "id": "2026-12-16T22:00:00Z",
    "reference": "Psalm 86:11",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-07T00:00:00Z",
    "translation": "KJV",
    "n": 169
-  },
-  {
-   "id": "2026-12-06T23:00:00Z",
-   "reference": "Romans 15:13",
-   "text": "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-06T23:00:00Z",
-   "translation": "KJV",
-   "n": 168
   }
  ]
 }
