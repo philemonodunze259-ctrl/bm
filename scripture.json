@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-16T16:43:16Z",
+ "generated": "2026-12-16T17:37:53Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-16T17:00:00Z",
+   "reference": "Psalm 117:2",
+   "text": "For his merciful kindness is great toward us: and the truth of the LORD endureth for ever. Praise ye the LORD.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-16T17:00:00Z",
+   "translation": "KJV",
+   "n": 402
+  },
   {
    "id": "2026-12-16T16:00:00Z",
    "reference": "Psalm 42:11",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-06T18:00:00Z",
    "translation": "KJV",
    "n": 163
-  },
-  {
-   "id": "2026-12-06T17:00:00Z",
-   "reference": "Psalm 46:1",
-   "text": "God is our refuge and strength, a very present help in trouble.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-06T17:00:00Z",
-   "translation": "KJV",
-   "n": 162
   }
  ]
 }
