@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-16T13:58:06Z",
+ "generated": "2026-12-16T14:52:46Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-16T14:00:00Z",
+   "reference": "1 Peter 1:8",
+   "text": "Whom having not seen, ye love; in whom, though now ye see him not, yet believing, ye rejoice with joy unspeakable and full of glory:",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-16T14:00:00Z",
+   "translation": "KJV",
+   "n": 399
+  },
   {
    "id": "2026-12-16T13:00:00Z",
    "reference": "1 Chronicles 16:34",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-06T15:00:00Z",
    "translation": "KJV",
    "n": 160
-  },
-  {
-   "id": "2026-12-06T14:00:00Z",
-   "reference": "2 Corinthians 4:17",
-   "text": "For our light affliction, which is but for a moment, worketh for us a far more exceeding and eternal weight of glory;",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-06T14:00:00Z",
-   "translation": "KJV",
-   "n": 159
   }
  ]
 }
