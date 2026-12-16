@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-16T03:44:01Z",
+ "generated": "2026-12-16T04:46:46Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-16T04:00:00Z",
+   "reference": "Psalm 51:7",
+   "text": "Purge me with hyssop, and I shall be clean: wash me, and I shall be whiter than snow.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-16T04:00:00Z",
+   "translation": "KJV",
+   "n": 389
+  },
   {
    "id": "2026-12-16T03:00:00Z",
    "reference": "Zephaniah 3:17",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-06T05:00:00Z",
    "translation": "KJV",
    "n": 150
-  },
-  {
-   "id": "2026-12-06T04:00:00Z",
-   "reference": "1 John 4:7",
-   "text": "Beloved, let us love one another: for love is of God; and every one that loveth is born of God, and knoweth God.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-06T04:00:00Z",
-   "translation": "KJV",
-   "n": 149
   }
  ]
 }
