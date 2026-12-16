@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-16T17:37:53Z",
+ "generated": "2026-12-16T18:46:31Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-16T18:00:00Z",
+   "reference": "Jeremiah 33:14",
+   "text": "Behold, the days come, saith the LORD, that I will perform that good thing which I have promised unto the house of Israel and to the house of Judah.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-16T18:00:00Z",
+   "translation": "KJV",
+   "n": 403
+  },
   {
    "id": "2026-12-16T17:00:00Z",
    "reference": "Psalm 117:2",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-06T19:00:00Z",
    "translation": "KJV",
    "n": 164
-  },
-  {
-   "id": "2026-12-06T18:00:00Z",
-   "reference": "Romans 13:11",
-   "text": "And that, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we believed.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-06T18:00:00Z",
-   "translation": "KJV",
-   "n": 163
   }
  ]
 }
