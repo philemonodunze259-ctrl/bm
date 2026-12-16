@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-15T22:18:46Z",
+ "generated": "2026-12-16T00:16:33Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-16T00:00:00Z",
+   "reference": "Isaiah 30:21",
+   "text": "And thine ears shall hear a word behind thee, saying, This is the way, walk ye in it, when ye turn to the right hand, and when ye turn to the left.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-16T00:00:00Z",
+   "translation": "KJV",
+   "n": 385
+  },
+  {
+   "id": "2026-12-15T23:00:00Z",
+   "reference": "Proverbs 29:25",
+   "text": "The fear of man bringeth a snare: but whoso putteth his trust in the LORD shall be safe.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-15T23:00:00Z",
+   "translation": "KJV",
+   "n": 384
+  },
   {
    "id": "2026-12-15T22:00:00Z",
    "reference": "Deuteronomy 31:8",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-06T01:00:00Z",
    "translation": "KJV",
    "n": 146
-  },
-  {
-   "id": "2026-12-06T00:00:00Z",
-   "reference": "Psalm 118:1",
-   "text": "O give thanks unto the LORD; for he is good: because his mercy endureth for ever.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-06T00:00:00Z",
-   "translation": "KJV",
-   "n": 145
-  },
-  {
-   "id": "2026-12-05T23:00:00Z",
-   "reference": "Mark 10:27",
-   "text": "And Jesus looking upon them saith, With men it is impossible, but not with God: for with God all things are possible.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-05T23:00:00Z",
-   "translation": "KJV",
-   "n": 144
   }
  ]
 }
