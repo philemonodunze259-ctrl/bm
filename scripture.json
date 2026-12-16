@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-16T12:54:49Z",
+ "generated": "2026-12-16T13:58:06Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-16T13:00:00Z",
+   "reference": "1 Chronicles 16:34",
+   "text": "O give thanks unto the LORD; for he is good; for his mercy endureth for ever.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-16T13:00:00Z",
+   "translation": "KJV",
+   "n": 398
+  },
   {
    "id": "2026-12-16T12:00:00Z",
    "reference": "Zechariah 9:9",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-06T14:00:00Z",
    "translation": "KJV",
    "n": 159
-  },
-  {
-   "id": "2026-12-06T13:00:00Z",
-   "reference": "Psalm 86:5",
-   "text": "For thou, Lord, art good, and ready to forgive; and plenteous in mercy unto all them that call upon thee.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-06T13:00:00Z",
-   "translation": "KJV",
-   "n": 158
   }
  ]
 }
