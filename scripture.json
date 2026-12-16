@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-16T10:52:44Z",
+ "generated": "2026-12-16T11:48:33Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-16T11:00:00Z",
+   "reference": "Proverbs 16:9",
+   "text": "A man’s heart deviseth his way: but the LORD directeth his steps.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-16T11:00:00Z",
+   "translation": "KJV",
+   "n": 396
+  },
   {
    "id": "2026-12-16T10:00:00Z",
    "reference": "Psalm 111:10",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-06T12:00:00Z",
    "translation": "KJV",
    "n": 157
-  },
-  {
-   "id": "2026-12-06T11:00:00Z",
-   "reference": "Isaiah 12:4",
-   "text": "And in that day shall ye say, Praise the LORD, call upon his name, declare his doings among the people, make mention that his name is exalted.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-06T11:00:00Z",
-   "translation": "KJV",
-   "n": 156
   }
  ]
 }
