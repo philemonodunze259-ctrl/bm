@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-16T07:58:47Z",
+ "generated": "2026-12-16T08:57:58Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-16T08:00:00Z",
+   "reference": "Isaiah 33:2",
+   "text": "O LORD, be gracious unto us; we have waited for thee: be thou their arm every morning, our salvation also in the time of trouble.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-16T08:00:00Z",
+   "translation": "KJV",
+   "n": 393
+  },
   {
    "id": "2026-12-16T07:00:00Z",
    "reference": "Psalm 63:1",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-06T09:00:00Z",
    "translation": "KJV",
    "n": 154
-  },
-  {
-   "id": "2026-12-06T08:00:00Z",
-   "reference": "Proverbs 18:15",
-   "text": "The heart of the prudent getteth knowledge; and the ear of the wise seeketh knowledge.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-06T08:00:00Z",
-   "translation": "KJV",
-   "n": 153
   }
  ]
 }
