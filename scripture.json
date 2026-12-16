@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-16T21:41:10Z",
+ "generated": "2026-12-16T22:38:00Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-16T22:00:00Z",
+   "reference": "Psalm 86:11",
+   "text": "Teach me thy way, O LORD; I will walk in thy truth: unite my heart to fear thy name.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-16T22:00:00Z",
+   "translation": "KJV",
+   "n": 407
+  },
   {
    "id": "2026-12-16T21:00:00Z",
    "reference": "Proverbs 9:10",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-06T23:00:00Z",
    "translation": "KJV",
    "n": 168
-  },
-  {
-   "id": "2026-12-06T22:00:00Z",
-   "reference": "Psalm 30:12",
-   "text": "To the end that my glory may sing praise to thee, and not be silent. O LORD my God, I will give thanks unto thee for ever.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-06T22:00:00Z",
-   "translation": "KJV",
-   "n": 167
   }
  ]
 }
