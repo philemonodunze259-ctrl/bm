@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-16T18:46:31Z",
+ "generated": "2026-12-16T19:41:32Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-16T19:00:00Z",
+   "reference": "2 Samuel 22:33",
+   "text": "God is my strength and power: and he maketh my way perfect.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-16T19:00:00Z",
+   "translation": "KJV",
+   "n": 404
+  },
   {
    "id": "2026-12-16T18:00:00Z",
    "reference": "Jeremiah 33:14",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-06T20:00:00Z",
    "translation": "KJV",
    "n": 165
-  },
-  {
-   "id": "2026-12-06T19:00:00Z",
-   "reference": "Proverbs 22:6",
-   "text": "Train up a child in the way he should go: and when he is old, he will not depart from it.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-06T19:00:00Z",
-   "translation": "KJV",
-   "n": 164
   }
  ]
 }
