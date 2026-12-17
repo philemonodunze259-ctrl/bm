@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-17T22:37:59Z",
+ "generated": "2026-12-17T23:35:13Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-17T23:00:00Z",
+   "reference": "John 16:24",
+   "text": "Hitherto have ye asked nothing in my name: ask, and ye shall receive, that your joy may be full.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-17T23:00:00Z",
+   "translation": "KJV",
+   "n": 432
+  },
   {
    "id": "2026-12-17T22:00:00Z",
    "reference": "Philippians 4:6",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-08T00:00:00Z",
    "translation": "KJV",
    "n": 193
-  },
-  {
-   "id": "2026-12-07T23:00:00Z",
-   "reference": "1 Corinthians 13:13",
-   "text": "And now abideth faith, hope, charity, these three; but the greatest of these is charity.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-07T23:00:00Z",
-   "translation": "KJV",
-   "n": 192
   }
  ]
 }
