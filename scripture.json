@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-17T12:52:54Z",
+ "generated": "2026-12-17T13:58:34Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-17T13:00:00Z",
+   "reference": "2 Corinthians 5:17",
+   "text": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-17T13:00:00Z",
+   "translation": "KJV",
+   "n": 422
+  },
   {
    "id": "2026-12-17T12:00:00Z",
    "reference": "Isaiah 40:3",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-07T14:00:00Z",
    "translation": "KJV",
    "n": 183
-  },
-  {
-   "id": "2026-12-07T13:00:00Z",
-   "reference": "Psalm 103:11",
-   "text": "For as the heaven is high above the earth, so great is his mercy toward them that fear him.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-07T13:00:00Z",
-   "translation": "KJV",
-   "n": 182
   }
  ]
 }
