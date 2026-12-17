@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-17T19:42:36Z",
+ "generated": "2026-12-17T20:41:28Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-17T20:00:00Z",
+   "reference": "Psalm 48:14",
+   "text": "For this God is our God for ever and ever: he will be our guide even unto death.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-17T20:00:00Z",
+   "translation": "KJV",
+   "n": 429
+  },
   {
    "id": "2026-12-17T19:00:00Z",
    "reference": "Proverbs 21:23",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-07T21:00:00Z",
    "translation": "KJV",
    "n": 190
-  },
-  {
-   "id": "2026-12-07T20:00:00Z",
-   "reference": "Philippians 1:3",
-   "text": "I thank my God upon every remembrance of you,",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-07T20:00:00Z",
-   "translation": "KJV",
-   "n": 189
   }
  ]
 }
