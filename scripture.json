@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-17T15:41:46Z",
+ "generated": "2026-12-17T16:45:12Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-17T16:00:00Z",
+   "reference": "Psalm 113:3",
+   "text": "From the rising of the sun unto the going down of the same the LORD’S name is to be praised.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-17T16:00:00Z",
+   "translation": "KJV",
+   "n": 425
+  },
   {
    "id": "2026-12-17T15:00:00Z",
    "reference": "John 15:12",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-07T17:00:00Z",
    "translation": "KJV",
    "n": 186
-  },
-  {
-   "id": "2026-12-07T16:00:00Z",
-   "reference": "Deuteronomy 31:6",
-   "text": "Be strong and of a good courage, fear not, nor be afraid of them: for the LORD thy God, he it is that doth go with thee; he will not fail thee, nor forsake thee.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-07T16:00:00Z",
-   "translation": "KJV",
-   "n": 185
   }
  ]
 }
