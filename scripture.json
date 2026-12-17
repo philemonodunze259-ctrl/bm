@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-17T17:38:01Z",
+ "generated": "2026-12-17T18:46:33Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-17T18:00:00Z",
+   "reference": "Luke 21:28",
+   "text": "And when these things begin to come to pass, then look up, and lift up your heads; for your redemption draweth nigh.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-17T18:00:00Z",
+   "translation": "KJV",
+   "n": 427
+  },
   {
    "id": "2026-12-17T17:00:00Z",
    "reference": "1 Chronicles 16:11",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-07T19:00:00Z",
    "translation": "KJV",
    "n": 188
-  },
-  {
-   "id": "2026-12-07T18:00:00Z",
-   "reference": "Isaiah 40:3",
-   "text": "The voice of him that crieth in the wilderness, Prepare ye the way of the LORD, make straight in the desert a highway for our God.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-07T18:00:00Z",
-   "translation": "KJV",
-   "n": 187
   }
  ]
 }
