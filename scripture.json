@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-17T00:57:49Z",
+ "generated": "2026-12-17T01:54:16Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-17T01:00:00Z",
+   "reference": "Romans 14:17",
+   "text": "For the kingdom of God is not meat and drink; but righteousness, and peace, and joy in the Holy Ghost.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-17T01:00:00Z",
+   "translation": "KJV",
+   "n": 410
+  },
   {
    "id": "2026-12-17T00:00:00Z",
    "reference": "2 Corinthians 4:15",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-07T02:00:00Z",
    "translation": "KJV",
    "n": 171
-  },
-  {
-   "id": "2026-12-07T01:00:00Z",
-   "reference": "Titus 2:13",
-   "text": "Looking for that blessed hope, and the glorious appearing of the great God and our Saviour Jesus Christ;",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-07T01:00:00Z",
-   "translation": "KJV",
-   "n": 170
   }
  ]
 }
