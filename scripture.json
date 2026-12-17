@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-16T23:36:42Z",
+ "generated": "2026-12-17T00:57:49Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-17T00:00:00Z",
+   "reference": "2 Corinthians 4:15",
+   "text": "For all things are for your sakes, that the abundant grace might through the thanksgiving of many redound to the glory of God.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-17T00:00:00Z",
+   "translation": "KJV",
+   "n": 409
+  },
   {
    "id": "2026-12-16T23:00:00Z",
    "reference": "2 Timothy 4:7",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-07T01:00:00Z",
    "translation": "KJV",
    "n": 170
-  },
-  {
-   "id": "2026-12-07T00:00:00Z",
-   "reference": "Mark 11:25",
-   "text": "And when ye stand praying, forgive, if ye have ought against any: that your Father also which is in heaven may forgive you your trespasses.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-07T00:00:00Z",
-   "translation": "KJV",
-   "n": 169
   }
  ]
 }
