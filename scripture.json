@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-17T06:57:43Z",
+ "generated": "2026-12-17T07:59:26Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-17T07:00:00Z",
+   "reference": "Mark 6:50",
+   "text": "For they all saw him, and were troubled. And immediately he talked with them, and saith unto them, Be of good cheer: it is I; be not afraid.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-17T07:00:00Z",
+   "translation": "KJV",
+   "n": 416
+  },
   {
    "id": "2026-12-17T06:00:00Z",
    "reference": "Luke 1:30-33",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-07T08:00:00Z",
    "translation": "KJV",
    "n": 177
-  },
-  {
-   "id": "2026-12-07T07:00:00Z",
-   "reference": "Proverbs 4:18",
-   "text": "But the path of the just is as the shining light, that shineth more and more unto the perfect day.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-07T07:00:00Z",
-   "translation": "KJV",
-   "n": 176
   }
  ]
 }
