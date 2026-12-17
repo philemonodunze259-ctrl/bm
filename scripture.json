@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-17T16:45:12Z",
+ "generated": "2026-12-17T17:38:01Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-17T17:00:00Z",
+   "reference": "1 Chronicles 16:11",
+   "text": "Seek the LORD and his strength, seek his face continually.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-17T17:00:00Z",
+   "translation": "KJV",
+   "n": 426
+  },
   {
    "id": "2026-12-17T16:00:00Z",
    "reference": "Psalm 113:3",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-07T18:00:00Z",
    "translation": "KJV",
    "n": 187
-  },
-  {
-   "id": "2026-12-07T17:00:00Z",
-   "reference": "James 1:5",
-   "text": "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-07T17:00:00Z",
-   "translation": "KJV",
-   "n": 186
   }
  ]
 }
