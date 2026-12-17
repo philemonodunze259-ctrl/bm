@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-17T13:58:34Z",
+ "generated": "2026-12-17T14:50:56Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-17T14:00:00Z",
+   "reference": "Colossians 1:27",
+   "text": "To whom God would make known what is the riches of the glory of this mystery among the Gentiles; which is Christ in you, the hope of glory:",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-17T14:00:00Z",
+   "translation": "KJV",
+   "n": 423
+  },
   {
    "id": "2026-12-17T13:00:00Z",
    "reference": "2 Corinthians 5:17",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-07T15:00:00Z",
    "translation": "KJV",
    "n": 184
-  },
-  {
-   "id": "2026-12-07T14:00:00Z",
-   "reference": "Revelation 5:12",
-   "text": "Saying with a loud voice, Worthy is the Lamb that was slain to receive power, and riches, and wisdom, and strength, and honour, and glory, and blessing.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-07T14:00:00Z",
-   "translation": "KJV",
-   "n": 183
   }
  ]
 }
