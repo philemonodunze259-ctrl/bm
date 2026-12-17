@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-17T14:50:56Z",
+ "generated": "2026-12-17T15:41:46Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-17T15:00:00Z",
+   "reference": "John 15:12",
+   "text": "This is my commandment, That ye love one another, as I have loved you.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-17T15:00:00Z",
+   "translation": "KJV",
+   "n": 424
+  },
   {
    "id": "2026-12-17T14:00:00Z",
    "reference": "Colossians 1:27",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-07T16:00:00Z",
    "translation": "KJV",
    "n": 185
-  },
-  {
-   "id": "2026-12-07T15:00:00Z",
-   "reference": "Ephesians 6:10",
-   "text": "Finally, my brethren, be strong in the Lord, and in the power of his might.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-07T15:00:00Z",
-   "translation": "KJV",
-   "n": 184
   }
  ]
 }
