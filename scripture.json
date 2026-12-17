@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-17T04:48:24Z",
+ "generated": "2026-12-17T05:45:38Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-17T05:00:00Z",
+   "reference": "Psalm 19:1",
+   "text": "The heavens declare the glory of God; and the firmament sheweth his handywork.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-17T05:00:00Z",
+   "translation": "KJV",
+   "n": 414
+  },
   {
    "id": "2026-12-17T04:00:00Z",
    "reference": "Psalm 36:7",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-07T06:00:00Z",
    "translation": "KJV",
    "n": 175
-  },
-  {
-   "id": "2026-12-07T05:00:00Z",
-   "reference": "Acts 18:9",
-   "text": "Then spake the Lord to Paul in the night by a vision, Be not afraid, but speak, and hold not thy peace:",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-07T05:00:00Z",
-   "translation": "KJV",
-   "n": 174
   }
  ]
 }
