@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-17T05:45:38Z",
+ "generated": "2026-12-17T06:57:43Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-17T06:00:00Z",
+   "reference": "Luke 1:30-33",
+   "text": "And the angel said unto her, Fear not, Mary: for thou hast found favour with God. And, behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS. He shall be great, and shall be called the Son of the Highest: and the Lord God shall give unto him the throne of his father David: And he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-17T06:00:00Z",
+   "translation": "KJV",
+   "n": 415
+  },
   {
    "id": "2026-12-17T05:00:00Z",
    "reference": "Psalm 19:1",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-07T07:00:00Z",
    "translation": "KJV",
    "n": 176
-  },
-  {
-   "id": "2026-12-07T06:00:00Z",
-   "reference": "Luke 21:28",
-   "text": "And when these things begin to come to pass, then look up, and lift up your heads; for your redemption draweth nigh.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-07T06:00:00Z",
-   "translation": "KJV",
-   "n": 175
   }
  ]
 }
