@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-17T18:46:33Z",
+ "generated": "2026-12-17T19:42:36Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-17T19:00:00Z",
+   "reference": "Proverbs 21:23",
+   "text": "Whoso keepeth his mouth and his tongue keepeth his soul from troubles.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-17T19:00:00Z",
+   "translation": "KJV",
+   "n": 428
+  },
   {
    "id": "2026-12-17T18:00:00Z",
    "reference": "Luke 21:28",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-07T20:00:00Z",
    "translation": "KJV",
    "n": 189
-  },
-  {
-   "id": "2026-12-07T19:00:00Z",
-   "reference": "Mark 11:22",
-   "text": "And Jesus answering saith unto them, Have faith in God.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-07T19:00:00Z",
-   "translation": "KJV",
-   "n": 188
   }
  ]
 }
