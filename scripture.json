@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-17T07:59:26Z",
+ "generated": "2026-12-17T08:53:48Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-17T08:00:00Z",
+   "reference": "Ecclesiastes 4:9",
+   "text": "Two are better than one; because they have a good reward for their labour.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-17T08:00:00Z",
+   "translation": "KJV",
+   "n": 417
+  },
   {
    "id": "2026-12-17T07:00:00Z",
    "reference": "Mark 6:50",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-07T09:00:00Z",
    "translation": "KJV",
    "n": 178
-  },
-  {
-   "id": "2026-12-07T08:00:00Z",
-   "reference": "Mark 9:23",
-   "text": "Jesus said unto him, If thou canst believe, all things are possible to him that believeth.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-07T08:00:00Z",
-   "translation": "KJV",
-   "n": 177
   }
  ]
 }
