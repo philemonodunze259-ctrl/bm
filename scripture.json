@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-18T18:49:31Z",
+ "generated": "2026-12-18T19:45:59Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-18T19:00:00Z",
+   "reference": "Hebrews 11:3",
+   "text": "Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-18T19:00:00Z",
+   "translation": "KJV",
+   "n": 452
+  },
   {
    "id": "2026-12-18T18:00:00Z",
    "reference": "Isaiah 9:6",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-08T20:00:00Z",
    "translation": "KJV",
    "n": 213
-  },
-  {
-   "id": "2026-12-08T19:00:00Z",
-   "reference": "Psalm 16:11",
-   "text": "Thou wilt shew me the path of life: in thy presence is fulness of joy; at thy right hand there are pleasures for evermore.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-08T19:00:00Z",
-   "translation": "KJV",
-   "n": 212
   }
  ]
 }
