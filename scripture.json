@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-18T02:49:15Z",
+ "generated": "2026-12-18T03:47:43Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-18T03:00:00Z",
+   "reference": "Psalm 139:14",
+   "text": "I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works; and that my soul knoweth right well.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-18T03:00:00Z",
+   "translation": "KJV",
+   "n": 436
+  },
   {
    "id": "2026-12-18T02:00:00Z",
    "reference": "Romans 5:8",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-08T04:00:00Z",
    "translation": "KJV",
    "n": 197
-  },
-  {
-   "id": "2026-12-08T03:00:00Z",
-   "reference": "Isaiah 41:10",
-   "text": "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-08T03:00:00Z",
-   "translation": "KJV",
-   "n": 196
   }
  ]
 }
