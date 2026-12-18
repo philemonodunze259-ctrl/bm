@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-18T13:55:05Z",
+ "generated": "2026-12-18T14:49:16Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-18T14:00:00Z",
+   "reference": "Philippians 2:10-11",
+   "text": "That at the name of Jesus every knee should bow, of things in heaven, and things in earth, and things under the earth; And that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-18T14:00:00Z",
+   "translation": "KJV",
+   "n": 447
+  },
   {
    "id": "2026-12-18T13:00:00Z",
    "reference": "1 John 4:7",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-08T15:00:00Z",
    "translation": "KJV",
    "n": 208
-  },
-  {
-   "id": "2026-12-08T14:00:00Z",
-   "reference": "Revelation 1:17",
-   "text": "And when I saw him, I fell at his feet as dead. And he laid his right hand upon me, saying unto me, Fear not; I am the first and the last:",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-08T14:00:00Z",
-   "translation": "KJV",
-   "n": 207
   }
  ]
 }
