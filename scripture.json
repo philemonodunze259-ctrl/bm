@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-18T12:53:37Z",
+ "generated": "2026-12-18T13:55:05Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-18T13:00:00Z",
+   "reference": "1 John 4:7",
+   "text": "Beloved, let us love one another: for love is of God; and every one that loveth is born of God, and knoweth God.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-18T13:00:00Z",
+   "translation": "KJV",
+   "n": 446
+  },
   {
    "id": "2026-12-18T12:00:00Z",
    "reference": "Psalm 24:7",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-08T14:00:00Z",
    "translation": "KJV",
    "n": 207
-  },
-  {
-   "id": "2026-12-08T13:00:00Z",
-   "reference": "Psalm 118:14",
-   "text": "The LORD is my strength and song, and is become my salvation.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-08T13:00:00Z",
-   "translation": "KJV",
-   "n": 206
   }
  ]
 }
