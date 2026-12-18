@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-18T09:49:25Z",
+ "generated": "2026-12-18T10:45:44Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-18T10:00:00Z",
+   "reference": "Proverbs 17:22",
+   "text": "A merry heart doeth good like a medicine: but a broken spirit drieth the bones.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-18T10:00:00Z",
+   "translation": "KJV",
+   "n": 443
+  },
   {
    "id": "2026-12-18T09:00:00Z",
    "reference": "Philippians 1:3",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-08T11:00:00Z",
    "translation": "KJV",
    "n": 204
-  },
-  {
-   "id": "2026-12-08T10:00:00Z",
-   "reference": "1 Peter 1:13",
-   "text": "Wherefore gird up the loins of your mind, be sober, and hope to the end for the grace that is to be brought unto you at the revelation of Jesus Christ;",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-08T10:00:00Z",
-   "translation": "KJV",
-   "n": 203
   }
  ]
 }
