@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-18T20:38:43Z",
+ "generated": "2026-12-18T21:38:49Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-18T21:00:00Z",
+   "reference": "Habakkuk 3:18",
+   "text": "Yet I will rejoice in the LORD, I will joy in the God of my salvation.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-18T21:00:00Z",
+   "translation": "KJV",
+   "n": 454
+  },
   {
    "id": "2026-12-18T20:00:00Z",
    "reference": "Psalm 118:29",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-08T22:00:00Z",
    "translation": "KJV",
    "n": 215
-  },
-  {
-   "id": "2026-12-08T21:00:00Z",
-   "reference": "Romans 12:12",
-   "text": "Rejoicing in hope; patient in tribulation; continuing instant in prayer;",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-08T21:00:00Z",
-   "translation": "KJV",
-   "n": 214
   }
  ]
 }
