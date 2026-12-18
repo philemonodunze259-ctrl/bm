@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-18T11:41:44Z",
+ "generated": "2026-12-18T12:53:37Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-18T12:00:00Z",
+   "reference": "Psalm 24:7",
+   "text": "Lift up your heads, O ye gates; and be ye lift up, ye everlasting doors; and the King of glory shall come in.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-18T12:00:00Z",
+   "translation": "KJV",
+   "n": 445
+  },
   {
    "id": "2026-12-18T11:00:00Z",
    "reference": "Colossians 2:13",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-08T13:00:00Z",
    "translation": "KJV",
    "n": 206
-  },
-  {
-   "id": "2026-12-08T12:00:00Z",
-   "reference": "Luke 1:30-33",
-   "text": "And the angel said unto her, Fear not, Mary: for thou hast found favour with God. And, behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS. He shall be great, and shall be called the Son of the Highest: and the Lord God shall give unto him the throne of his father David: And he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-08T12:00:00Z",
-   "translation": "KJV",
-   "n": 205
   }
  ]
 }
