@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-18T21:38:49Z",
+ "generated": "2026-12-18T22:37:21Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-18T22:00:00Z",
+   "reference": "1 John 1:9",
+   "text": "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-18T22:00:00Z",
+   "translation": "KJV",
+   "n": 455
+  },
   {
    "id": "2026-12-18T21:00:00Z",
    "reference": "Habakkuk 3:18",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-08T23:00:00Z",
    "translation": "KJV",
    "n": 216
-  },
-  {
-   "id": "2026-12-08T22:00:00Z",
-   "reference": "John 14:21",
-   "text": "He that hath my commandments, and keepeth them, he it is that loveth me: and he that loveth me shall be loved of my Father, and I will love him, and will manifest myself to him.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-08T22:00:00Z",
-   "translation": "KJV",
-   "n": 215
   }
  ]
 }
