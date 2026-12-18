@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-18T22:37:21Z",
+ "generated": "2026-12-18T23:31:33Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-18T23:00:00Z",
+   "reference": "Romans 8:28",
+   "text": "And we know that all things work together for good to them that love God, to them who are the called according to his purpose.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-18T23:00:00Z",
+   "translation": "KJV",
+   "n": 456
+  },
   {
    "id": "2026-12-18T22:00:00Z",
    "reference": "1 John 1:9",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-09T00:00:00Z",
    "translation": "KJV",
    "n": 217
-  },
-  {
-   "id": "2026-12-08T23:00:00Z",
-   "reference": "Psalm 99:5",
-   "text": "Exalt ye the LORD our God, and worship at his footstool; for he is holy.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-08T23:00:00Z",
-   "translation": "KJV",
-   "n": 216
   }
  ]
 }
