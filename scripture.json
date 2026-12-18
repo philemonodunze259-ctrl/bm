@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-18T04:49:56Z",
+ "generated": "2026-12-18T05:44:21Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-18T05:00:00Z",
+   "reference": "Joshua 1:9",
+   "text": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-18T05:00:00Z",
+   "translation": "KJV",
+   "n": 438
+  },
   {
    "id": "2026-12-18T04:00:00Z",
    "reference": "Nehemiah 8:10",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-08T06:00:00Z",
    "translation": "KJV",
    "n": 199
-  },
-  {
-   "id": "2026-12-08T05:00:00Z",
-   "reference": "Psalm 119:130",
-   "text": "The entrance of thy words giveth light; it giveth understanding unto the simple.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-08T05:00:00Z",
-   "translation": "KJV",
-   "n": 198
   }
  ]
 }
