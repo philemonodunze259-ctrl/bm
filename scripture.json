@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-18T16:40:19Z",
+ "generated": "2026-12-18T17:38:36Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-18T17:00:00Z",
+   "reference": "Proverbs 22:6",
+   "text": "Train up a child in the way he should go: and when he is old, he will not depart from it.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-18T17:00:00Z",
+   "translation": "KJV",
+   "n": 450
+  },
   {
    "id": "2026-12-18T16:00:00Z",
    "reference": "2 Timothy 1:7",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-08T18:00:00Z",
    "translation": "KJV",
    "n": 211
-  },
-  {
-   "id": "2026-12-08T17:00:00Z",
-   "reference": "2 Corinthians 5:7",
-   "text": "(For we walk by faith, not by sight:)",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-08T17:00:00Z",
-   "translation": "KJV",
-   "n": 210
   }
  ]
 }
