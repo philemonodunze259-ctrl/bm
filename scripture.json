@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-18T03:47:43Z",
+ "generated": "2026-12-18T04:49:56Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-18T04:00:00Z",
+   "reference": "Nehemiah 8:10",
+   "text": "Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the LORD is your strength.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-18T04:00:00Z",
+   "translation": "KJV",
+   "n": 437
+  },
   {
    "id": "2026-12-18T03:00:00Z",
    "reference": "Psalm 139:14",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-08T05:00:00Z",
    "translation": "KJV",
    "n": 198
-  },
-  {
-   "id": "2026-12-08T04:00:00Z",
-   "reference": "Proverbs 12:18",
-   "text": "There is that speaketh like the piercings of a sword: but the tongue of the wise is health.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-08T04:00:00Z",
-   "translation": "KJV",
-   "n": 197
   }
  ]
 }
