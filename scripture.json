@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-18T19:45:59Z",
+ "generated": "2026-12-18T20:38:43Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-18T20:00:00Z",
+   "reference": "Psalm 118:29",
+   "text": "O give thanks unto the LORD; for he is good: for his mercy endureth for ever.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-18T20:00:00Z",
+   "translation": "KJV",
+   "n": 453
+  },
   {
    "id": "2026-12-18T19:00:00Z",
    "reference": "Hebrews 11:3",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-08T21:00:00Z",
    "translation": "KJV",
    "n": 214
-  },
-  {
-   "id": "2026-12-08T20:00:00Z",
-   "reference": "Isaiah 44:22",
-   "text": "I have blotted out, as a thick cloud, thy transgressions, and, as a cloud, thy sins: return unto me; for I have redeemed thee.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-08T20:00:00Z",
-   "translation": "KJV",
-   "n": 213
   }
  ]
 }
