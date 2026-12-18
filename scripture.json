@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-18T15:40:24Z",
+ "generated": "2026-12-18T16:40:19Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-18T16:00:00Z",
+   "reference": "2 Timothy 1:7",
+   "text": "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-18T16:00:00Z",
+   "translation": "KJV",
+   "n": 449
+  },
   {
    "id": "2026-12-18T15:00:00Z",
    "reference": "Deuteronomy 33:25",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-08T17:00:00Z",
    "translation": "KJV",
    "n": 210
-  },
-  {
-   "id": "2026-12-08T16:00:00Z",
-   "reference": "Isaiah 42:16",
-   "text": "And I will bring the blind by a way that they knew not; I will lead them in paths that they have not known: I will make darkness light before them, and crooked things straight. These things will I do unto them, and not forsake them.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-08T16:00:00Z",
-   "translation": "KJV",
-   "n": 209
   }
  ]
 }
