@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-18T06:58:29Z",
+ "generated": "2026-12-18T08:03:31Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-18T08:00:00Z",
+   "reference": "Mark 10:27",
+   "text": "And Jesus looking upon them saith, With men it is impossible, but not with God: for with God all things are possible.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-18T08:00:00Z",
+   "translation": "KJV",
+   "n": 441
+  },
+  {
+   "id": "2026-12-18T07:00:00Z",
+   "reference": "Psalm 143:8",
+   "text": "Cause me to hear thy lovingkindness in the morning; for in thee do I trust: cause me to know the way wherein I should walk; for I lift up my soul unto thee.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-18T07:00:00Z",
+   "translation": "KJV",
+   "n": 440
+  },
   {
    "id": "2026-12-18T06:00:00Z",
    "reference": "Isaiah 60:1",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-08T09:00:00Z",
    "translation": "KJV",
    "n": 202
-  },
-  {
-   "id": "2026-12-08T08:00:00Z",
-   "reference": "Proverbs 15:13",
-   "text": "A merry heart maketh a cheerful countenance: but by sorrow of the heart the spirit is broken.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-08T08:00:00Z",
-   "translation": "KJV",
-   "n": 201
-  },
-  {
-   "id": "2026-12-08T07:00:00Z",
-   "reference": "1 Thessalonians 5:18",
-   "text": "In every thing give thanks: for this is the will of God in Christ Jesus concerning you.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-08T07:00:00Z",
-   "translation": "KJV",
-   "n": 200
   }
  ]
 }
