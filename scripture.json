@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-18T14:49:16Z",
+ "generated": "2026-12-18T15:40:24Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-18T15:00:00Z",
+   "reference": "Deuteronomy 33:25",
+   "text": "Thy shoes shall be iron and brass; and as thy days, so shall thy strength be.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-18T15:00:00Z",
+   "translation": "KJV",
+   "n": 448
+  },
   {
    "id": "2026-12-18T14:00:00Z",
    "reference": "Philippians 2:10-11",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-08T16:00:00Z",
    "translation": "KJV",
    "n": 209
-  },
-  {
-   "id": "2026-12-08T15:00:00Z",
-   "reference": "Proverbs 14:12",
-   "text": "There is a way which seemeth right unto a man, but the end thereof are the ways of death.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-08T15:00:00Z",
-   "translation": "KJV",
-   "n": 208
   }
  ]
 }
