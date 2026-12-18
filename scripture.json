@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-18T17:38:36Z",
+ "generated": "2026-12-18T18:49:31Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-18T18:00:00Z",
+   "reference": "Isaiah 9:6",
+   "text": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-18T18:00:00Z",
+   "translation": "KJV",
+   "n": 451
+  },
   {
    "id": "2026-12-18T17:00:00Z",
    "reference": "Proverbs 22:6",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-08T19:00:00Z",
    "translation": "KJV",
    "n": 212
-  },
-  {
-   "id": "2026-12-08T18:00:00Z",
-   "reference": "Luke 1:78-79",
-   "text": "Through the tender mercy of our God; whereby the dayspring from on high hath visited us, To give light to them that sit in darkness and in the shadow of death, to guide our feet into the way of peace.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-08T18:00:00Z",
-   "translation": "KJV",
-   "n": 211
   }
  ]
 }
