@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-18T10:45:44Z",
+ "generated": "2026-12-18T11:41:44Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-18T11:00:00Z",
+   "reference": "Colossians 2:13",
+   "text": "And you, being dead in your sins and the uncircumcision of your flesh, hath he quickened together with him, having forgiven you all trespasses;",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-18T11:00:00Z",
+   "translation": "KJV",
+   "n": 444
+  },
   {
    "id": "2026-12-18T10:00:00Z",
    "reference": "Proverbs 17:22",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-08T12:00:00Z",
    "translation": "KJV",
    "n": 205
-  },
-  {
-   "id": "2026-12-08T11:00:00Z",
-   "reference": "John 13:35",
-   "text": "By this shall all men know that ye are my disciples, if ye have love one to another.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-08T11:00:00Z",
-   "translation": "KJV",
-   "n": 204
   }
  ]
 }
