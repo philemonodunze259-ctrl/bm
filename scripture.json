@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-19T07:49:21Z",
+ "generated": "2026-12-19T08:41:46Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-19T08:00:00Z",
+   "reference": "Proverbs 15:13",
+   "text": "A merry heart maketh a cheerful countenance: but by sorrow of the heart the spirit is broken.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-19T08:00:00Z",
+   "translation": "KJV",
+   "n": 465
+  },
   {
    "id": "2026-12-19T07:00:00Z",
    "reference": "Isaiah 12:4",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-09T09:00:00Z",
    "translation": "KJV",
    "n": 226
-  },
-  {
-   "id": "2026-12-09T08:00:00Z",
-   "reference": "Jeremiah 17:7",
-   "text": "Blessed is the man that trusteth in the LORD, and whose hope the LORD is.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-09T08:00:00Z",
-   "translation": "KJV",
-   "n": 225
   }
  ]
 }
