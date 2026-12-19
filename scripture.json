@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-19T03:42:35Z",
+ "generated": "2026-12-19T04:42:08Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-19T04:00:00Z",
+   "reference": "James 1:5",
+   "text": "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-19T04:00:00Z",
+   "translation": "KJV",
+   "n": 461
+  },
   {
    "id": "2026-12-19T03:00:00Z",
    "reference": "Isaiah 51:7",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-09T05:00:00Z",
    "translation": "KJV",
    "n": 222
-  },
-  {
-   "id": "2026-12-09T04:00:00Z",
-   "reference": "Galatians 3:26",
-   "text": "For ye are all the children of God by faith in Christ Jesus.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-09T04:00:00Z",
-   "translation": "KJV",
-   "n": 221
   }
  ]
 }
