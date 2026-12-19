@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-19T19:37:15Z",
+ "generated": "2026-12-19T20:37:02Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-19T20:00:00Z",
+   "reference": "Romans 8:1",
+   "text": "There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-19T20:00:00Z",
+   "translation": "KJV",
+   "n": 477
+  },
   {
    "id": "2026-12-19T19:00:00Z",
    "reference": "Philippians 4:4",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-09T21:00:00Z",
    "translation": "KJV",
    "n": 238
-  },
-  {
-   "id": "2026-12-09T20:00:00Z",
-   "reference": "John 13:34",
-   "text": "A new commandment I give unto you, That ye love one another; as I have loved you, that ye also love one another.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-09T20:00:00Z",
-   "translation": "KJV",
-   "n": 237
   }
  ]
 }
