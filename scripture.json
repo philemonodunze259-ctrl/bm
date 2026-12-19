@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-19T04:42:08Z",
+ "generated": "2026-12-19T05:38:59Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-19T05:00:00Z",
+   "reference": "Psalm 119:130",
+   "text": "The entrance of thy words giveth light; it giveth understanding unto the simple.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-19T05:00:00Z",
+   "translation": "KJV",
+   "n": 462
+  },
   {
    "id": "2026-12-19T04:00:00Z",
    "reference": "James 1:5",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-09T06:00:00Z",
    "translation": "KJV",
    "n": 223
-  },
-  {
-   "id": "2026-12-09T05:00:00Z",
-   "reference": "Colossians 4:2",
-   "text": "Continue in prayer, and watch in the same with thanksgiving;",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-09T05:00:00Z",
-   "translation": "KJV",
-   "n": 222
   }
  ]
 }
