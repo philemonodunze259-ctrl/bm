@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-19T22:34:53Z",
+ "generated": "2026-12-19T23:30:29Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-19T23:00:00Z",
+   "reference": "Hebrews 12:28",
+   "text": "Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably with reverence and godly fear:",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-19T23:00:00Z",
+   "translation": "KJV",
+   "n": 480
+  },
   {
    "id": "2026-12-19T22:00:00Z",
    "reference": "1 John 4:8",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T00:00:00Z",
    "translation": "KJV",
    "n": 241
-  },
-  {
-   "id": "2026-12-09T23:00:00Z",
-   "reference": "Isaiah 43:2",
-   "text": "When thou passest through the waters, I will be with thee; and through the rivers, they shall not overflow thee: when thou walkest through the fire, thou shalt not be burned; neither shall the flame kindle upon thee.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-09T23:00:00Z",
-   "translation": "KJV",
-   "n": 240
   }
  ]
 }
