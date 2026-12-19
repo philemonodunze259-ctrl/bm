@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-19T14:36:12Z",
+ "generated": "2026-12-19T15:36:16Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-19T15:00:00Z",
+   "reference": "Proverbs 25:11",
+   "text": "A word fitly spoken is like apples of gold in pictures of silver.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-19T15:00:00Z",
+   "translation": "KJV",
+   "n": 472
+  },
   {
    "id": "2026-12-19T14:00:00Z",
    "reference": "Hebrews 13:6",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-09T16:00:00Z",
    "translation": "KJV",
    "n": 233
-  },
-  {
-   "id": "2026-12-09T15:00:00Z",
-   "reference": "Matthew 21:22",
-   "text": "And all things, whatsoever ye shall ask in prayer, believing, ye shall receive.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-09T15:00:00Z",
-   "translation": "KJV",
-   "n": 232
   }
  ]
 }
