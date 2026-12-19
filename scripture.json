@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-19T21:32:59Z",
+ "generated": "2026-12-19T22:34:53Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-19T22:00:00Z",
+   "reference": "1 John 4:8",
+   "text": "He that loveth not knoweth not God; for God is love.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-19T22:00:00Z",
+   "translation": "KJV",
+   "n": 479
+  },
   {
    "id": "2026-12-19T21:00:00Z",
    "reference": "2 Corinthians 4:17",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-09T23:00:00Z",
    "translation": "KJV",
    "n": 240
-  },
-  {
-   "id": "2026-12-09T22:00:00Z",
-   "reference": "Exodus 15:2",
-   "text": "The LORD is my strength and song, and he is become my salvation: he is my God, and I will prepare him an habitation; my father’s God, and I will exalt him.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-09T22:00:00Z",
-   "translation": "KJV",
-   "n": 239
   }
  ]
 }
