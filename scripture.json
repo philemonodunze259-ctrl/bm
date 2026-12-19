@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-19T12:47:19Z",
+ "generated": "2026-12-19T13:41:41Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-19T13:00:00Z",
+   "reference": "Ephesians 3:16",
+   "text": "That he would grant you, according to the riches of his glory, to be strengthened with might by his Spirit in the inner man;",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-19T13:00:00Z",
+   "translation": "KJV",
+   "n": 470
+  },
   {
    "id": "2026-12-19T12:00:00Z",
    "reference": "Luke 1:78-79",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-09T14:00:00Z",
    "translation": "KJV",
    "n": 231
-  },
-  {
-   "id": "2026-12-09T13:00:00Z",
-   "reference": "Proverbs 3:7",
-   "text": "Be not wise in thine own eyes: fear the LORD, and depart from evil.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-09T13:00:00Z",
-   "translation": "KJV",
-   "n": 230
   }
  ]
 }
