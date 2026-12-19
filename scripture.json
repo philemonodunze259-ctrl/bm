@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-19T15:36:16Z",
+ "generated": "2026-12-19T16:39:07Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-19T16:00:00Z",
+   "reference": "Jeremiah 29:11",
+   "text": "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-19T16:00:00Z",
+   "translation": "KJV",
+   "n": 473
+  },
   {
    "id": "2026-12-19T15:00:00Z",
    "reference": "Proverbs 25:11",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-09T17:00:00Z",
    "translation": "KJV",
    "n": 234
-  },
-  {
-   "id": "2026-12-09T16:00:00Z",
-   "reference": "Psalm 106:1",
-   "text": "Praise ye the LORD. O give thanks unto the LORD; for he is good: for his mercy endureth for ever.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-09T16:00:00Z",
-   "translation": "KJV",
-   "n": 233
   }
  ]
 }
