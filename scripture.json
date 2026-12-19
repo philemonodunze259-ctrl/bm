@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-19T17:31:52Z",
+ "generated": "2026-12-19T18:40:52Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-19T18:00:00Z",
+   "reference": "Isaiah 7:14",
+   "text": "Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-19T18:00:00Z",
+   "translation": "KJV",
+   "n": 475
+  },
   {
    "id": "2026-12-19T17:00:00Z",
    "reference": "Luke 1:37",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-09T19:00:00Z",
    "translation": "KJV",
    "n": 236
-  },
-  {
-   "id": "2026-12-09T18:00:00Z",
-   "reference": "Titus 2:11",
-   "text": "For the grace of God that bringeth salvation hath appeared to all men,",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-09T18:00:00Z",
-   "translation": "KJV",
-   "n": 235
   }
  ]
 }
