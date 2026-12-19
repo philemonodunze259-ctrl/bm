@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-19T20:37:02Z",
+ "generated": "2026-12-19T21:32:59Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-19T21:00:00Z",
+   "reference": "2 Corinthians 4:17",
+   "text": "For our light affliction, which is but for a moment, worketh for us a far more exceeding and eternal weight of glory;",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-19T21:00:00Z",
+   "translation": "KJV",
+   "n": 478
+  },
   {
    "id": "2026-12-19T20:00:00Z",
    "reference": "Romans 8:1",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-09T22:00:00Z",
    "translation": "KJV",
    "n": 239
-  },
-  {
-   "id": "2026-12-09T21:00:00Z",
-   "reference": "Psalm 95:1",
-   "text": "O come, let us sing unto the LORD: let us make a joyful noise to the rock of our salvation.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-09T21:00:00Z",
-   "translation": "KJV",
-   "n": 238
   }
  ]
 }
