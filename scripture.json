@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-19T13:41:41Z",
+ "generated": "2026-12-19T14:36:12Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-19T14:00:00Z",
+   "reference": "Hebrews 13:6",
+   "text": "So that we may boldly say, The Lord is my helper, and I will not fear what man shall do unto me.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-19T14:00:00Z",
+   "translation": "KJV",
+   "n": 471
+  },
   {
    "id": "2026-12-19T13:00:00Z",
    "reference": "Ephesians 3:16",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-09T15:00:00Z",
    "translation": "KJV",
    "n": 232
-  },
-  {
-   "id": "2026-12-09T14:00:00Z",
-   "reference": "Psalm 119:133",
-   "text": "Order my steps in thy word: and let not any iniquity have dominion over me.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-09T14:00:00Z",
-   "translation": "KJV",
-   "n": 231
   }
  ]
 }
