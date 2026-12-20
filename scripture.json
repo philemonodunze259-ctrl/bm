@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T07:51:29Z",
+ "generated": "2026-12-20T08:44:28Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T08:00:00Z",
+   "reference": "Isaiah 25:9",
+   "text": "And it shall be said in that day, Lo, this is our God; we have waited for him, and he will save us: this is the LORD; we have waited for him, we will be glad and rejoice in his salvation.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-20T08:00:00Z",
+   "translation": "KJV",
+   "n": 489
+  },
   {
    "id": "2026-12-20T07:00:00Z",
    "reference": "Ephesians 4:32",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T09:00:00Z",
    "translation": "KJV",
    "n": 250
-  },
-  {
-   "id": "2026-12-10T08:00:00Z",
-   "reference": "Psalm 47:1",
-   "text": "O clap your hands, all ye people; shout unto God with the voice of triumph.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-10T08:00:00Z",
-   "translation": "KJV",
-   "n": 249
   }
  ]
 }
