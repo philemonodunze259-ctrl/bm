@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T12:50:39Z",
+ "generated": "2026-12-20T13:54:42Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T13:00:00Z",
+   "reference": "Proverbs 27:17",
+   "text": "Iron sharpeneth iron; so a man sharpeneth the countenance of his friend.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-20T13:00:00Z",
+   "translation": "KJV",
+   "n": 494
+  },
   {
    "id": "2026-12-20T12:00:00Z",
    "reference": "Isaiah 11:1-2",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T14:00:00Z",
    "translation": "KJV",
    "n": 255
-  },
-  {
-   "id": "2026-12-10T13:00:00Z",
-   "reference": "Hebrews 11:6",
-   "text": "But without faith it is impossible to please him: for he that cometh to God must believe that he is, and that he is a rewarder of them that diligently seek him.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-10T13:00:00Z",
-   "translation": "KJV",
-   "n": 254
   }
  ]
 }
