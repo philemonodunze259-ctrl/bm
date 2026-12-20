@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T16:57:48Z",
+ "generated": "2026-12-20T17:52:37Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T17:00:00Z",
+   "reference": "Isaiah 55:12",
+   "text": "For ye shall go out with joy, and be led forth with peace: the mountains and the hills shall break forth before you into singing, and all the trees of the field shall clap their hands.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-20T17:00:00Z",
+   "translation": "KJV",
+   "n": 498
+  },
   {
    "id": "2026-12-20T16:00:00Z",
    "reference": "Colossians 4:2",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T18:00:00Z",
    "translation": "KJV",
    "n": 259
-  },
-  {
-   "id": "2026-12-10T17:00:00Z",
-   "reference": "Romans 5:3-5",
-   "text": "And not only so, but we glory in tribulations also: knowing that tribulation worketh patience; And patience, experience; and experience, hope: And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-10T17:00:00Z",
-   "translation": "KJV",
-   "n": 258
   }
  ]
 }
