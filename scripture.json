@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T21:49:17Z",
+ "generated": "2026-12-20T22:47:47Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T22:00:00Z",
+   "reference": "Habakkuk 3:19",
+   "text": "The LORD God is my strength, and he will make my feet like hinds’ feet, and he will make me to walk upon mine high places. To the chief singer on my stringed instruments.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-20T22:00:00Z",
+   "translation": "KJV",
+   "n": 503
+  },
   {
    "id": "2026-12-20T21:00:00Z",
    "reference": "Psalm 147:1",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T23:00:00Z",
    "translation": "KJV",
    "n": 264
-  },
-  {
-   "id": "2026-12-10T22:00:00Z",
-   "reference": "Proverbs 19:21",
-   "text": "There are many devices in a man’s heart; nevertheless the counsel of the LORD, that shall stand.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-10T22:00:00Z",
-   "translation": "KJV",
-   "n": 263
   }
  ]
 }
