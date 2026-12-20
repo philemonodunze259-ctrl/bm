@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T00:54:45Z",
+ "generated": "2026-12-20T01:48:32Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T01:00:00Z",
+   "reference": "Isaiah 35:4",
+   "text": "Say to them that are of a fearful heart, Be strong, fear not: behold, your God will come with vengeance, even God with a recompence; he will come and save you.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-20T01:00:00Z",
+   "translation": "KJV",
+   "n": 482
+  },
   {
    "id": "2026-12-20T00:00:00Z",
    "reference": "Psalm 28:7",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T02:00:00Z",
    "translation": "KJV",
    "n": 243
-  },
-  {
-   "id": "2026-12-10T01:00:00Z",
-   "reference": "Psalm 119:11",
-   "text": "Thy word have I hid in mine heart, that I might not sin against thee.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-10T01:00:00Z",
-   "translation": "KJV",
-   "n": 242
   }
  ]
 }
