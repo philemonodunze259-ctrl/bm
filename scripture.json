@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T11:35:55Z",
+ "generated": "2026-12-20T12:50:39Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T12:00:00Z",
+   "reference": "Isaiah 11:1-2",
+   "text": "And there shall come forth a rod out of the stem of Jesse, and a Branch shall grow out of his roots: And the spirit of the LORD shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the LORD;",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-20T12:00:00Z",
+   "translation": "KJV",
+   "n": 493
+  },
   {
    "id": "2026-12-20T11:00:00Z",
    "reference": "2 Corinthians 12:9",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T13:00:00Z",
    "translation": "KJV",
    "n": 254
-  },
-  {
-   "id": "2026-12-10T12:00:00Z",
-   "reference": "Romans 13:11",
-   "text": "And that, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we believed.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-10T12:00:00Z",
-   "translation": "KJV",
-   "n": 253
   }
  ]
 }
