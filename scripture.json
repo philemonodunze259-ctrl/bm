@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T02:42:09Z",
+ "generated": "2026-12-20T03:42:48Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T03:00:00Z",
+   "reference": "John 16:13",
+   "text": "Howbeit when he, the Spirit of truth, is come, he will guide you into all truth: for he shall not speak of himself; but whatsoever he shall hear, that shall he speak: and he will shew you things to come.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-20T03:00:00Z",
+   "translation": "KJV",
+   "n": 484
+  },
   {
    "id": "2026-12-20T02:00:00Z",
    "reference": "Proverbs 18:15",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T04:00:00Z",
    "translation": "KJV",
    "n": 245
-  },
-  {
-   "id": "2026-12-10T03:00:00Z",
-   "reference": "Psalm 100:5",
-   "text": "For the LORD is good; his mercy is everlasting; and his truth endureth to all generations.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-10T03:00:00Z",
-   "translation": "KJV",
-   "n": 244
   }
  ]
 }
