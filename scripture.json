@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T18:48:24Z",
+ "generated": "2026-12-20T19:40:33Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T19:00:00Z",
+   "reference": "1 Corinthians 13:13",
+   "text": "And now abideth faith, hope, charity, these three; but the greatest of these is charity.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-20T19:00:00Z",
+   "translation": "KJV",
+   "n": 500
+  },
   {
    "id": "2026-12-20T18:00:00Z",
    "reference": "Micah 5:2",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T20:00:00Z",
    "translation": "KJV",
    "n": 261
-  },
-  {
-   "id": "2026-12-10T19:00:00Z",
-   "reference": "Psalm 24:1",
-   "text": "The earth is the LORD’S, and the fulness thereof; the world, and they that dwell therein.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-10T19:00:00Z",
-   "translation": "KJV",
-   "n": 260
   }
  ]
 }
