@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T08:44:28Z",
+ "generated": "2026-12-20T09:37:45Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T09:00:00Z",
+   "reference": "Colossians 3:14",
+   "text": "And above all these things put on charity, which is the bond of perfectness.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-20T09:00:00Z",
+   "translation": "KJV",
+   "n": 490
+  },
   {
    "id": "2026-12-20T08:00:00Z",
    "reference": "Isaiah 25:9",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T10:00:00Z",
    "translation": "KJV",
    "n": 251
-  },
-  {
-   "id": "2026-12-10T09:00:00Z",
-   "reference": "Isaiah 40:31",
-   "text": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-10T09:00:00Z",
-   "translation": "KJV",
-   "n": 250
   }
  ]
 }
