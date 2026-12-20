@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T20:56:46Z",
+ "generated": "2026-12-20T21:49:17Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T21:00:00Z",
+   "reference": "Psalm 147:1",
+   "text": "Praise ye the LORD: for it is good to sing praises unto our God; for it is pleasant; and praise is comely.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-20T21:00:00Z",
+   "translation": "KJV",
+   "n": 502
+  },
   {
    "id": "2026-12-20T20:00:00Z",
    "reference": "1 John 4:19",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T22:00:00Z",
    "translation": "KJV",
    "n": 263
-  },
-  {
-   "id": "2026-12-10T21:00:00Z",
-   "reference": "Psalm 27:3",
-   "text": "Though an host should encamp against me, my heart shall not fear: though war should rise against me, in this will I be confident.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-10T21:00:00Z",
-   "translation": "KJV",
-   "n": 262
   }
  ]
 }
