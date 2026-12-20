@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T15:39:33Z",
+ "generated": "2026-12-20T16:57:48Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T16:00:00Z",
+   "reference": "Colossians 4:2",
+   "text": "Continue in prayer, and watch in the same with thanksgiving;",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-20T16:00:00Z",
+   "translation": "KJV",
+   "n": 497
+  },
   {
    "id": "2026-12-20T15:00:00Z",
    "reference": "Matthew 21:22",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T17:00:00Z",
    "translation": "KJV",
    "n": 258
-  },
-  {
-   "id": "2026-12-10T16:00:00Z",
-   "reference": "Luke 6:37",
-   "text": "Judge not, and ye shall not be judged: condemn not, and ye shall not be condemned: forgive, and ye shall be forgiven:",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-10T16:00:00Z",
-   "translation": "KJV",
-   "n": 257
   }
  ]
 }
