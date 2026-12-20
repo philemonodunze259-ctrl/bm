@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T14:51:28Z",
+ "generated": "2026-12-20T15:39:33Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T15:00:00Z",
+   "reference": "Matthew 21:22",
+   "text": "And all things, whatsoever ye shall ask in prayer, believing, ye shall receive.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-20T15:00:00Z",
+   "translation": "KJV",
+   "n": 496
+  },
   {
    "id": "2026-12-20T14:00:00Z",
    "reference": "Psalm 119:105",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T16:00:00Z",
    "translation": "KJV",
    "n": 257
-  },
-  {
-   "id": "2026-12-10T15:00:00Z",
-   "reference": "Psalm 126:3",
-   "text": "The LORD hath done great things for us; whereof we are glad.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-10T15:00:00Z",
-   "translation": "KJV",
-   "n": 256
   }
  ]
 }
