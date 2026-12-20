@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T06:52:36Z",
+ "generated": "2026-12-20T07:51:29Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T07:00:00Z",
+   "reference": "Ephesians 4:32",
+   "text": "And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ’s sake hath forgiven you.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-20T07:00:00Z",
+   "translation": "KJV",
+   "n": 488
+  },
   {
    "id": "2026-12-20T06:00:00Z",
    "reference": "Titus 2:11",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T08:00:00Z",
    "translation": "KJV",
    "n": 249
-  },
-  {
-   "id": "2026-12-10T07:00:00Z",
-   "reference": "1 John 4:18",
-   "text": "There is no fear in love; but perfect love casteth out fear: because fear hath torment. He that feareth is not made perfect in love.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-10T07:00:00Z",
-   "translation": "KJV",
-   "n": 248
   }
  ]
 }
