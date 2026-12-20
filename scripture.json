@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T09:37:45Z",
+ "generated": "2026-12-20T10:36:36Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T10:00:00Z",
+   "reference": "Revelation 5:12",
+   "text": "Saying with a loud voice, Worthy is the Lamb that was slain to receive power, and riches, and wisdom, and strength, and honour, and glory, and blessing.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-20T10:00:00Z",
+   "translation": "KJV",
+   "n": 491
+  },
   {
    "id": "2026-12-20T09:00:00Z",
    "reference": "Colossians 3:14",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T11:00:00Z",
    "translation": "KJV",
    "n": 252
-  },
-  {
-   "id": "2026-12-10T10:00:00Z",
-   "reference": "Psalm 118:6",
-   "text": "The LORD is on my side; I will not fear: what can man do unto me?",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-10T10:00:00Z",
-   "translation": "KJV",
-   "n": 251
   }
  ]
 }
