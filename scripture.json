@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T10:36:36Z",
+ "generated": "2026-12-20T11:35:55Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T11:00:00Z",
+   "reference": "2 Corinthians 12:9",
+   "text": "And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-20T11:00:00Z",
+   "translation": "KJV",
+   "n": 492
+  },
   {
    "id": "2026-12-20T10:00:00Z",
    "reference": "Revelation 5:12",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T12:00:00Z",
    "translation": "KJV",
    "n": 253
-  },
-  {
-   "id": "2026-12-10T11:00:00Z",
-   "reference": "Proverbs 4:7",
-   "text": "Wisdom is the principal thing; therefore get wisdom: and with all thy getting get understanding.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-10T11:00:00Z",
-   "translation": "KJV",
-   "n": 252
   }
  ]
 }
