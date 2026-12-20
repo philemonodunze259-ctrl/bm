@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T05:38:45Z",
+ "generated": "2026-12-20T06:52:36Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T06:00:00Z",
+   "reference": "Titus 2:11",
+   "text": "For the grace of God that bringeth salvation hath appeared to all men,",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-20T06:00:00Z",
+   "translation": "KJV",
+   "n": 487
+  },
   {
    "id": "2026-12-20T05:00:00Z",
    "reference": "Psalm 95:2",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T07:00:00Z",
    "translation": "KJV",
    "n": 248
-  },
-  {
-   "id": "2026-12-10T06:00:00Z",
-   "reference": "Isaiah 9:6",
-   "text": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-10T06:00:00Z",
-   "translation": "KJV",
-   "n": 247
   }
  ]
 }
