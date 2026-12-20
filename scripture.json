@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T22:47:47Z",
+ "generated": "2026-12-20T23:43:02Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T23:00:00Z",
+   "reference": "Romans 8:31",
+   "text": "What shall we then say to these things? If God be for us, who can be against us?",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-20T23:00:00Z",
+   "translation": "KJV",
+   "n": 504
+  },
   {
    "id": "2026-12-20T22:00:00Z",
    "reference": "Habakkuk 3:19",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-11T00:00:00Z",
    "translation": "KJV",
    "n": 265
-  },
-  {
-   "id": "2026-12-10T23:00:00Z",
-   "reference": "Psalm 119:105",
-   "text": "Thy word is a lamp unto my feet, and a light unto my path.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-10T23:00:00Z",
-   "translation": "KJV",
-   "n": 264
   }
  ]
 }
