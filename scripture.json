@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T19:40:33Z",
+ "generated": "2026-12-20T20:56:46Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T20:00:00Z",
+   "reference": "1 John 4:19",
+   "text": "We love him, because he first loved us.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-20T20:00:00Z",
+   "translation": "KJV",
+   "n": 501
+  },
   {
    "id": "2026-12-20T19:00:00Z",
    "reference": "1 Corinthians 13:13",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T21:00:00Z",
    "translation": "KJV",
    "n": 262
-  },
-  {
-   "id": "2026-12-10T20:00:00Z",
-   "reference": "Isaiah 12:2",
-   "text": "Behold, God is my salvation; I will trust, and not be afraid: for the LORD JEHOVAH is my strength and my song; he also is become my salvation.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-10T20:00:00Z",
-   "translation": "KJV",
-   "n": 261
   }
  ]
 }
