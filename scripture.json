@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T01:48:32Z",
+ "generated": "2026-12-20T02:42:09Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T02:00:00Z",
+   "reference": "Proverbs 18:15",
+   "text": "The heart of the prudent getteth knowledge; and the ear of the wise seeketh knowledge.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-20T02:00:00Z",
+   "translation": "KJV",
+   "n": 483
+  },
   {
    "id": "2026-12-20T01:00:00Z",
    "reference": "Isaiah 35:4",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T03:00:00Z",
    "translation": "KJV",
    "n": 244
-  },
-  {
-   "id": "2026-12-10T02:00:00Z",
-   "reference": "Mark 5:36",
-   "text": "As soon as Jesus heard the word that was spoken, he saith unto the ruler of the synagogue, Be not afraid, only believe.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-10T02:00:00Z",
-   "translation": "KJV",
-   "n": 243
   }
  ]
 }
