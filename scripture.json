@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-20T13:54:42Z",
+ "generated": "2026-12-20T14:51:28Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-20T14:00:00Z",
+   "reference": "Psalm 119:105",
+   "text": "Thy word is a lamp unto my feet, and a light unto my path.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-20T14:00:00Z",
+   "translation": "KJV",
+   "n": 495
+  },
   {
    "id": "2026-12-20T13:00:00Z",
    "reference": "Proverbs 27:17",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-10T15:00:00Z",
    "translation": "KJV",
    "n": 256
-  },
-  {
-   "id": "2026-12-10T14:00:00Z",
-   "reference": "Psalm 103:2",
-   "text": "Bless the LORD, O my soul, and forget not all his benefits:",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-10T14:00:00Z",
-   "translation": "KJV",
-   "n": 255
   }
  ]
 }
