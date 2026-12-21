@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-21T22:42:38Z",
+ "generated": "2026-12-21T23:38:38Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-21T23:00:00Z",
+   "reference": "Psalm 37:23",
+   "text": "The steps of a good man are ordered by the LORD: and he delighteth in his way.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-21T23:00:00Z",
+   "translation": "KJV",
+   "n": 528
+  },
   {
    "id": "2026-12-21T22:00:00Z",
    "reference": "Proverbs 1:7",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-12T00:00:00Z",
    "translation": "KJV",
    "n": 289
-  },
-  {
-   "id": "2026-12-11T23:00:00Z",
-   "reference": "Psalm 100:4",
-   "text": "Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-11T23:00:00Z",
-   "translation": "KJV",
-   "n": 288
   }
  ]
 }
