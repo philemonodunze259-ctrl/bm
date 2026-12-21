@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-21T12:59:00Z",
+ "generated": "2026-12-21T14:03:21Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-21T14:00:00Z",
+   "reference": "Psalm 30:12",
+   "text": "To the end that my glory may sing praise to thee, and not be silent. O LORD my God, I will give thanks unto thee for ever.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-21T14:00:00Z",
+   "translation": "KJV",
+   "n": 519
+  },
+  {
+   "id": "2026-12-21T13:00:00Z",
+   "reference": "1 John 5:4",
+   "text": "For whatsoever is born of God overcometh the world: and this is the victory that overcometh the world, even our faith.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-21T13:00:00Z",
+   "translation": "KJV",
+   "n": 518
+  },
   {
    "id": "2026-12-21T12:00:00Z",
    "reference": "Romans 13:11",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-11T15:00:00Z",
    "translation": "KJV",
    "n": 280
-  },
-  {
-   "id": "2026-12-11T14:00:00Z",
-   "reference": "Colossians 3:13",
-   "text": "Forbearing one another, and forgiving one another, if any man have a quarrel against any: even as Christ forgave you, so also do ye.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-11T14:00:00Z",
-   "translation": "KJV",
-   "n": 279
-  },
-  {
-   "id": "2026-12-11T13:00:00Z",
-   "reference": "Psalm 32:11",
-   "text": "Be glad in the LORD, and rejoice, ye righteous: and shout for joy, all ye that are upright in heart.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-11T13:00:00Z",
-   "translation": "KJV",
-   "n": 278
   }
  ]
 }
