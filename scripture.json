@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-21T03:56:09Z",
+ "generated": "2026-12-21T04:59:42Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-21T04:00:00Z",
+   "reference": "Romans 15:13",
+   "text": "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-21T04:00:00Z",
+   "translation": "KJV",
+   "n": 509
+  },
   {
    "id": "2026-12-21T03:00:00Z",
    "reference": "Psalm 100:5",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-11T05:00:00Z",
    "translation": "KJV",
    "n": 270
-  },
-  {
-   "id": "2026-12-11T04:00:00Z",
-   "reference": "Lamentations 3:24",
-   "text": "The LORD is my portion, saith my soul; therefore will I hope in him.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-11T04:00:00Z",
-   "translation": "KJV",
-   "n": 269
   }
  ]
 }
