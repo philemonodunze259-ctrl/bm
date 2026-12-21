@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-21T04:59:42Z",
+ "generated": "2026-12-21T05:59:24Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-21T05:00:00Z",
+   "reference": "Acts 3:19",
+   "text": "Repent ye therefore, and be converted, that your sins may be blotted out, when the times of refreshing shall come from the presence of the Lord;",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-21T05:00:00Z",
+   "translation": "KJV",
+   "n": 510
+  },
   {
    "id": "2026-12-21T04:00:00Z",
    "reference": "Romans 15:13",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-11T06:00:00Z",
    "translation": "KJV",
    "n": 271
-  },
-  {
-   "id": "2026-12-11T05:00:00Z",
-   "reference": "1 Corinthians 16:14",
-   "text": "Let all your things be done with charity.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-11T05:00:00Z",
-   "translation": "KJV",
-   "n": 270
   }
  ]
 }
