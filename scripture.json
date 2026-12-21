@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-21T14:56:39Z",
+ "generated": "2026-12-21T15:51:46Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-21T15:00:00Z",
+   "reference": "John 15:11",
+   "text": "These things have I spoken unto you, that my joy might remain in you, and that your joy might be full.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-21T15:00:00Z",
+   "translation": "KJV",
+   "n": 520
+  },
   {
    "id": "2026-12-21T14:00:00Z",
    "reference": "Psalm 30:12",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-11T16:00:00Z",
    "translation": "KJV",
    "n": 281
-  },
-  {
-   "id": "2026-12-11T15:00:00Z",
-   "reference": "Romans 8:24-25",
-   "text": "For we are saved by hope: but hope that is seen is not hope: for what a man seeth, why doth he yet hope for? But if we hope for that we see not, then do we with patience wait for it.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-11T15:00:00Z",
-   "translation": "KJV",
-   "n": 280
   }
  ]
 }
