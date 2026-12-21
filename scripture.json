@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-21T15:51:46Z",
+ "generated": "2026-12-21T16:49:59Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-21T16:00:00Z",
+   "reference": "Luke 15:20",
+   "text": "And he arose, and came to his father. But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-21T16:00:00Z",
+   "translation": "KJV",
+   "n": 521
+  },
   {
    "id": "2026-12-21T15:00:00Z",
    "reference": "John 15:11",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-11T17:00:00Z",
    "translation": "KJV",
    "n": 282
-  },
-  {
-   "id": "2026-12-11T16:00:00Z",
-   "reference": "1 Peter 4:8",
-   "text": "And above all things have fervent charity among yourselves: for charity shall cover the multitude of sins.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-11T16:00:00Z",
-   "translation": "KJV",
-   "n": 281
   }
  ]
 }
