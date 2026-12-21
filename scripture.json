@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-21T01:28:47Z",
+ "generated": "2026-12-21T02:54:57Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-21T02:00:00Z",
+   "reference": "Mark 11:24",
+   "text": "Therefore I say unto you, What things soever ye desire, when ye pray, believe that ye receive them, and ye shall havethem.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-21T02:00:00Z",
+   "translation": "KJV",
+   "n": 507
+  },
   {
    "id": "2026-12-21T01:00:00Z",
    "reference": "Isaiah 42:16",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-11T03:00:00Z",
    "translation": "KJV",
    "n": 268
-  },
-  {
-   "id": "2026-12-11T02:00:00Z",
-   "reference": "Psalm 63:5",
-   "text": "My soul shall be satisfied as with marrow and fatness; and my mouth shall praise thee with joyful lips:",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-11T02:00:00Z",
-   "translation": "KJV",
-   "n": 267
   }
  ]
 }
