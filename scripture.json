@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-21T21:42:53Z",
+ "generated": "2026-12-21T22:42:38Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-21T22:00:00Z",
+   "reference": "Proverbs 1:7",
+   "text": "The fear of the LORD is the beginning of knowledge: but fools despise wisdom and instruction.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-21T22:00:00Z",
+   "translation": "KJV",
+   "n": 527
+  },
   {
    "id": "2026-12-21T21:00:00Z",
    "reference": "Revelation 1:17",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-11T23:00:00Z",
    "translation": "KJV",
    "n": 288
-  },
-  {
-   "id": "2026-12-11T22:00:00Z",
-   "reference": "Matthew 17:20",
-   "text": "And Jesus said unto them, Because of your unbelief: for verily I say unto you, If ye have faith as a grain of mustard seed, ye shall say unto this mountain, Remove hence to yonder place; and it shall remove; and nothing shall be impossible unto you.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-11T22:00:00Z",
-   "translation": "KJV",
-   "n": 287
   }
  ]
 }
