@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-21T10:54:57Z",
+ "generated": "2026-12-21T12:59:00Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-21T12:00:00Z",
+   "reference": "Romans 13:11",
+   "text": "And that, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we believed.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-21T12:00:00Z",
+   "translation": "KJV",
+   "n": 517
+  },
+  {
+   "id": "2026-12-21T11:00:00Z",
+   "reference": "Proverbs 4:23",
+   "text": "Keep thy heart with all diligence; for out of it are the issues of life.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-21T11:00:00Z",
+   "translation": "KJV",
+   "n": 516
+  },
   {
    "id": "2026-12-21T10:00:00Z",
    "reference": "Deuteronomy 31:6",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-11T13:00:00Z",
    "translation": "KJV",
    "n": 278
-  },
-  {
-   "id": "2026-12-11T12:00:00Z",
-   "reference": "Malachi 3:1",
-   "text": "Behold, I will send my messenger, and he shall prepare the way before me: and the Lord, whom ye seek, shall suddenly come to his temple, even the messenger of the covenant, whom ye delight in: behold, he shall come, saith the LORD of hosts.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-11T12:00:00Z",
-   "translation": "KJV",
-   "n": 277
-  },
-  {
-   "id": "2026-12-11T11:00:00Z",
-   "reference": "Hebrews 11:1",
-   "text": "Now faith is the substance of things hoped for, the evidence of things not seen.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-11T11:00:00Z",
-   "translation": "KJV",
-   "n": 276
   }
  ]
 }
