@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-21T17:43:55Z",
+ "generated": "2026-12-21T18:51:33Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-21T18:00:00Z",
+   "reference": "Isaiah 40:3",
+   "text": "The voice of him that crieth in the wilderness, Prepare ye the way of the LORD, make straight in the desert a highway for our God.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-21T18:00:00Z",
+   "translation": "KJV",
+   "n": 523
+  },
   {
    "id": "2026-12-21T17:00:00Z",
    "reference": "Hebrews 6:19",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-11T19:00:00Z",
    "translation": "KJV",
    "n": 284
-  },
-  {
-   "id": "2026-12-11T18:00:00Z",
-   "reference": "Luke 1:46-47",
-   "text": "And Mary said, My soul doth magnify the Lord, And my spirit hath rejoiced in God my Saviour.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-11T18:00:00Z",
-   "translation": "KJV",
-   "n": 283
   }
  ]
 }
