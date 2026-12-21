@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-21T16:49:59Z",
+ "generated": "2026-12-21T17:43:55Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-21T17:00:00Z",
+   "reference": "Hebrews 6:19",
+   "text": "Which hope we have as an anchor of the soul, both sure and stedfast, and which entereth into that within the veil;",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-21T17:00:00Z",
+   "translation": "KJV",
+   "n": 522
+  },
   {
    "id": "2026-12-21T16:00:00Z",
    "reference": "Luke 15:20",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-11T18:00:00Z",
    "translation": "KJV",
    "n": 283
-  },
-  {
-   "id": "2026-12-11T17:00:00Z",
-   "reference": "Psalm 96:1",
-   "text": "O sing unto the LORD a new song: sing unto the LORD, all the earth.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-11T17:00:00Z",
-   "translation": "KJV",
-   "n": 282
   }
  ]
 }
