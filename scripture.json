@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-21T18:51:33Z",
+ "generated": "2026-12-21T19:46:28Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-21T19:00:00Z",
+   "reference": "Psalm 99:5",
+   "text": "Exalt ye the LORD our God, and worship at his footstool; for he is holy.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-21T19:00:00Z",
+   "translation": "KJV",
+   "n": 524
+  },
   {
    "id": "2026-12-21T18:00:00Z",
    "reference": "Isaiah 40:3",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-11T20:00:00Z",
    "translation": "KJV",
    "n": 285
-  },
-  {
-   "id": "2026-12-11T19:00:00Z",
-   "reference": "Psalm 46:2",
-   "text": "Therefore will not we fear, though the earth be removed, and though the mountains be carried into the midst of the sea;",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-11T19:00:00Z",
-   "translation": "KJV",
-   "n": 284
   }
  ]
 }
