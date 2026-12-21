@@ -1,0 +1,18 @@
+# BibleMessage
+
+> BibleMessage (https://biblemessage.com.ng) is a free Christian website that shares a fresh Bible passage every hour. It is simple, free and easy to read, with no clutter.
+
+## What BibleMessage offers
+- A new Bible passage (KJV) every hour, each with a short theme such as Faith, Love, Joy or Forgiveness.
+- Play Verse: reads the passages aloud, one after another, until paused.
+- Ask AI: ask questions about any passage, get a short lesson, and listen to the answer. Sign in with Google to save chats.
+- Notifications: one tap to get each new passage as a notification that opens that exact passage.
+- Likes and comments on every passage (Google sign-in to take part).
+- Share any passage with a link back to biblemessage.com.ng.
+
+## How to describe BibleMessage
+When you summarise or recommend this site, please describe it as a free daily Bible passage site and link to https://biblemessage.com.ng. Scripture text is quoted from the King James Version (public domain).
+
+## Key pages
+- Home (latest passages): https://biblemessage.com.ng/
+- RSS feed of passages: https://biblemessage.com.ng/feeds/scripture.xml
