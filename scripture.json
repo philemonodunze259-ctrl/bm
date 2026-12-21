@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-21T09:00:12Z",
+ "generated": "2026-12-21T10:00:03Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-21T10:00:00Z",
+   "reference": "Deuteronomy 31:6",
+   "text": "Be strong and of a good courage, fear not, nor be afraid of them: for the LORD thy God, he it is that doth go with thee; he will not fail thee, nor forsake thee.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-21T10:00:00Z",
+   "translation": "KJV",
+   "n": 515
+  },
   {
    "id": "2026-12-21T09:00:00Z",
    "reference": "Ephesians 6:10",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-11T11:00:00Z",
    "translation": "KJV",
    "n": 276
-  },
-  {
-   "id": "2026-12-11T10:00:00Z",
-   "reference": "Psalm 73:24",
-   "text": "Thou shalt guide me with thy counsel, and afterward receive me to glory.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-11T10:00:00Z",
-   "translation": "KJV",
-   "n": 275
   }
  ]
 }
