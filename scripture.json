@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-21T07:23:04Z",
+ "generated": "2026-12-21T09:00:12Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-21T09:00:00Z",
+   "reference": "Ephesians 6:10",
+   "text": "Finally, my brethren, be strong in the Lord, and in the power of his might.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-21T09:00:00Z",
+   "translation": "KJV",
+   "n": 514
+  },
+  {
+   "id": "2026-12-21T08:00:00Z",
+   "reference": "John 4:24",
+   "text": "God is a Spirit: and they that worship him must worship him in spirit and in truth.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-21T08:00:00Z",
+   "translation": "KJV",
+   "n": 513
+  },
   {
    "id": "2026-12-21T07:00:00Z",
    "reference": "1 John 4:11",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-11T10:00:00Z",
    "translation": "KJV",
    "n": 275
-  },
-  {
-   "id": "2026-12-11T09:00:00Z",
-   "reference": "Proverbs 13:20",
-   "text": "He that walketh with wise men shall be wise: but a companion of fools shall be destroyed.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-11T09:00:00Z",
-   "translation": "KJV",
-   "n": 274
-  },
-  {
-   "id": "2026-12-11T08:00:00Z",
-   "reference": "Psalm 56:3",
-   "text": "What time I am afraid, I will trust in thee.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-11T08:00:00Z",
-   "translation": "KJV",
-   "n": 273
   }
  ]
 }
