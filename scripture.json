@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-22T08:13:02Z",
+ "generated": "2026-12-22T10:49:46Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-22T10:00:00Z",
+   "reference": "Psalm 31:3",
+   "text": "For thou art my rock and my fortress; therefore for thy name’s sake lead me, and guide me.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-22T10:00:00Z",
+   "translation": "KJV",
+   "n": 539
+  },
+  {
+   "id": "2026-12-22T09:00:00Z",
+   "reference": "Ecclesiastes 12:13",
+   "text": "Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this is the whole duty of man.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-22T09:00:00Z",
+   "translation": "KJV",
+   "n": 538
+  },
   {
    "id": "2026-12-22T08:00:00Z",
    "reference": "Acts 18:9",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-12T11:00:00Z",
    "translation": "KJV",
    "n": 300
-  },
-  {
-   "id": "2026-12-12T10:00:00Z",
-   "reference": "Psalm 92:1",
-   "text": "It is a good thing to give thanks unto the LORD, and to sing praises unto thy name, O most High:",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-12T10:00:00Z",
-   "translation": "KJV",
-   "n": 299
-  },
-  {
-   "id": "2026-12-12T09:00:00Z",
-   "reference": "Habakkuk 2:4",
-   "text": "Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-12T09:00:00Z",
-   "translation": "KJV",
-   "n": 298
   }
  ]
 }
