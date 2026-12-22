@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-22T19:52:11Z",
+ "generated": "2026-12-22T20:46:11Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-22T20:00:00Z",
+   "reference": "Proverbs 3:13",
+   "text": "Happy is the man that findeth wisdom, and the man that getteth understanding.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-22T20:00:00Z",
+   "translation": "KJV",
+   "n": 549
+  },
   {
    "id": "2026-12-22T19:00:00Z",
    "reference": "Proverbs 3:25-26",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-12T21:00:00Z",
    "translation": "KJV",
    "n": 310
-  },
-  {
-   "id": "2026-12-12T20:00:00Z",
-   "reference": "Romans 4:3",
-   "text": "For what saith the scripture? Abraham believed God, and it was counted unto him for righteousness.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-12T20:00:00Z",
-   "translation": "KJV",
-   "n": 309
   }
  ]
 }
