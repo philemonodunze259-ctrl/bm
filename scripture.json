@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-22T03:52:05Z",
+ "generated": "2026-12-22T04:52:55Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-22T04:00:00Z",
+   "reference": "1 Timothy 4:10",
+   "text": "For therefore we both labour and suffer reproach, because we trust in the living God, who is the Saviour of all men, specially of those that believe.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-22T04:00:00Z",
+   "translation": "KJV",
+   "n": 533
+  },
   {
    "id": "2026-12-22T03:00:00Z",
    "reference": "Psalm 103:10",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-12T05:00:00Z",
    "translation": "KJV",
    "n": 294
-  },
-  {
-   "id": "2026-12-12T04:00:00Z",
-   "reference": "Psalm 96:9",
-   "text": "O worship the LORD in the beauty of holiness: fear before him, all the earth.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-12T04:00:00Z",
-   "translation": "KJV",
-   "n": 293
   }
  ]
 }
