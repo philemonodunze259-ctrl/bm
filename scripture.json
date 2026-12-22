@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-22T05:51:43Z",
+ "generated": "2026-12-22T07:02:52Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-22T07:00:00Z",
+   "reference": "Zechariah 4:6",
+   "text": "Then he answered and spake unto me, saying, This is the word of the LORD unto Zerubbabel, saying, Not by might, nor by power, but by my spirit, saith the LORD of hosts.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-22T07:00:00Z",
+   "translation": "KJV",
+   "n": 536
+  },
+  {
+   "id": "2026-12-22T06:00:00Z",
+   "reference": "Isaiah 60:1",
+   "text": "Arise, shine; for thy light is come, and the glory of the LORD is risen upon thee.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-22T06:00:00Z",
+   "translation": "KJV",
+   "n": 535
+  },
   {
    "id": "2026-12-22T05:00:00Z",
    "reference": "Romans 12:10",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-12T08:00:00Z",
    "translation": "KJV",
    "n": 297
-  },
-  {
-   "id": "2026-12-12T07:00:00Z",
-   "reference": "Proverbs 17:17",
-   "text": "A friend loveth at all times, and a brother is born for adversity.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-12T07:00:00Z",
-   "translation": "KJV",
-   "n": 296
-  },
-  {
-   "id": "2026-12-12T06:00:00Z",
-   "reference": "Jeremiah 33:14",
-   "text": "Behold, the days come, saith the LORD, that I will perform that good thing which I have promised unto the house of Israel and to the house of Judah.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-12T06:00:00Z",
-   "translation": "KJV",
-   "n": 295
   }
  ]
 }
