@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-22T17:46:03Z",
+ "generated": "2026-12-22T18:52:47Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-22T18:00:00Z",
+   "reference": "Luke 21:28",
+   "text": "And when these things begin to come to pass, then look up, and lift up your heads; for your redemption draweth nigh.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-22T18:00:00Z",
+   "translation": "KJV",
+   "n": 547
+  },
   {
    "id": "2026-12-22T17:00:00Z",
    "reference": "Psalm 66:1-2",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-12T19:00:00Z",
    "translation": "KJV",
    "n": 308
-  },
-  {
-   "id": "2026-12-12T18:00:00Z",
-   "reference": "Micah 5:2",
-   "text": "But thou, Bethlehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-12T18:00:00Z",
-   "translation": "KJV",
-   "n": 307
   }
  ]
 }
