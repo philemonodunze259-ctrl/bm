@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-22T16:52:17Z",
+ "generated": "2026-12-22T17:46:03Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-22T17:00:00Z",
+   "reference": "Psalm 66:1-2",
+   "text": "Make a joyful noise unto God, all ye lands: Sing forth the honour of his name: make his praise glorious.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-22T17:00:00Z",
+   "translation": "KJV",
+   "n": 546
+  },
   {
    "id": "2026-12-22T16:00:00Z",
    "reference": "Matthew 22:37-39",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-12T18:00:00Z",
    "translation": "KJV",
    "n": 307
-  },
-  {
-   "id": "2026-12-12T17:00:00Z",
-   "reference": "Psalm 31:24",
-   "text": "Be of good courage, and he shall strengthen your heart, all ye that hope in the LORD.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-12T17:00:00Z",
-   "translation": "KJV",
-   "n": 306
   }
  ]
 }
