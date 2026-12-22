@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-22T12:57:00Z",
+ "generated": "2026-12-22T14:03:19Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-22T14:00:00Z",
+   "reference": "Colossians 3:13",
+   "text": "Forbearing one another, and forgiving one another, if any man have a quarrel against any: even as Christ forgave you, so also do ye.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-22T14:00:00Z",
+   "translation": "KJV",
+   "n": 543
+  },
+  {
+   "id": "2026-12-22T13:00:00Z",
+   "reference": "Isaiah 35:10",
+   "text": "And the ransomed of the LORD shall return, and come to Zion with songs and everlasting joy upon their heads: they shall obtain joy and gladness, and sorrow and sighing shall flee away.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-22T13:00:00Z",
+   "translation": "KJV",
+   "n": 542
+  },
   {
    "id": "2026-12-22T12:00:00Z",
    "reference": "Zechariah 9:9",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-12T15:00:00Z",
    "translation": "KJV",
    "n": 304
-  },
-  {
-   "id": "2026-12-12T14:00:00Z",
-   "reference": "John 3:16",
-   "text": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-12T14:00:00Z",
-   "translation": "KJV",
-   "n": 303
-  },
-  {
-   "id": "2026-12-12T13:00:00Z",
-   "reference": "Romans 8:18",
-   "text": "For I reckon that the sufferings of this present time are not worthy to be compared with the glory which shall be revealed in us.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-12T13:00:00Z",
-   "translation": "KJV",
-   "n": 302
   }
  ]
 }
