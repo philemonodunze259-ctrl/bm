@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-22T11:45:18Z",
+ "generated": "2026-12-22T12:57:00Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-22T12:00:00Z",
+   "reference": "Zechariah 9:9",
+   "text": "Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-22T12:00:00Z",
+   "translation": "KJV",
+   "n": 541
+  },
   {
    "id": "2026-12-22T11:00:00Z",
    "reference": "Galatians 3:26",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-12T13:00:00Z",
    "translation": "KJV",
    "n": 302
-  },
-  {
-   "id": "2026-12-12T12:00:00Z",
-   "reference": "Isaiah 40:3",
-   "text": "The voice of him that crieth in the wilderness, Prepare ye the way of the LORD, make straight in the desert a highway for our God.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-12T12:00:00Z",
-   "translation": "KJV",
-   "n": 301
   }
  ]
 }
