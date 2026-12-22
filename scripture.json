@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-22T04:52:55Z",
+ "generated": "2026-12-22T05:51:43Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-22T05:00:00Z",
+   "reference": "Romans 12:10",
+   "text": "Be kindly affectioned one to another with brotherly love; in honour preferring one another;",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-22T05:00:00Z",
+   "translation": "KJV",
+   "n": 534
+  },
   {
    "id": "2026-12-22T04:00:00Z",
    "reference": "1 Timothy 4:10",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-12T06:00:00Z",
    "translation": "KJV",
    "n": 295
-  },
-  {
-   "id": "2026-12-12T05:00:00Z",
-   "reference": "Isaiah 41:13",
-   "text": "For I the LORD thy God will hold thy right hand, saying unto thee, Fear not; I will help thee.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-12T05:00:00Z",
-   "translation": "KJV",
-   "n": 294
   }
  ]
 }
