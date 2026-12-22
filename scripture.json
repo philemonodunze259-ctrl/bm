@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-22T22:41:39Z",
+ "generated": "2026-12-22T23:38:50Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-22T23:00:00Z",
+   "reference": "Ephesians 5:20",
+   "text": "Giving thanks always for all things unto God and the Father in the name of our Lord Jesus Christ;",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-22T23:00:00Z",
+   "translation": "KJV",
+   "n": 552
+  },
   {
    "id": "2026-12-22T22:00:00Z",
    "reference": "Habakkuk 2:4",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-13T00:00:00Z",
    "translation": "KJV",
    "n": 313
-  },
-  {
-   "id": "2026-12-12T23:00:00Z",
-   "reference": "Isaiah 55:7",
-   "text": "Let the wicked forsake his way, and the unrighteous man his thoughts: and let him return unto the LORD, and he will have mercy upon him; and to our God, for he will abundantly pardon.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-12T23:00:00Z",
-   "translation": "KJV",
-   "n": 312
   }
  ]
 }
