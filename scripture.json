@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-22T07:02:52Z",
+ "generated": "2026-12-22T08:13:02Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-22T08:00:00Z",
+   "reference": "Acts 18:9",
+   "text": "Then spake the Lord to Paul in the night by a vision, Be not afraid, but speak, and hold not thy peace:",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-22T08:00:00Z",
+   "translation": "KJV",
+   "n": 537
+  },
   {
    "id": "2026-12-22T07:00:00Z",
    "reference": "Zechariah 4:6",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-12T09:00:00Z",
    "translation": "KJV",
    "n": 298
-  },
-  {
-   "id": "2026-12-12T08:00:00Z",
-   "reference": "Psalm 5:8",
-   "text": "Lead me, O LORD, in thy righteousness because of mine enemies; make thy way straight before my face.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-12T08:00:00Z",
-   "translation": "KJV",
-   "n": 297
   }
  ]
 }
