@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-22T20:46:11Z",
+ "generated": "2026-12-22T21:39:15Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-22T21:00:00Z",
+   "reference": "Psalm 119:133",
+   "text": "Order my steps in thy word: and let not any iniquity have dominion over me.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-22T21:00:00Z",
+   "translation": "KJV",
+   "n": 550
+  },
   {
    "id": "2026-12-22T20:00:00Z",
    "reference": "Proverbs 3:13",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-12T22:00:00Z",
    "translation": "KJV",
    "n": 311
-  },
-  {
-   "id": "2026-12-12T21:00:00Z",
-   "reference": "Psalm 116:12",
-   "text": "What shall I render unto the LORD for all his benefits toward me?",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-12T21:00:00Z",
-   "translation": "KJV",
-   "n": 310
   }
  ]
 }
