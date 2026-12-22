@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-22T21:39:15Z",
+ "generated": "2026-12-22T22:41:39Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-22T22:00:00Z",
+   "reference": "Habakkuk 2:4",
+   "text": "Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-22T22:00:00Z",
+   "translation": "KJV",
+   "n": 551
+  },
   {
    "id": "2026-12-22T21:00:00Z",
    "reference": "Psalm 119:133",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-12T23:00:00Z",
    "translation": "KJV",
    "n": 312
-  },
-  {
-   "id": "2026-12-12T22:00:00Z",
-   "reference": "Psalm 118:24",
-   "text": "This is the day which the LORD hath made; we will rejoice and be glad in it.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-12T22:00:00Z",
-   "translation": "KJV",
-   "n": 311
   }
  ]
 }
