@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-23T05:51:42Z",
+ "generated": "2026-12-23T07:02:00Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-23T07:00:00Z",
+   "reference": "Proverbs 3:7",
+   "text": "Be not wise in thine own eyes: fear the LORD, and depart from evil.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-23T07:00:00Z",
+   "translation": "KJV",
+   "n": 560
+  },
+  {
+   "id": "2026-12-23T06:00:00Z",
+   "reference": "Jeremiah 33:14",
+   "text": "Behold, the days come, saith the LORD, that I will perform that good thing which I have promised unto the house of Israel and to the house of Judah.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-23T06:00:00Z",
+   "translation": "KJV",
+   "n": 559
+  },
   {
    "id": "2026-12-23T05:00:00Z",
    "reference": "Philippians 4:13",
@@ -2382,26 +2402,6 @@
    "date": "2026-12-13T08:00:00Z",
    "translation": "KJV",
    "n": 321
-  },
-  {
-   "id": "2026-12-13T07:00:00Z",
-   "reference": "Hebrews 11:8",
-   "text": "By faith Abraham, when he was called to go out into a place which he should after receive for an inheritance, obeyed; and he went out, not knowing whither he went.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-13T07:00:00Z",
-   "translation": "KJV",
-   "n": 320
-  },
-  {
-   "id": "2026-12-13T06:00:00Z",
-   "reference": "Luke 21:28",
-   "text": "And when these things begin to come to pass, then look up, and lift up your heads; for your redemption draweth nigh.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-13T06:00:00Z",
-   "translation": "KJV",
-   "n": 319
   }
  ]
 }
