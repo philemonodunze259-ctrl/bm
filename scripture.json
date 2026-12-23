@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-23T01:01:39Z",
+ "generated": "2026-12-23T02:03:12Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-23T02:00:00Z",
+   "reference": "Micah 7:7",
+   "text": "Therefore I will look unto the LORD; I will wait for the God of my salvation: my God will hear me.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-23T02:00:00Z",
+   "translation": "KJV",
+   "n": 555
+  },
   {
    "id": "2026-12-23T01:00:00Z",
    "reference": "Psalm 32:5",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-13T03:00:00Z",
    "translation": "KJV",
    "n": 316
-  },
-  {
-   "id": "2026-12-13T02:00:00Z",
-   "reference": "Psalm 95:6",
-   "text": "O come, let us worship and bow down: let us kneel before the LORD our maker.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-13T02:00:00Z",
-   "translation": "KJV",
-   "n": 315
   }
  ]
 }
