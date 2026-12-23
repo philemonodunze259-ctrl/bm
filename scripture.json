@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-23T03:52:23Z",
+ "generated": "2026-12-23T04:54:53Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-23T04:00:00Z",
+   "reference": "Isaiah 6:3",
+   "text": "And one cried unto another, and said, Holy, holy, holy, is the LORD of hosts: the whole earth is full of his glory.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-23T04:00:00Z",
+   "translation": "KJV",
+   "n": 557
+  },
   {
    "id": "2026-12-23T03:00:00Z",
    "reference": "1 Corinthians 16:14",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-13T05:00:00Z",
    "translation": "KJV",
    "n": 318
-  },
-  {
-   "id": "2026-12-13T04:00:00Z",
-   "reference": "Psalm 3:6",
-   "text": "I will not be afraid of ten thousands of people, that have set themselves against me round about.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-13T04:00:00Z",
-   "translation": "KJV",
-   "n": 317
   }
  ]
 }
