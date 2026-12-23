@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-23T22:42:37Z",
+ "generated": "2026-12-23T23:40:29Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-23T23:00:00Z",
+   "reference": "Daniel 9:9",
+   "text": "To the Lord our God belong mercies and forgivenesses, though we have rebelled against him;",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-23T23:00:00Z",
+   "translation": "KJV",
+   "n": 576
+  },
   {
    "id": "2026-12-23T22:00:00Z",
    "reference": "Isaiah 12:3",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-14T00:00:00Z",
    "translation": "KJV",
    "n": 337
-  },
-  {
-   "id": "2026-12-13T23:00:00Z",
-   "reference": "1 John 3:1",
-   "text": "Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: therefore the world knoweth us not, because it knew him not.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-13T23:00:00Z",
-   "translation": "KJV",
-   "n": 336
   }
  ]
 }
