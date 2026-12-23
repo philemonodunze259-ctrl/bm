@@ -6,52 +6,349 @@
   "backfill_per_run": 30,
   "avoid_repeat_last": 60,
   "max_image_kb": 700,
-  "default": ["sunrise sky clouds", "calm lake morning"],
-  "reading": ["open bible window light", "morning light landscape"],
+  "default": [
+    "sunrise sky clouds",
+    "calm lake morning",
+    "hills sunrise mist"
+  ],
+  "reading": [
+    "morning light landscape",
+    "hills sunrise mist"
+  ],
   "themes": {
-    "strength": ["mountain peak", "strong oak tree", "rocky cliff sunrise"],
-    "courage": ["lion", "eagle soaring", "sunrise mountain climb"],
-    "wisdom": ["old books library light", "owl", "lantern light path"],
-    "guidance": ["path through forest light", "lighthouse", "road sunrise"],
-    "faith": ["mustard seed plant", "sunrise over mountains", "footprints beach"],
-    "gratitude": ["harvest wheat field", "autumn sunlight leaves", "sunset golden"],
-    "joy": ["sunflower field", "children playing field sunshine", "spring blossoms"],
-    "forgiveness": ["open hands light", "dawn after storm", "clear stream"],
-    "peace": ["still lake mist", "dove", "quiet meadow morning"],
-    "comfort": ["warm candle light", "gentle rain window", "sheep pasture"],
-    "hope": ["sunrise horizon", "seedling growing", "rainbow after rain"],
-    "love": ["heart shaped leaf", "wildflowers meadow", "warm sunset couple hands"],
-    "worship": ["cathedral light windows", "stars night sky", "hands raised sunset"]
+    "strength": [
+      "mountain peak landscape",
+      "rocky cliff sunrise",
+      "old oak tree field"
+    ],
+    "courage": [
+      "eagle soaring sky",
+      "mountain climb sunrise",
+      "lion savanna"
+    ],
+    "wisdom": [
+      "lantern light path",
+      "old library light window",
+      "owl forest"
+    ],
+    "guidance": [
+      "path through forest light",
+      "lighthouse coast",
+      "road through hills sunrise"
+    ],
+    "faith": [
+      "sunrise over mountains",
+      "footprints beach sunrise",
+      "light through clouds landscape"
+    ],
+    "gratitude": [
+      "wheat field harvest sunset",
+      "autumn forest sunlight",
+      "sunset golden fields"
+    ],
+    "joy": [
+      "sunflower field",
+      "spring blossoms orchard",
+      "sunny meadow wildflowers"
+    ],
+    "forgiveness": [
+      "clear stream forest",
+      "dawn after storm",
+      "calm river morning"
+    ],
+    "peace": [
+      "still lake mist morning",
+      "quiet meadow morning",
+      "calm sea sunrise"
+    ],
+    "comfort": [
+      "gentle sunset meadow",
+      "sheep pasture hills",
+      "candle light window"
+    ],
+    "hope": [
+      "sunrise horizon",
+      "hills dawn mist",
+      "rainbow after rain landscape"
+    ],
+    "love": [
+      "wildflowers meadow sunset",
+      "golden hour field",
+      "sunset sky clouds"
+    ],
+    "worship": [
+      "cathedral light windows",
+      "stars night sky",
+      "sunset sky silhouette"
+    ]
   },
   "seasons": {
-    "advent": ["star night sky", "candle wreath advent", "winter dawn"],
-    "christmas": ["christmas star", "nativity manger", "snowy village night"],
-    "lent": ["desert landscape", "wooden cross", "bare tree dusk"],
-    "holyweek": ["olive trees", "wooden cross sunset", "jerusalem old city"],
-    "easter": ["empty tomb garden", "sunrise cross hill", "spring lilies"]
+    "advent": [
+      "star night sky",
+      "winter dawn sky",
+      "candle light"
+    ],
+    "christmas": [
+      "star night sky",
+      "snowy village night",
+      "winter sunrise landscape"
+    ],
+    "lent": [
+      "desert landscape",
+      "wooden cross",
+      "bare tree dusk"
+    ],
+    "holyweek": [
+      "olive trees",
+      "wooden cross sunset",
+      "jerusalem old city"
+    ],
+    "easter": [
+      "empty tomb garden",
+      "sunrise cross hill",
+      "spring lilies"
+    ]
   },
   "rules": [
-    {"words": ["shepherd", "sheep", "flock", "pasture", "lamb"], "query": "shepherd sheep pasture"},
-    {"words": ["vine", "branches", "grapes", "vineyard"], "query": "vineyard grapes vine"},
-    {"words": ["bread", "wheat", "harvest", "corn", "sow", "sower", "reap"], "query": "wheat field harvest"},
-    {"words": ["seed", "seeds", "mustard"], "query": "seedling growing soil"},
-    {"words": ["sea", "waves", "waters", "boat", "ship", "deep"], "query": "sea waves sunrise"},
-    {"words": ["river", "rivers", "stream", "streams", "fountain", "spring"], "query": "river stream forest"},
-    {"words": ["mountain", "mountains", "hills", "hill", "rock", "cliff"], "query": "mountain landscape sunrise"},
-    {"words": ["stars", "star", "heavens", "heaven", "firmament", "moon"], "query": "stars night sky"},
-    {"words": ["light", "lamp", "candle", "darkness", "shine", "shineth"], "query": "light shining through darkness"},
-    {"words": ["sun", "morning", "dawn", "daybreak", "sunrise"], "query": "sunrise morning light"},
-    {"words": ["tree", "trees", "olive", "cedar", "fruit", "branch", "forest"], "query": "tree sunlight forest"},
-    {"words": ["eagle", "eagles", "wings", "wing", "dove", "birds", "bird"], "query": "eagle wings sky"},
-    {"words": ["lion", "lions"], "query": "lion"},
-    {"words": ["rain", "storm", "wind", "cloud", "clouds", "thunder"], "query": "storm clouds light rays"},
-    {"words": ["path", "paths", "way", "road", "walk", "steps", "journey"], "query": "path road journey landscape"},
-    {"words": ["flowers", "flower", "lily", "lilies", "rose", "field", "grass"], "query": "wildflowers meadow"},
-    {"words": ["city", "gate", "gates", "wall", "walls", "tower", "temple"], "query": "ancient city walls"},
-    {"words": ["desert", "wilderness", "dry", "thirst", "thirsty"], "query": "desert landscape"},
-    {"words": ["cross", "crucified", "tomb", "risen"], "query": "wooden cross sunrise"},
-    {"words": ["fire", "flame", "burning"], "query": "campfire flames night"},
-    {"words": ["children", "child", "little", "babe", "born"], "query": "children sunlight"},
-    {"words": ["bow", "rainbow", "covenant"], "query": "rainbow sky"}
+    {
+      "words": [
+        "shepherd",
+        "sheep",
+        "flock",
+        "pasture",
+        "lamb"
+      ],
+      "query": "shepherd sheep pasture"
+    },
+    {
+      "words": [
+        "vine",
+        "branches",
+        "grapes",
+        "vineyard"
+      ],
+      "query": "vineyard grapes vine"
+    },
+    {
+      "words": [
+        "bread",
+        "wheat",
+        "harvest",
+        "corn",
+        "sow",
+        "sower",
+        "reap"
+      ],
+      "query": "wheat field harvest"
+    },
+    {
+      "words": [
+        "sea",
+        "waves",
+        "waters",
+        "boat",
+        "ship"
+      ],
+      "query": "sea waves sunrise"
+    },
+    {
+      "words": [
+        "river",
+        "rivers",
+        "stream",
+        "streams"
+      ],
+      "query": "river stream forest"
+    },
+    {
+      "words": [
+        "mountain",
+        "mountains",
+        "hills",
+        "hill",
+        "cliff"
+      ],
+      "query": "mountain landscape sunrise"
+    },
+    {
+      "words": [
+        "stars",
+        "star",
+        "heavens",
+        "heaven",
+        "firmament",
+        "moon"
+      ],
+      "query": "stars night sky"
+    },
+    {
+      "words": [
+        "light",
+        "lamp",
+        "candle",
+        "darkness",
+        "shine",
+        "shineth"
+      ],
+      "query": "light shining through darkness"
+    },
+    {
+      "words": [
+        "sun",
+        "morning",
+        "dawn",
+        "daybreak",
+        "sunrise"
+      ],
+      "query": "sunrise morning light"
+    },
+    {
+      "words": [
+        "tree",
+        "trees",
+        "olive",
+        "cedar",
+        "forest"
+      ],
+      "query": "tree sunlight forest"
+    },
+    {
+      "words": [
+        "eagle",
+        "eagles",
+        "dove",
+        "birds",
+        "bird"
+      ],
+      "query": "eagle wings sky"
+    },
+    {
+      "words": [
+        "lion",
+        "lions"
+      ],
+      "query": "lion"
+    },
+    {
+      "words": [
+        "rain",
+        "storm",
+        "wind",
+        "cloud",
+        "clouds",
+        "thunder"
+      ],
+      "query": "storm clouds light rays"
+    },
+    {
+      "words": [
+        "lily",
+        "lilies"
+      ],
+      "query": "wildflowers meadow"
+    },
+    {
+      "words": [
+        "desert",
+        "wilderness",
+        "thirst",
+        "thirsty"
+      ],
+      "query": "desert landscape"
+    },
+    {
+      "words": [
+        "cross",
+        "crucified",
+        "tomb",
+        "risen"
+      ],
+      "query": "wooden cross sunrise"
+    },
+    {
+      "words": [
+        "rainbow"
+      ],
+      "query": "rainbow sky"
+    },
+    {
+      "words": [
+        "path",
+        "paths",
+        "road"
+      ],
+      "query": "path through forest light"
+    },
+    {
+      "words": [
+        "flowers",
+        "lily",
+        "lilies",
+        "grass"
+      ],
+      "query": "wildflowers meadow"
+    },
+    {
+      "words": [
+        "city",
+        "gate",
+        "gates",
+        "temple",
+        "walls"
+      ],
+      "query": "ancient stone walls sunrise"
+    }
+  ],
+  "version": 2,
+  "min_width": 1000,
+  "min_ratio": 1.35,
+  "reject_title_words": [
+    "isolated",
+    "white background",
+    "cutout",
+    "cut out",
+    "specimen",
+    "macro",
+    "close-up",
+    "closeup",
+    "clip art",
+    "clipart",
+    "illustration",
+    "drawing",
+    "painting",
+    "logo",
+    "icon",
+    "vector",
+    "diagram",
+    "map",
+    "screenshot",
+    "poster",
+    "stamp",
+    "stock photo",
+    "product",
+    "studio",
+    "herbarium",
+    "seed",
+    "acorn",
+    "cone",
+    "leaf on",
+    "pattern",
+    "texture",
+    "wallpaper",
+    "text",
+    "sign",
+    "brochure",
+    "portrait",
+    "selfie",
+    "baby",
+    "person",
+    "man ",
+    "woman ",
+    "girl",
+    "boy",
+    "people",
+    "crowd",
+    "wedding",
+    "fashion"
   ]
 }
