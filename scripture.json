@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-23T07:02:00Z",
+ "generated": "2026-12-23T08:12:59Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-23T08:00:00Z",
+   "reference": "Psalm 119:11",
+   "text": "Thy word have I hid in mine heart, that I might not sin against thee.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-23T08:00:00Z",
+   "translation": "KJV",
+   "n": 561
+  },
   {
    "id": "2026-12-23T07:00:00Z",
    "reference": "Proverbs 3:7",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-13T09:00:00Z",
    "translation": "KJV",
    "n": 322
-  },
-  {
-   "id": "2026-12-13T08:00:00Z",
-   "reference": "Psalm 69:30",
-   "text": "I will praise the name of God with a song, and will magnify him with thanksgiving.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-13T08:00:00Z",
-   "translation": "KJV",
-   "n": 321
   }
  ]
 }
