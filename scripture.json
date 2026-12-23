@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-23T14:55:45Z",
+ "generated": "2026-12-23T15:50:52Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-23T15:00:00Z",
+   "reference": "Psalm 150:6",
+   "text": "Let every thing that hath breath praise the LORD. Praise ye the LORD.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-23T15:00:00Z",
+   "translation": "KJV",
+   "n": 568
+  },
   {
    "id": "2026-12-23T14:00:00Z",
    "reference": "1 John 4:18",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-13T16:00:00Z",
    "translation": "KJV",
    "n": 329
-  },
-  {
-   "id": "2026-12-13T15:00:00Z",
-   "reference": "Psalm 27:14",
-   "text": "Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-13T15:00:00Z",
-   "translation": "KJV",
-   "n": 328
   }
  ]
 }
