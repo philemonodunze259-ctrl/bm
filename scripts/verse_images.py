@@ -100,9 +100,18 @@ def _entry(r):
     lic = str(r.get("license") or "").lower()
     if lic not in ("cc0", "pdm", "by"):
         return None
-    return {"id": ident, "thumb": thumb, "url": r.get("url") or "", "title": str(r.get("title") or "")[:120],
+    return {"id": ident, "w": w, "h": h, "thumb": thumb, "url": r.get("url") or "", "title": str(r.get("title") or "")[:120],
             "creator": str(r.get("creator") or "")[:80], "license": lic, "version": str(r.get("license_version") or ""),
             "landing": str(r.get("foreign_landing_url") or "")}
+
+
+def usable(e, cfg):
+    """Scenery, not objects on white backgrounds: skip small or squarish photos and unwanted title words."""
+    w, h = e.get("w") or 0, e.get("h") or 0
+    if w and h and (w < int(cfg.get("min_width", 0)) or w / h < float(cfg.get("min_ratio", 0))):
+        return False
+    title = e.get("title", "").lower()
+    return not any(re.search(r"\b" + re.escape(bad.strip()) + r"\b", title) for bad in cfg.get("reject_title_words", []))
 
 
 def search(query, cfg):
@@ -119,7 +128,7 @@ def search(query, cfg):
         except (ImageError, ValueError) as err:
             last_err = err
             continue
-        found = [e for e in (_entry(r) for r in data.get("results") or []) if e]
+        found = [e for e in (_entry(r) for r in data.get("results") or []) if e and usable(e, cfg)]
         if found:
             return found
     if last_err:
@@ -131,10 +140,10 @@ def get_pool(query, cache, cfg, now):
     got = cache.get(query)
     if got:
         age = (now - datetime.fromisoformat(got["t"].replace("Z", "+00:00"))).days
-        if age < POOL_MAX_AGE_DAYS and got.get("e"):
-            return got["e"]
+        if age < POOL_MAX_AGE_DAYS and got.get("e") and got.get("v") == cfg.get("version", 1):
+            return [e for e in got["e"] if usable(e, cfg)]
     entries = search(query, cfg)
-    cache[query] = {"t": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "e": entries}
+    cache[query] = {"t": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "v": cfg.get("version", 1), "e": entries}
     return entries
 
 
@@ -196,13 +205,15 @@ def attach(items, root, cfg, now, log=print):
         cache = {}
     before = json.dumps(cache, sort_keys=True)
     folder = root / "images"
-    recent = [(i.get("image") or {}).get("src", "") for i in items[:int(cfg.get("avoid_repeat_last", 60))]]
+    recent = [(i.get("image") or {}).get("src", "") for i in items[:int(cfg.get("avoid_repeat_last", 60))]
+              if (i.get("image") or {}).get("v", 1) >= int(cfg.get("version", 1))]
     used = {Path(s).stem for s in recent if s}
     budget = int(cfg.get("backfill_per_run", 30))
     done = failed = 0
     try:
         for item in items:
-            if "image" in item or done >= budget:
+            have = item.get("image")
+            if done >= budget or ("image" in item and (have is None or have.get("v", 1) >= int(cfg.get("version", 1)))):
                 continue
             query = pick_query(item, cfg)
             pool = get_pool(query, cache, cfg, now)
@@ -229,7 +240,8 @@ def attach(items, root, cfg, now, log=print):
             e, name = chosen
             used.add(e["id"])
             item["image"] = {"src": "images/" + name, "credit": e["creator"] or "Unknown", "license": _licence_label(e),
-                             "link": e["landing"] if e["landing"].startswith("https://") else "", "alt": _alt(item, query)}
+                             "link": e["landing"] if e["landing"].startswith("https://") else "", "alt": _alt(item, query),
+                             "v": int(cfg.get("version", 1))}
             done += 1
             log(f"  image for {item.get('reference')}: {query} ({name})")
     finally:
