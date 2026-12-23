@@ -14,6 +14,9 @@ How a photo is chosen for a passage:
   4. A photo not used in the last few dozen posts is picked, downloaded as a small thumbnail
      into images/, and recorded on the post as item["image"].
 
+It runs as its own step in the workflow, after post_verse.py:  python scripts/verse_images.py
+(it reads scripture.json, adds photos, and writes scripture.json back).
+
 Everything here is best effort: if Openverse is slow or down, the posts simply go out
 without a photo and the next hourly run tries again. Nothing here can stop a verse posting.
 """
@@ -254,3 +257,38 @@ def attach(items, root, cfg, now, log=print):
                 if f.is_file() and f.name != ".gitkeep" and f.name not in keep:
                     f.unlink()
     return done, failed
+
+
+def main():
+    """Command line: add photos to the posts in scripture.json. Never fails the workflow for a photo problem."""
+    import sys
+    root = Path(__file__).resolve().parent.parent
+    try:
+        cfg = json.loads((root / "scripture-images.json").read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        print("No scripture-images.json: photos are off.")
+        return 0
+    if not cfg.get("enabled"):
+        print("Photos are switched off in scripture-images.json.")
+        return 0
+    path = root / "scripture.json"
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        items = payload["items"]
+    except (FileNotFoundError, ValueError, KeyError):
+        print("scripture.json is not ready yet; nothing to do.")
+        return 0
+    before = json.dumps(items, sort_keys=True)
+    try:
+        added, failed = attach(items, root, cfg, datetime.now(timezone.utc))
+        print(f"Photos: {added} added, {failed} could not be fetched (will retry).")
+    except Exception as err:                                   # noqa: BLE001
+        print(f"WARN: photos stopped early ({type(err).__name__}: {err}). The next run continues.")
+    if json.dumps(items, sort_keys=True) != before:
+        path.write_text(json.dumps(payload, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    import sys
+    sys.exit(main())
