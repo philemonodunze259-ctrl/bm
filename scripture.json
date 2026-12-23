@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-23T21:41:02Z",
+ "generated": "2026-12-23T22:42:37Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-23T22:00:00Z",
+   "reference": "Isaiah 12:3",
+   "text": "Therefore with joy shall ye draw water out of the wells of salvation.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-23T22:00:00Z",
+   "translation": "KJV",
+   "n": 575
+  },
   {
    "id": "2026-12-23T21:00:00Z",
    "reference": "Psalm 145:2",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-13T23:00:00Z",
    "translation": "KJV",
    "n": 336
-  },
-  {
-   "id": "2026-12-13T22:00:00Z",
-   "reference": "Psalm 39:7",
-   "text": "And now, Lord, what wait I for? my hope is in thee.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-13T22:00:00Z",
-   "translation": "KJV",
-   "n": 335
   }
  ]
 }
