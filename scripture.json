@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-23T12:57:36Z",
+ "generated": "2026-12-23T14:00:38Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-23T14:00:00Z",
+   "reference": "1 John 4:18",
+   "text": "There is no fear in love; but perfect love casteth out fear: because fear hath torment. He that feareth is not made perfect in love.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-23T14:00:00Z",
+   "translation": "KJV",
+   "n": 567
+  },
+  {
+   "id": "2026-12-23T13:00:00Z",
+   "reference": "Lamentations 3:24",
+   "text": "The LORD is my portion, saith my soul; therefore will I hope in him.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-23T13:00:00Z",
+   "translation": "KJV",
+   "n": 566
+  },
   {
    "id": "2026-12-23T12:00:00Z",
    "reference": "Luke 1:46-47",
@@ -2417,26 +2437,6 @@
    "date": "2026-12-13T15:00:00Z",
    "translation": "KJV",
    "n": 328
-  },
-  {
-   "id": "2026-12-13T14:00:00Z",
-   "reference": "Psalm 18:2",
-   "text": "The LORD is my rock, and my fortress, and my deliverer; my God, my strength, in whom I will trust; my buckler, and the horn of my salvation, and my high tower.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-13T14:00:00Z",
-   "translation": "KJV",
-   "n": 327
-  },
-  {
-   "id": "2026-12-13T13:00:00Z",
-   "reference": "Psalm 145:3",
-   "text": "Great is the LORD, and greatly to be praised; and his greatness is unsearchable.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-13T13:00:00Z",
-   "translation": "KJV",
-   "n": 326
   }
  ]
 }
