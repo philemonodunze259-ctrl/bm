@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-23T20:43:27Z",
+ "generated": "2026-12-23T21:41:02Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-23T21:00:00Z",
+   "reference": "Psalm 145:2",
+   "text": "Every day will I bless thee; and I will praise thy name for ever and ever.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-23T21:00:00Z",
+   "translation": "KJV",
+   "n": 574
+  },
   {
    "id": "2026-12-23T20:00:00Z",
    "reference": "Hebrews 11:6",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-13T22:00:00Z",
    "translation": "KJV",
    "n": 335
-  },
-  {
-   "id": "2026-12-13T21:00:00Z",
-   "reference": "Matthew 18:21-22",
-   "text": "Then came Peter to him, and said, Lord, how oft shall my brother sin against me, and I forgive him? till seven times? Jesus saith unto him, I say not unto thee, Until seven times: but, Until seventy times seven.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-13T21:00:00Z",
-   "translation": "KJV",
-   "n": 334
   }
  ]
 }
