@@ -115,3 +115,39 @@ Worker `biblemessage-push` (`push-worker/worker.js`):
 - Variables: `SITE_ORIGIN`, `SITE_PATH` = `/bm`, `NEWS_FEED_URL` = `https://biblemessage.com.ng/feeds/scripture.xml`, `VAPID_PUBLIC_KEY`.
 - Secrets: `VAPID_PRIVATE_JWK`, `VAPID_SUBJECT` = `mailto:odunzephilemon0@gmail.com`. Optional: `PUSH_ADMIN_TOKEN` to protect `/send`.
 - Check `/feed-check` and `/diagnostics` on the Worker's address.
+
+## Likes and comments
+
+Each passage has a heart and a comment button. Anyone can read the counts and comments; liking and commenting need a Google sign-in. Readers can delete their own comments.
+
+This lives in the **account Worker** (`worker/worker.js`), in the same D1 database as the saved chats. The tables (`post_likes`, `post_comments`) are created automatically. Paste the new `worker.js` over the old one and deploy. No new bindings are needed.
+
+Optional variable: `ADMIN_EMAILS` (comma-separated Google emails, e.g. `odunzephilemon0@gmail.com`) lets those accounts delete any comment.
+Limits: 600 characters per comment, one comment every 8 seconds, 100 comments per reader per day.
+
+## Photos on the passages
+
+Each passage card can show a free photo above the verse. The hourly job (`scripts/verse_images.py`) picks it from [Openverse](https://openverse.org), a public search of openly licensed images. No account or key is needed. Only photos licensed CC0, public domain or CC BY are used, and the photographer's name, licence and a link to the original are saved with the post and shown on the photo.
+
+- **How it matches the passage:** words in the verse ("shepherd", "mountain", "light", "sea", ...) choose the search first; otherwise the theme (love, hope, ...), season or reading track does. Edit the `rules`, `themes` and `seasons` lists in `scripture-images.json` to change what is searched.
+- **Where photos live:** a small copy of each chosen photo is saved in `images/` and served from your own site, so readers never wait on Openverse. Photos no post uses any more are deleted automatically. Search results are kept in `image-cache.json`, so the job makes only a handful of requests a day.
+- **Older posts:** up to 30 existing posts get a photo on each hourly run (newest first) until all have one.
+- **Turn it off:** set `"enabled": false` in `scripture-images.json`. Verses always post even if Openverse is down; the photo is simply added on a later run.
+- These are atmospheric photos that fit the passage's imagery or theme. They are not depictions of Bible events.
+
+## Open Room (one chat for everyone)
+
+**Open Room** in the sidebar opens a single group chat that every reader shares, like a WhatsApp group. Anyone can read it; sending needs the Google sign-in. People can type messages or tap the microphone to record a voice note (up to 60 seconds), then tap send. New messages appear within a few seconds. Android's back button closes the room.
+
+It uses the same account Worker and D1 database as the likes and comments, so there is nothing new to create: deploy the updated `worker/worker.js` and the tables (`room_messages`, `room_audio`) are made automatically. Voice notes are stored in D1 (small compressed recordings), so no extra service is needed.
+
+- Limits per reader: 1000 characters per message, one message every 1.2 seconds, 400 messages and 60 voice notes a day.
+- The room keeps the newest 1500 messages; older ones (and their voice notes) are removed automatically.
+- Readers can delete their own messages. Add `ADMIN_EMAILS` (comma-separated Google emails) to the Worker's variables to let moderators delete any message or comment.
+- Voice recording needs the microphone permission and a secure (https) address. It works in current Chrome, Edge, Firefox and Safari.
+
+## Play Verse
+
+Reads the passages aloud, one after another, until paused, and goes back to the first passage after the last. Each card has a play button that starts from that passage. The sidebar has a "Play Verse" item, and a player bar (previous, play/pause, next, speed, close) appears at the bottom while it plays. It uses the device's built-in voices, so there is nothing to set up. The last passage played is remembered.
+
+Ask AI answers and lessons also have a **Listen** button that reads the answer aloud with the same voice and speed. Only one voice plays at a time, and it stops when Ask AI is closed.

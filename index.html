@@ -83,6 +83,10 @@ h1{margin:0 0 .75rem;font-weight:800;font-size:clamp(1.8rem,6vw,2.6rem);line-hei
 .meta time .t{color:var(--soft);font-weight:600}
 .body .ref{display:flex;align-items:center;gap:.4rem}
 .body .ref .src{color:var(--soft);font-weight:600;margin-left:auto;background:#f2f2f2;border-radius:999px;padding:.1rem .7rem;font-size:.85rem}
+.pic{position:relative;margin:0 0 .95rem;border-radius:14px;overflow:hidden;background:#e9e9e9;aspect-ratio:16/9}
+.pic img{display:block;width:100%;height:100%;object-fit:cover}
+.pic figcaption{position:absolute;left:.5rem;bottom:.5rem;max-width:calc(100% - 1rem);padding:.12rem .55rem;border-radius:999px;background:rgba(0,0,0,.62);color:#fff;font-size:.68rem;line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pic figcaption a{color:#fff;text-decoration:underline;text-underline-offset:2px}
 .body blockquote{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(1.2rem,2.6vw,1.4rem);line-height:1.65}
 .body .ref{margin:.7rem 0 0;font-weight:700;font-size:1rem}
 .body .ref span{color:var(--soft);font-weight:600}
@@ -431,7 +435,7 @@ body.room-open{overflow:hidden}
     <p>There is no tracking, and you never need an account to read. Signing in with Google is optional: if you do, your name, email and your Ask AI chats are saved to your account so they are there on every device, and you can delete any chat at any time. Your browser also keeps the latest passages and your place on this page, only on your own device, so the page opens quickly and where you left off.</p>
 
     <h2>Translation</h2>
-    <p>Passages are from the King James Version, which is in the public domain in the United States. The text comes from <a href="https://bible-api.com">bible-api.com</a>.</p>
+    <p>Passages are from the King James Version, which is in the public domain in the United States. The text comes from <a href="https://bible-api.com">bible-api.com</a>. The photos are openly licensed pictures found through <a href="https://openverse.org">Openverse</a>; the photographer is credited on each photo.</p>
 
     <p><a class="btn" href="#">Back to the passages</a></p>
   </div>
@@ -529,6 +533,24 @@ body.room-open{overflow:hidden}
     return b;
   }
 
+  // A free photo that goes with the passage (chosen by the hourly job from Openverse; credit shown on the photo).
+  function photo(item) {
+    const im = item.image;
+    if (!im || typeof im.src !== "string" || !/^images\/[\w.-]+$/.test(im.src)) return null;
+    const fig = el("figure", "pic");
+    const img = el("img");
+    img.src = im.src; img.alt = typeof im.alt === "string" ? im.alt : ""; img.loading = "lazy"; img.decoding = "async";
+    img.addEventListener("error", () => fig.remove());          // a missing file never leaves an empty box
+    fig.append(img);
+    const credit = "Photo: " + (im.credit || "Unknown") + (im.license ? " \u00b7 " + im.license : "");
+    const cap = el("figcaption");
+    if (typeof im.link === "string" && /^https:\/\//.test(im.link)) {
+      const a = el("a", null, credit); a.href = im.link; a.target = "_blank"; a.rel = "noopener noreferrer"; cap.append(a);
+    } else cap.textContent = credit;
+    fig.append(cap);
+    return fig;
+  }
+
   /* ---------- render one page of cards ---------- */
   function card(item, number) {
     const d = new Date(item.date);
@@ -544,6 +566,8 @@ body.room-open{overflow:hidden}
     const q = el("blockquote", null, "\u201C" + item.text + "\u201D");
     const ref = el("p", "ref"); ref.append(document.createTextNode(item.reference + " "), el("span", null, item.translation), el("span", "src", label(item)));
     const tl = el("div", "tools"), left = el("div", "t-left"); left.append(tools(item)); tl.append(left, lessonBtn(item));
+    const pic = photo(item);
+    if (pic) body.append(pic);
     body.append(q, ref, tl);
     row.append(meta, body);
     return row;
