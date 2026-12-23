@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-23T18:52:42Z",
+ "generated": "2026-12-23T19:48:21Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-23T19:00:00Z",
+   "reference": "Proverbs 4:18",
+   "text": "But the path of the just is as the shining light, that shineth more and more unto the perfect day.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-23T19:00:00Z",
+   "translation": "KJV",
+   "n": 572
+  },
   {
    "id": "2026-12-23T18:00:00Z",
    "reference": "Isaiah 7:14",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-13T20:00:00Z",
    "translation": "KJV",
    "n": 333
-  },
-  {
-   "id": "2026-12-13T19:00:00Z",
-   "reference": "Psalm 105:1",
-   "text": "O give thanks unto the LORD; call upon his name: make known his deeds among the people.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-13T19:00:00Z",
-   "translation": "KJV",
-   "n": 332
   }
  ]
 }
