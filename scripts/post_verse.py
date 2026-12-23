@@ -9,6 +9,7 @@ verse for each one, fetches the text from bible-api.com, and writes:
   scripture-history.json  compact log of every verse ever posted (drives no-repeat)
   scripture-state.json    where each reading track will continue from
   verse-cache.json        verse text already fetched, so repeats never hit the API
+  images/, image-cache.json   a free photo for each post (see scripts/verse_images.py)
   chapter-cache.json      the chapters the reading tracks are currently in
   feeds/scripture.xml     RSS feed people can subscribe to
 
@@ -533,6 +534,15 @@ def run(args):
 
     items.sort(key=lambda x: x["date"], reverse=True)
     items = items[:cfg.get("keep_posts", 150)]
+    img_cfg = read_json(ROOT / "scripture-images.json", {})
+    if img_cfg.get("enabled") and not args.dry_run:
+        # A photo for each post. Best effort: any problem here must never stop a verse posting.
+        try:
+            import verse_images
+            n_ok, n_bad = verse_images.attach(items, root, img_cfg, now)
+            print(f"Photos: {n_ok} added, {n_bad} could not be fetched (will retry).")
+        except Exception as err:                                   # noqa: BLE001
+            print(f"WARN: photos skipped ({type(err).__name__}: {err})")
     payload = {"generated": iso_z(now), "translation": label, "count": len(items), "items": items}
     if args.dry_run:
         print(f"Dry run: {posted} would be posted, nothing written.")
