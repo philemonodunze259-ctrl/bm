@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-23T04:54:53Z",
+ "generated": "2026-12-23T05:51:42Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-23T05:00:00Z",
+   "reference": "Philippians 4:13",
+   "text": "I can do all things through Christ which strengtheneth me.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-23T05:00:00Z",
+   "translation": "KJV",
+   "n": 558
+  },
   {
    "id": "2026-12-23T04:00:00Z",
    "reference": "Isaiah 6:3",
@@ -2392,16 +2402,6 @@
    "date": "2026-12-13T06:00:00Z",
    "translation": "KJV",
    "n": 319
-  },
-  {
-   "id": "2026-12-13T05:00:00Z",
-   "reference": "Proverbs 10:12",
-   "text": "Hatred stirreth up strifes: but love covereth all sins.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-13T05:00:00Z",
-   "translation": "KJV",
-   "n": 318
   }
  ]
 }
