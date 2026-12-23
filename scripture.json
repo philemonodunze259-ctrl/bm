@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-23T19:48:21Z",
+ "generated": "2026-12-23T20:43:27Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-23T20:00:00Z",
+   "reference": "Hebrews 11:6",
+   "text": "But without faith it is impossible to please him: for he that cometh to God must believe that he is, and that he is a rewarder of them that diligently seek him.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-23T20:00:00Z",
+   "translation": "KJV",
+   "n": 573
+  },
   {
    "id": "2026-12-23T19:00:00Z",
    "reference": "Proverbs 4:18",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-13T21:00:00Z",
    "translation": "KJV",
    "n": 334
-  },
-  {
-   "id": "2026-12-13T20:00:00Z",
-   "reference": "Psalm 30:5",
-   "text": "For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-13T20:00:00Z",
-   "translation": "KJV",
-   "n": 333
   }
  ]
 }
