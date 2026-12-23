@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-23T09:18:19Z",
+ "generated": "2026-12-23T10:50:39Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-23T10:00:00Z",
+   "reference": "1 Thessalonians 5:18",
+   "text": "In every thing give thanks: for this is the will of God in Christ Jesus concerning you.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-23T10:00:00Z",
+   "translation": "KJV",
+   "n": 563
+  },
   {
    "id": "2026-12-23T09:00:00Z",
    "reference": "Romans 1:17",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-13T11:00:00Z",
    "translation": "KJV",
    "n": 324
-  },
-  {
-   "id": "2026-12-13T10:00:00Z",
-   "reference": "Matthew 6:14",
-   "text": "For if ye forgive men their trespasses, your heavenly Father will also forgive you:",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-13T10:00:00Z",
-   "translation": "KJV",
-   "n": 323
   }
  ]
 }
