@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-24T08:14:08Z",
+ "generated": "2026-12-24T09:53:24Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-24T09:00:00Z",
+   "reference": "Psalm 32:11",
+   "text": "Be glad in the LORD, and rejoice, ye righteous: and shout for joy, all ye that are upright in heart.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-24T09:00:00Z",
+   "translation": "KJV",
+   "n": 586
+  },
   {
    "id": "2026-12-24T08:00:00Z",
    "reference": "Psalm 105:1",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-14T10:00:00Z",
    "translation": "KJV",
    "n": 347
-  },
-  {
-   "id": "2026-12-14T09:00:00Z",
-   "reference": "Psalm 146:5",
-   "text": "Happy is he that hath the God of Jacob for his help, whose hope is in the LORD his God:",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-14T09:00:00Z",
-   "translation": "KJV",
-   "n": 346
   }
  ]
 }
