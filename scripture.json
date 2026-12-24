@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-24T11:48:09Z",
+ "generated": "2026-12-24T12:56:47Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-24T12:00:00Z",
+   "reference": "Micah 5:2",
+   "text": "But thou, Bethlehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-24T12:00:00Z",
+   "translation": "KJV",
+   "n": 589
+  },
   {
    "id": "2026-12-24T11:00:00Z",
    "reference": "Romans 5:5",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-14T13:00:00Z",
    "translation": "KJV",
    "n": 350
-  },
-  {
-   "id": "2026-12-14T12:00:00Z",
-   "reference": "Isaiah 9:6",
-   "text": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-14T12:00:00Z",
-   "translation": "KJV",
-   "n": 349
   }
  ]
 }
