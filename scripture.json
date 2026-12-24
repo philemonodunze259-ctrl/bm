@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-23T23:40:29Z",
+ "generated": "2026-12-24T00:59:35Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-24T00:00:00Z",
+   "reference": "Jeremiah 17:7",
+   "text": "Blessed is the man that trusteth in the LORD, and whose hope the LORD is.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-24T00:00:00Z",
+   "translation": "KJV",
+   "n": 577
+  },
   {
    "id": "2026-12-23T23:00:00Z",
    "reference": "Daniel 9:9",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-14T01:00:00Z",
    "translation": "KJV",
    "n": 338
-  },
-  {
-   "id": "2026-12-14T00:00:00Z",
-   "reference": "Psalm 84:10",
-   "text": "For a day in thy courts is better than a thousand. I had rather be a doorkeeper in the house of my God, than to dwell in the tents of wickedness.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-14T00:00:00Z",
-   "translation": "KJV",
-   "n": 337
   }
  ]
 }
