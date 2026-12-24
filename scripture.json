@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-24T21:39:44Z",
+ "generated": "2026-12-24T22:45:39Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-24T22:00:00Z",
+   "reference": "Lamentations 3:25",
+   "text": "The LORD is good unto them that wait for him, to the soul that seeketh him.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-24T22:00:00Z",
+   "translation": "KJV",
+   "n": 599
+  },
   {
    "id": "2026-12-24T21:00:00Z",
    "reference": "Luke 6:37",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-14T23:00:00Z",
    "translation": "KJV",
    "n": 360
-  },
-  {
-   "id": "2026-12-14T22:00:00Z",
-   "reference": "Psalm 135:3",
-   "text": "Praise the LORD; for the LORD is good: sing praises unto his name; for it is pleasant.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-14T22:00:00Z",
-   "translation": "KJV",
-   "n": 359
   }
  ]
 }
