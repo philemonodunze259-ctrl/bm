@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-24T05:52:45Z",
+ "generated": "2026-12-24T07:03:16Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-24T07:00:00Z",
+   "reference": "John 11:40",
+   "text": "Jesus saith unto her, Said I not unto thee, that, if thou wouldest believe, thou shouldest see the glory of God?",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-24T07:00:00Z",
+   "translation": "KJV",
+   "n": 584
+  },
+  {
+   "id": "2026-12-24T06:00:00Z",
+   "reference": "Psalm 24:7",
+   "text": "Lift up your heads, O ye gates; and be ye lift up, ye everlasting doors; and the King of glory shall come in.",
+   "theme": "advent",
+   "season": "advent",
+   "date": "2026-12-24T06:00:00Z",
+   "translation": "KJV",
+   "n": 583
+  },
   {
    "id": "2026-12-24T05:00:00Z",
    "reference": "Proverbs 19:21",
@@ -2417,26 +2437,6 @@
    "date": "2026-12-14T08:00:00Z",
    "translation": "KJV",
    "n": 345
-  },
-  {
-   "id": "2026-12-14T07:00:00Z",
-   "reference": "Psalm 51:12",
-   "text": "Restore unto me the joy of thy salvation; and uphold me with thy free spirit.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-14T07:00:00Z",
-   "translation": "KJV",
-   "n": 344
-  },
-  {
-   "id": "2026-12-14T06:00:00Z",
-   "reference": "Isaiah 60:1",
-   "text": "Arise, shine; for thy light is come, and the glory of the LORD is risen upon thee.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-14T06:00:00Z",
-   "translation": "KJV",
-   "n": 343
   }
  ]
 }
