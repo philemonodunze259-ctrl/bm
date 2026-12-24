@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-24T07:03:16Z",
+ "generated": "2026-12-24T08:14:08Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-24T08:00:00Z",
+   "reference": "Psalm 105:1",
+   "text": "O give thanks unto the LORD; call upon his name: make known his deeds among the people.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-24T08:00:00Z",
+   "translation": "KJV",
+   "n": 585
+  },
   {
    "id": "2026-12-24T07:00:00Z",
    "reference": "John 11:40",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-14T09:00:00Z",
    "translation": "KJV",
    "n": 346
-  },
-  {
-   "id": "2026-12-14T08:00:00Z",
-   "reference": "Psalm 130:4",
-   "text": "But there is forgiveness with thee, that thou mayest be feared.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-14T08:00:00Z",
-   "translation": "KJV",
-   "n": 345
   }
  ]
 }
