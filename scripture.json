@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-24T18:49:45Z",
+ "generated": "2026-12-24T19:45:35Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-24T19:00:00Z",
+   "reference": "Psalm 116:12",
+   "text": "What shall I render unto the LORD for all his benefits toward me?",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-24T19:00:00Z",
+   "translation": "KJV",
+   "n": 596
+  },
   {
    "id": "2026-12-24T18:00:00Z",
    "reference": "Isaiah 11:1-2",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-14T20:00:00Z",
    "translation": "KJV",
    "n": 357
-  },
-  {
-   "id": "2026-12-14T19:00:00Z",
-   "reference": "Isaiah 1:18",
-   "text": "Come now, and let us reason together, saith the LORD: though your sins be as scarlet, they shall be as white as snow; though they be red like crimson, they shall be as wool.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-14T19:00:00Z",
-   "translation": "KJV",
-   "n": 356
   }
  ]
 }
