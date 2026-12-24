@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-24T10:54:21Z",
+ "generated": "2026-12-24T11:48:09Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-24T11:00:00Z",
+   "reference": "Romans 5:5",
+   "text": "And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-24T11:00:00Z",
+   "translation": "KJV",
+   "n": 588
+  },
   {
    "id": "2026-12-24T10:00:00Z",
    "reference": "Isaiah 44:22",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-14T12:00:00Z",
    "translation": "KJV",
    "n": 349
-  },
-  {
-   "id": "2026-12-14T11:00:00Z",
-   "reference": "Psalm 67:3",
-   "text": "Let the people praise thee, O God; let all the people praise thee.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-14T11:00:00Z",
-   "translation": "KJV",
-   "n": 348
   }
  ]
 }
