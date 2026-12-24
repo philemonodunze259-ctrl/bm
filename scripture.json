@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-24T20:42:40Z",
+ "generated": "2026-12-24T21:39:44Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-24T21:00:00Z",
+   "reference": "Luke 6:37",
+   "text": "Judge not, and ye shall not be judged: condemn not, and ye shall not be condemned: forgive, and ye shall be forgiven:",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-24T21:00:00Z",
+   "translation": "KJV",
+   "n": 598
+  },
   {
    "id": "2026-12-24T20:00:00Z",
    "reference": "Psalm 118:24",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-14T22:00:00Z",
    "translation": "KJV",
    "n": 359
-  },
-  {
-   "id": "2026-12-14T21:00:00Z",
-   "reference": "Jeremiah 31:3",
-   "text": "The LORD hath appeared of old unto me, saying, Yea, I have loved thee with an everlasting love: therefore with lovingkindness have I drawn thee.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-14T21:00:00Z",
-   "translation": "KJV",
-   "n": 358
   }
  ]
 }
