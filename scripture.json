@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-24T22:45:39Z",
+ "generated": "2026-12-24T23:40:01Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-24T23:00:00Z",
+   "reference": "John 14:21",
+   "text": "He that hath my commandments, and keepeth them, he it is that loveth me: and he that loveth me shall be loved of my Father, and I will love him, and will manifest myself to him.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-24T23:00:00Z",
+   "translation": "KJV",
+   "n": 600
+  },
   {
    "id": "2026-12-24T22:00:00Z",
    "reference": "Lamentations 3:25",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-15T00:00:00Z",
    "translation": "KJV",
    "n": 361
-  },
-  {
-   "id": "2026-12-14T23:00:00Z",
-   "reference": "Psalm 138:3",
-   "text": "In the day when I cried thou answeredst me, and strengthenedst me with strength in my soul.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-14T23:00:00Z",
-   "translation": "KJV",
-   "n": 360
   }
  ]
 }
