@@ -102,9 +102,9 @@ html{scroll-behavior:smooth}
 
 /* per-card lesson button (magnifier) */
 .tools{display:flex;align-items:center;justify-content:space-between;gap:.75rem}
-.tools .lesson-btn{width:2.75rem;height:2.75rem;min-height:0;padding:0;border-radius:50%;background:#fff;color:#333;border:1px solid #cfcfcf}
+.tools .lesson-btn{display:inline-flex;align-items:center;justify-content:center;width:2.6rem;height:2.6rem;min-height:0;padding:0;border-radius:50%;background:#fff;color:#000;border:1px solid #cfcfcf}
 .tools .lesson-btn:hover{background:#f2f2f2}
-.lesson-btn svg{width:1.45rem;height:1.45rem;display:block}
+.lesson-btn svg{width:1.2rem;height:1.2rem;display:block}
 .lesson-tag{align-self:flex-start;font-size:.8rem;font-weight:700;color:var(--soft);padding:0 .4rem;margin-top:.25rem}
 
 /* Ask AI: floating magnifier button + chat panel */
@@ -365,6 +365,58 @@ body.player-on main,body.player-on #feed{scroll-padding-bottom:6rem}
 body.room-open{overflow:hidden}
 @media print{.room{display:none}}
 
+/* ---------- Search ---------- */
+.search-pill{display:flex;align-items:center;gap:.7rem;width:100%;max-width:46rem;margin:.75rem auto 0;min-height:2.9rem;padding:.4rem 1.1rem;border-radius:999px;background:#fff;color:#666;border:1px solid #cfcfcf;font-size:1rem;font-weight:600;text-align:left}
+.search-pill:hover{background:#f5f5f5}
+.search-pill svg{width:1.25rem;height:1.25rem;flex:none;color:#000}
+.search-pill span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.search-pill + .feed{margin-top:.75rem}
+.srch{position:fixed;inset:0;z-index:56;display:flex;flex-direction:column;background:#fff;color:#000}
+.srch[hidden]{display:none}
+@media (min-width:901px){.srch{left:calc(var(--side-w) + env(safe-area-inset-left))}}
+.sr-head{display:flex;align-items:center;gap:.5rem;padding:calc(.55rem + env(safe-area-inset-top)) .8rem .55rem calc(.6rem + env(safe-area-inset-left));border-bottom:1px solid #e3e3e3}
+.sr-back{display:inline-flex;align-items:center;justify-content:center;flex:none;width:2.6rem;height:2.6rem;min-height:0;padding:0;border-radius:50%;background:transparent;color:#000;border:0}
+.sr-back:hover{background:#f0f0f0}
+.sr-back svg{width:1.4rem;height:1.4rem}
+.sr-field{flex:1;min-width:0;display:flex;align-items:center;gap:.5rem;height:2.9rem;padding:0 .4rem 0 .9rem;border-radius:999px;background:#f1f1f1;border:1px solid transparent}
+.sr-field:focus-within{background:#fff;border-color:#000}
+.sr-lens{display:grid;place-items:center;flex:none;color:#555}
+.sr-lens svg{width:1.2rem;height:1.2rem}
+.sr-input{flex:1;min-width:0;height:100%;border:0;background:transparent;font:inherit;font-size:16px;color:#000;outline:none;-webkit-appearance:none;appearance:none}
+.sr-input::-webkit-search-cancel-button{display:none}
+.sr-clear{display:inline-flex;align-items:center;justify-content:center;flex:none;width:2.2rem;height:2.2rem;min-height:0;padding:0;border-radius:50%;background:transparent;color:#555;border:0}
+.sr-clear[hidden]{display:none}
+.sr-clear svg{width:1.1rem;height:1.1rem}
+.sr-chips{flex:none;display:flex;gap:.45rem;overflow-x:auto;padding:.6rem .8rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.sr-chips::-webkit-scrollbar{display:none}
+.sr-chip{flex:none;min-height:0;padding:.35rem .85rem;border-radius:999px;background:#fff;color:#000;border:1px solid #cfcfcf;font-size:.88rem;font-weight:700;white-space:nowrap}
+.sr-chip:hover{background:#f2f2f2;color:#000}
+.sr-chip[aria-pressed="true"],.sr-chip[aria-pressed="true"]:hover{background:#000;color:#fff;border-color:#000}
+.sr-info{flex:none;margin:0;padding:0 1rem .3rem;color:#666;font-size:.85rem;font-weight:700;min-height:1.1rem}
+.sr-results{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:.2rem .8rem calc(1.2rem + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:.6rem;width:100%;max-width:46rem;margin:0 auto}
+.sr-item{display:block;flex:none;width:100%;text-align:left;min-height:0;padding:.8rem 1rem;border-radius:16px;background:#fff;color:#000;border:1px solid #d9d9d9;font-weight:400}
+.sr-item:hover,.sr-item:focus-visible{background:#f6f6f6;border-color:#000}
+.sr-top{display:flex;align-items:baseline;gap:.5rem;margin-bottom:.25rem}
+.sr-top strong{font-size:1rem}
+.sr-tr{color:#666;font-size:.85rem}
+.sr-no{margin-left:auto;color:#666;font-size:.8rem;font-weight:700}
+.sr-text{margin:0;line-height:1.5;font-size:1rem;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.sr-text mark{background:#ffe27a;color:#000;border-radius:3px;padding:0 .08em}
+.sr-foot{display:flex;align-items:center;gap:.6rem;margin-top:.45rem;color:#666;font-size:.78rem}
+.sr-tag{padding:.1rem .6rem;border-radius:999px;background:#efefef;color:#444;font-weight:700}
+.sr-empty{display:flex;flex-direction:column;gap:.3rem;align-items:center;text-align:center;padding:2rem 1rem 1rem;color:#555}
+.sr-empty strong{color:#000;font-size:1.15rem}
+.sr-sec{padding:.6rem 0 0}
+.sr-sec h3{margin:0 0 .45rem;font-size:.85rem;color:#666;text-transform:uppercase;letter-spacing:.06em}
+.sr-try{display:flex;flex-wrap:wrap;gap:.45rem}
+.sr-sugg:hover{background:#e9e9e9;color:#000}
+.sr-sugg{flex:none;min-height:0;padding:.45rem .95rem;border-radius:999px;background:#f4f4f4;color:#000;border:1px solid #dcdcdc;font-size:.95rem;font-weight:600}
+.sr-forget,.sr-more{align-self:center;min-height:0;padding:.35rem 1rem;font-size:.85rem;background:transparent;color:#666;border:0;text-decoration:underline}
+.sr-ai:hover{background:#222;color:#fff}
+.sr-ai{flex:none;align-self:stretch;min-height:2.9rem;margin-top:.3rem;padding:.6rem 1rem;border-radius:999px;background:#000;color:#fff;border:0;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body.search-open{overflow:hidden}
+@media print{.srch,.search-pill{display:none}}
+
 [hidden]{display:none!important}
 </style>
 </head>
@@ -379,6 +431,7 @@ body.room-open{overflow:hidden}
   </nav>
   <div class="side-title">Tools</div>
   <button type="button" class="side-link" id="side-play" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg><span class="side-text"><span class="side-label">Play Verse</span><small>Reads passages until paused</small></span></button>
+  <button type="button" class="side-link" id="side-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg><span class="side-text"><span class="side-label">Search</span><small>Words, feelings, verses</small></span></button>
   <button type="button" class="side-link" id="side-ask"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Ask AI</span></button>
   <button type="button" class="side-link" id="side-room"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span class="side-text"><span class="side-label">Open Room</span><small>Chat with everyone</small></span></button>
   <button type="button" class="side-link" id="side-notify" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg><span class="side-text"><span class="side-label">Notifications</span><small id="side-notify-state">Checking…</small></span></button>
@@ -398,6 +451,7 @@ body.room-open{overflow:hidden}
 <main>
   <div id="news-view">
   <p id="status" class="sr-only" role="status" aria-live="polite">Loading verses.</p>
+  <button type="button" class="search-pill" id="search-pill" aria-label="Search the passages"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg><span>Search a word, feeling or verse</span></button>
   <div id="feed" class="feed" aria-live="polite"><p class="empty">Loading verses…</p></div>
   <div id="next-hint" aria-live="polite" hidden></div>
   </div>
@@ -460,6 +514,7 @@ body.room-open{overflow:hidden}
   </div>
 </div>
 
+<section class="srch" id="search" role="dialog" aria-modal="true" aria-label="Search" hidden></section>
 <section class="room" id="room" role="dialog" aria-modal="true" aria-label="Open Room" hidden></section>
 <script>
 (() => {
@@ -510,13 +565,13 @@ body.room-open{overflow:hidden}
     }
     if (!navigator.share) toast("Copied to clipboard");
   }
-  const MAGNIFIER = '<svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="currentColor"><circle cx="41" cy="41" r="29" stroke-width="9"/><path d="M30.1 25.7A19 19 0 0 0 27.6 54.3" stroke-width="5" stroke-linecap="round"/><path d="M69 69L83 83" stroke-width="12"/><circle cx="83" cy="83" r="6" fill="currentColor" stroke="none"/></svg>';
+  const SPARKLE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg>';
   function lessonBtn(item) {
     const b = el("button", "lesson-btn");
     b.type = "button";
-    b.title = "Explain this passage";
+    b.title = "Ask AI to explain this passage";
     b.setAttribute("aria-label", "Explain and summarize the lesson of " + item.reference);
-    b.innerHTML = MAGNIFIER;                                     // fixed, trusted icon
+    b.innerHTML = SPARKLE;                                     // fixed, trusted icon
     b.addEventListener("click", () => document.dispatchEvent(new CustomEvent("bm:lesson", { detail: item })));
     return b;
   }
@@ -575,7 +630,7 @@ body.room-open{overflow:hidden}
     clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("show"), 3800);
   }
   window.bmToast = toast;
-  window.bmFeed = { items: () => data.items, reveal: id => openPost(id, true) };   // used by Play Verse
+  window.bmFeed = { items: () => data.items, reveal: id => openPost(id, true), open: id => openPost(id, false) };   // used by Play Verse
   const postHash = () => { const m = /^#post=(.+)$/.exec(location.hash); try { return m ? decodeURIComponent(m[1]) : ""; } catch (e) { return ""; } };
   const findCard = id => [...feed.querySelectorAll(".story")].find(n => n.dataset.id === id);
   function openPost(id, quiet) {
@@ -779,7 +834,7 @@ body.room-open{overflow:hidden}
   document.addEventListener("keydown", e => { if (e.key === "Escape" && sidebar.classList.contains("open")) { setOpen(false); toggle.focus(); } });
   small.addEventListener("change", () => setOpen(false));
   // On a phone, choosing something closes the drawer (but not the Google button or the account row's own dialog).
-  sidebar.addEventListener("click", e => { if (small.matches && e.target.closest("a.side-link, #side-ask, #side-play, #side-room")) setOpen(false); });
+  sidebar.addEventListener("click", e => { if (small.matches && e.target.closest("a.side-link, #side-ask, #side-play, #side-room, #side-search")) setOpen(false); });
 
   // Highlight the page the reader is on.
   const links = [...sidebar.querySelectorAll("a.side-link[data-route]")];
@@ -1693,6 +1748,313 @@ body.room-open{overflow:hidden}
   }
 })();
 
+/* ---------- Search: references (John 3:16), numbers (No. 120), words, feelings and typos ----------
+   Runs entirely in the browser over the passages on the page. Nothing is sent anywhere. */
+(() => {
+  "use strict";
+  const box = document.getElementById("search"), feedApi = () => window.bmFeed;
+  if (!box) return;
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const svg = d => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>';
+  const I = { back: svg('<path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/>'), clear: svg('<path d="M18 6L6 18"/><path d="M6 6l12 12"/>'), find: svg('<circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/>') };
+  const RECENT_KEY = "biblemessage-search-v1";
+  const cap = s => s ? s.charAt(0).toUpperCase() + s.slice(1) : "";
+
+  /* ----- books of the Bible: full name first, then the short forms people type ----- */
+  const BOOKS = ("genesis:gen,ge,gn|exodus:exo,ex,exod|leviticus:lev,le,lv|numbers:num,nu,nm,nb|deuteronomy:deut,dt,de|joshua:josh,jos,jsh|judges:judg,jdg,jg|ruth:rut,rth|" +
+    "1 samuel:1sam,1sa,1sm,1s|2 samuel:2sam,2sa,2sm,2s|1 kings:1ki,1kgs,1k|2 kings:2ki,2kgs,2k|1 chronicles:1chr,1ch|2 chronicles:2chr,2ch|ezra:ezr|nehemiah:neh|esther:est,esth|job:jb|" +
+    "psalms:psalm,ps,psa,pslm,pss|proverbs:prov,pro,prv|ecclesiastes:eccl,ecc,eccles|song of solomon:song,sos,song of songs,songs,canticles|isaiah:isa|jeremiah:jer|lamentations:lam|ezekiel:ezek,eze,ezk|daniel:dan,dn|" +
+    "hosea:hos|joel:joe|amos:amo|obadiah:obad,oba|jonah:jon,jnh|micah:mic|nahum:nah|habakkuk:hab|zephaniah:zeph,zep|haggai:hag|zechariah:zech,zec|malachi:mal|" +
+    "matthew:matt,mat,mt|mark:mrk,mk,mar|luke:luk,lk|john:jhn,jn|acts:act|romans:rom,rm|1 corinthians:1cor,1co|2 corinthians:2cor,2co|galatians:gal|ephesians:eph,ephes|philippians:phil,php|colossians:col|" +
+    "1 thessalonians:1thess,1th,1thes|2 thessalonians:2thess,2th,2thes|1 timothy:1tim,1ti|2 timothy:2tim,2ti|titus:tit|philemon:philem,phm|hebrews:heb|james:jas,jam|1 peter:1pet,1pe,1pt|2 peter:2pet,2pe,2pt|" +
+    "1 john:1jn,1jhn,1jo|2 john:2jn,2jhn,2jo|3 john:3jn,3jhn,3jo|jude:jud|revelation:rev,revelations,apocalypse").split("|");
+  const BOOK_OF = new Map();
+  BOOKS.forEach(row => { const [name, rest] = row.split(":"); BOOK_OF.set(name, name); rest.split(",").forEach(a => BOOK_OF.set(a, name)); });
+  const squash = s => s.replace(/\s+/g, " ").trim();
+  const ORD = [[/^(first|1st|i)\s+/, "1 "], [/^(second|2nd|ii)\s+/, "2 "], [/^(third|3rd|iii)\s+/, "3 "]];
+  function bookKey(raw) {                                  // "1 cor", "1cor", "first corinthians" -> "1 corinthians"
+    let s = squash(raw.toLowerCase());
+    ORD.forEach(([re, to]) => { s = s.replace(re, to); });
+    s = s.replace(/^(\d)\s*(?=[a-z])/, "$1 ");
+    if (BOOK_OF.has(s)) return BOOK_OF.get(s);
+    const nospace = s.replace(/^(\d) /, "$1");
+    return BOOK_OF.get(nospace) || "";
+  }
+  function parseRef(q) {                                   // "john 3:16", "ps 23", "1 cor 13:4-7", "jn3.16"
+    const s = squash(q.toLowerCase().replace(/[\u2013\u2014]/g, "-"));
+    const m = /^((?:[123]\s*|first\s+|second\s+|third\s+|i{1,3}\s+)?[a-z]+(?:\s+(?:of\s+)?[a-z]+){0,2}?)\s*(?:(\d{1,3})(?:\s*[:.\s]\s*(\d{1,3})(?:\s*-\s*(\d{1,3}))?)?)?$/.exec(s);
+    if (!m) return null;
+    const book = bookKey(m[1]);
+    if (!book) return null;
+    const chapter = m[2] ? +m[2] : 0;
+    if (!chapter && m[1].replace(/^[123]\s*/, "").length < 3) return null;     // "is", "am", "ex" on their own are just words
+    return { book, chapter, v1: m[3] ? +m[3] : 0, v2: m[4] ? +m[4] : (m[3] ? +m[3] : 0) };
+  }
+  function itemRef(ref) {                                  // "1 Corinthians 13:4-7" -> {book, chapter, v1, v2}
+    const m = /^(.*?)\s+(\d+)(?::(\d+)(?:\s*[-\u2013]\s*(\d+))?)?\s*$/.exec(String(ref || ""));
+    if (!m) return { book: bookKey(String(ref || "")) || String(ref || "").toLowerCase(), chapter: 0, v1: 0, v2: 0 };
+    return { book: bookKey(m[1]) || m[1].toLowerCase(), chapter: +m[2], v1: m[3] ? +m[3] : 0, v2: m[4] ? +m[4] : (m[3] ? +m[3] : 0) };
+  }
+
+  /* ----- words: simple stems (love, loved, loving, loveth -> lov), stop words, close relatives ----- */
+  const STOP = new Set("a an the and or of to in on at is are was were be been it its i me my we our you your he him his she her they them their this that these those with for from by as but not no so if then than do does did have has had will shall would should can could may might am what which who whom how when where why unto upon into about all any some there here let feel feeling feels felt need needs want wants help helps give show find get know tell please verse verses passage passages bible scripture scriptures word words about something anything".split(" "));
+  const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[\u2018\u2019]/g, "'");
+  function stem(w) {
+    w = w.replace(/'s$/, "").replace(/'/g, "");
+    if (w.length > 4) for (const suf of ["eth", "est", "ing", "ed", "es", "s", "ly", "er"]) if (w.endsWith(suf) && w.length - suf.length >= 3) { w = w.slice(0, -suf.length); break; }
+    if (w.length > 3 && w.endsWith("e")) w = w.slice(0, -1);
+    if (w.length > 3 && w[w.length - 1] === w[w.length - 2] && !/[sl]/.test(w[w.length - 1])) w = w.slice(0, -1);
+    return w;
+  }
+  const words = s => norm(s).match(/[a-z][a-z']*/g) || [];
+  // Everyday words and feelings people search for, with the words the verses use for them. Each line is one family.
+  const FAMILIES = [
+    "afraid fear fearful scared terror dismayed courage brave bold fearless",
+    "anxious anxiety worry worried care careful troubled stress overwhelmed cast peace",
+    "sad sadness sorrow grief grieve mourn weep tears cry crying depressed depression broken brokenhearted comfort",
+    "lonely alone loneliness forsake forsaken abandoned companion present near with",
+    "weak weary tired strength strong faint renew rest burden burdens exhausted",
+    "forgive forgiveness forgiven pardon guilt guilty sin sins iniquity transgression mercy cleanse",
+    "heal healing healed sick sickness illness disease health whole hurt pain",
+    "angry anger wrath rage patient patience temper calm gentle",
+    "joy joyful happy happiness rejoice glad gladness delight celebrate",
+    "hope hopeful future expectation wait waiting endure perseverance",
+    "faith believe belief trust doubt confidence",
+    "peace peaceful calm quiet still rest stillness",
+    "guidance guide direction decide decision path way counsel lead leader wisdom wise understanding",
+    "love loving beloved charity compassion kindness kind",
+    "thanks thankful thank gratitude grateful thanksgiving praise",
+    "pray prayer praying supplication ask call intercession",
+    "protect protection safe safety refuge fortress shield shelter deliver deliverance rescue keep",
+    "save saved salvation saviour redeem redeemed redemption rescue eternal everlasting",
+    "provide provision supply need needs money financial poverty rich riches bread enough",
+    "marriage husband wife spouse family children child parent parents home house",
+    "temptation tempted tempt resist flee escape evil",
+    "purpose plan plans calling called destiny thoughts established",
+    "enemy enemies adversary foe foes persecution persecute",
+    "success prosper prosperity prosperous blessed blessing blessings favour favor",
+    "humble humility pride proud lowly meek",
+    "give giving generous generosity gift gifts cheerful offering",
+    "truth true honest honesty lie lies liar",
+    "light darkness dark shine lamp",
+    "death die dying dead grave resurrection rise risen life live living",
+    "heaven heavens paradise kingdom glory",
+    "worship praise sing song psalm adore honour honor",
+    "obey obedience command commandments law keep",
+    "friend friends friendship brother brethren neighbour neighbor",
+    "young youth old age elderly",
+    "work labour labor job diligent diligence hard",
+    "spirit holy ghost comforter helper"
+  ];
+  const SYN = new Map();
+  FAMILIES.forEach(line => { const ws = line.split(" "); ws.forEach(w => { const k = stem(w), set = SYN.get(k) || new Set(); ws.forEach(o => { if (stem(o) !== k) set.add(stem(o)); }); SYN.set(k, set); }); });
+  const FAMILY_WORDS = new Set(FAMILIES.join(" ").split(" "));
+  const YOU = new Set(["you", "your", "yours", "thee", "thou", "thy", "thine", "ye"]);
+  function lev(a, b, max) {                                // edit distance, bails out above max
+    if (Math.abs(a.length - b.length) > max) return max + 1;
+    let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+    for (let i = 1; i <= a.length; i++) {
+      const cur = [i]; let low = i;
+      for (let j = 1; j <= b.length; j++) { const v = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); cur.push(v); if (v < low) low = v; }
+      if (low > max) return max + 1;
+      prev = cur;
+    }
+    return prev[b.length];
+  }
+
+  /* ----- index of the passages (rebuilt only when the list changes) ----- */
+  let index = [], vocab = new Set(), sig = "";
+  function build() {
+    const items = (feedApi() && feedApi().items()) || [];
+    const s = items.map(x => x.id).join(",");
+    if (s === sig) return;
+    sig = s; vocab = new Set();
+    index = items.map(item => {
+      const toks = words(item.text), stems = toks.map(stem);
+      stems.forEach(w => vocab.add(w));
+      const themeWords = words((item.theme || "") + " " + (item.season || "") + " " + (item.label || "")).map(stem);
+      return { item, norm: norm(item.text), stems, set: new Set(stems), themeSet: new Set(themeWords), ref: itemRef(item.reference), refText: norm(item.reference), date: new Date(item.date).getTime() || 0, num: item.n };
+    });
+  }
+
+  /* ----- the search itself ----- */
+  function prepare(q) {
+    const raw = q.trim(), phraseMatch = /^["\u201C](.+)["\u201D]$/.exec(raw);
+    const phrase = phraseMatch ? norm(phraseMatch[1]).replace(/[^a-z0-9' ]+/g, " ").replace(/\s+/g, " ").trim() : "";
+    let toks = words(phrase || raw).filter((w, i, a) => a.indexOf(w) === i);
+    const keep = toks.filter(w => !STOP.has(w));
+    toks = keep.length ? keep : toks;
+    const terms = toks.map(w => {
+      const st = stem(w), syn = new Set(), fuzzy = new Set(), related = SYN.get(st);
+      if (related) related.forEach(x => syn.add(x));
+      if (YOU.has(w)) YOU.forEach(x => syn.add(stem(x)));
+      if (!vocab.has(st) && !related && w.length >= 5) {                // a likely typo: find the closest real words
+        const max = w.length >= 6 ? 2 : 1;
+        for (const v of vocab) if (v !== st && lev(st, v, max) <= max) fuzzy.add(v);
+        for (const fw of FAMILY_WORDS) if (fw !== w && lev(w, fw, max) <= max) { const k = stem(fw); fuzzy.add(k); (SYN.get(k) || []).forEach(x => syn.add(x)); }
+      }
+      return { w, st, syn, fuzzy };
+    });
+    const num = /^(?:no\.?|number|#)\s*(\d{1,5})$/.exec(norm(raw).trim()) || /^(\d{1,5})$/.exec(raw.trim());
+    const ref = parseRef(raw), one = /^[a-z]{3,}$/.exec(norm(raw).trim());
+    const prefixBooks = one && !bookKey(one[0]) ? new Set([...new Set(BOOK_OF.values())].filter(b => b.replace(/^\d /, "").startsWith(one[0]))) : new Set();
+    return { raw, phrase, terms: num || (ref && ref.chapter) ? [] : terms, ref, num: num ? +num[1] : 0, plainNum: /^\d{1,5}$/.test(raw.trim()), prefixBooks };
+  }
+  function score(entry, p, relaxed) {
+    let total = 0, hits = 0; const mark = new Set();
+    if (p.ref) {
+      const r = entry.ref;
+      if (r.book === p.ref.book) {
+        if (!p.ref.chapter) total += 500;
+        else if (r.chapter === p.ref.chapter) {
+          if (!p.ref.v1) total += 800;
+          else if (r.v1 && p.ref.v1 <= r.v2 && p.ref.v2 >= r.v1) total += 1000 + (r.v1 === p.ref.v1 ? 50 : 0);
+        }
+      }
+    }
+    if (p.prefixBooks.size && p.prefixBooks.has(entry.ref.book)) total += 300;
+    if (p.num && entry.num === p.num) total += p.plainNum ? 900 : 1500;
+    if (p.terms.length) {
+      p.terms.forEach(t => {
+        let best = 0;
+        if (entry.set.has(t.st)) { best = 10; mark.add(t.st); }
+        else if (t.st.length >= 3 && entry.stems.some(s => s.startsWith(t.st))) { best = 7; entry.stems.forEach(s => { if (s.startsWith(t.st)) mark.add(s); }); }
+        if (!best && entry.themeSet.has(t.st)) best = 6;
+        if (!best) for (const f of t.fuzzy) if (entry.set.has(f)) { best = 5; mark.add(f); break; }
+        if (!best) for (const s of t.syn) if (entry.set.has(s)) { best = 4; mark.add(s); break; }
+        if (best) { hits++; total += best; }
+        if (best >= 7 && entry.themeSet.has(t.st)) total += 3;
+      });
+      const cover = hits / p.terms.length;
+      if (!p.ref && !total && cover < (relaxed ? 0 : p.terms.length > 2 ? 0.5 : 1)) return null;
+      if (!p.ref && total && !hits && !p.prefixBooks.size && !p.num) return null;
+      total += cover * 60;
+      const flat = norm(p.phrase || p.terms.map(t => t.w).join(" "));
+      if ((p.phrase || p.terms.length > 1) && flat && entry.norm.replace(/[^a-z0-9' ]+/g, " ").replace(/\s+/g, " ").includes(flat)) total += 80;
+      if (p.phrase && !entry.norm.replace(/[^a-z0-9' ]+/g, " ").replace(/\s+/g, " ").includes(p.phrase)) return null;
+      if (!total) return null;
+    } else if (!total) return null;
+    return { entry, total, mark };
+  }
+  function run(q, theme) {
+    build();
+    const p = prepare(q);
+    let list = [];
+    if (!p.terms.length && !p.ref && !p.num) list = index.map(entry => ({ entry, total: 0, mark: new Set() }));
+    else {
+      list = index.map(e => score(e, p, false)).filter(Boolean);
+      if (!list.length && p.terms.length > 1) list = index.map(e => score(e, p, true)).filter(Boolean);   // nothing had every word: show the closest
+    }
+    if (theme) list = list.filter(r => r.entry.item.theme === theme);
+    list.sort((a, b) => b.total - a.total || b.entry.date - a.entry.date);
+    return { list, p };
+  }
+
+  /* ----- the screen ----- */
+  const head = el("div", "sr-head");
+  const back = el("button", "sr-back"); back.type = "button"; back.innerHTML = I.back; back.setAttribute("aria-label", "Close search");
+  const field = el("label", "sr-field"); const lens = el("span", "sr-lens"); lens.innerHTML = I.find;
+  const input = document.createElement("input"); input.type = "search"; input.className = "sr-input"; input.placeholder = "Search words, feelings, verses";
+  input.setAttribute("aria-label", "Search the passages"); input.setAttribute("enterkeyhint", "search"); input.autocomplete = "off"; input.autocapitalize = "off"; input.spellcheck = false; input.maxLength = 120;
+  const clear = el("button", "sr-clear"); clear.type = "button"; clear.innerHTML = I.clear; clear.setAttribute("aria-label", "Clear search"); clear.hidden = true;
+  field.append(lens, input, clear); head.append(back, field);
+  const chips = el("div", "sr-chips"); chips.setAttribute("role", "group"); chips.setAttribute("aria-label", "Filter by theme");
+  const info = el("p", "sr-info"); info.setAttribute("role", "status"); info.setAttribute("aria-live", "polite");
+  const results = el("div", "sr-results");
+  box.append(head, chips, info, results);
+
+  let isOpen = false, theme = "", shown = 40, timer = 0, lastFocus = null, pushed = false, lastQuery = "";
+  const recent = () => { try { return (JSON.parse(localStorage.getItem(RECENT_KEY)) || []).filter(x => typeof x === "string").slice(0, 6); } catch (e) { return []; } };
+  const remember = q => { q = q.trim(); if (q.length < 2) return; try { localStorage.setItem(RECENT_KEY, JSON.stringify([q, ...recent().filter(x => x.toLowerCase() !== q.toLowerCase())].slice(0, 6))); } catch (e) {} };
+  const forget = () => { try { localStorage.removeItem(RECENT_KEY); } catch (e) {} };
+
+  function drawChips() {
+    build(); chips.replaceChildren();
+    const counts = new Map(); index.forEach(e => { const t = e.item.theme; if (t) counts.set(t, (counts.get(t) || 0) + 1); });
+    const mk = (key, text) => { const b = el("button", "sr-chip", text); b.type = "button"; b.setAttribute("aria-pressed", String(theme === key)); b.addEventListener("click", () => { theme = theme === key ? "" : key; shown = 40; drawChips(); draw(); }); chips.append(b); };
+    mk("", "All"); [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).forEach(([t, n]) => mk(t, cap(t) + " " + n));
+  }
+  function snippet(text, mark) {
+    const p = el("p", "sr-text");
+    const re = /[A-Za-z\u00C0-\u024F][A-Za-z\u00C0-\u024F']*|[^A-Za-z\u00C0-\u024F]+/g; let m;
+    while ((m = re.exec(text))) {
+      const tok = m[0];
+      if (/^[A-Za-z\u00C0-\u024F]/.test(tok) && mark.has(stem(norm(tok)))) p.append(el("mark", null, tok)); else p.append(document.createTextNode(tok));
+    }
+    return p;
+  }
+  function pick(id) {
+    remember(input.value); const api = feedApi();
+    close(false);
+    setTimeout(() => { if (api && api.open) api.open(id); }, 80);
+  }
+  function setQuery(q) { input.value = q; clear.hidden = !q; input.focus(); draw(); }
+  function emptyState() {
+    results.replaceChildren(); info.textContent = "";
+    const box1 = el("div", "sr-empty");
+    box1.append(el("strong", null, "Search the passages"), el("span", null, "Type a word, a feeling, a verse like John 3:16, or a number like No. 120. Tap a theme above to browse."));
+    const sec = (title, arr, cls) => { if (!arr.length) return; const w = el("div", "sr-sec"); w.append(el("h3", null, title)); const row = el("div", "sr-try"); arr.forEach(t => { const b = el("button", cls || "sr-sugg", t); b.type = "button"; b.addEventListener("click", () => setQuery(t)); row.append(b); }); w.append(row); results.append(w); };
+    results.append(box1);
+    const rec = recent();
+    if (rec.length) { sec("Recent", rec); const c = el("button", "sr-forget", "Clear recent searches"); c.type = "button"; c.addEventListener("click", () => { forget(); emptyState(); }); results.append(c); }
+    sec("Try", ["John 3:16", "I feel afraid", "be still", "forgiveness", "Psalm 23", "strength when I am weak"]);
+  }
+  function draw() {
+    const q = input.value; clear.hidden = !q;
+    if (!q.trim() && !theme) { emptyState(); return; }
+    const { list, p } = run(q, theme);
+    lastQuery = q.trim(); results.replaceChildren();
+    info.textContent = list.length ? list.length + (list.length === 1 ? " passage" : " passages") + (theme ? " in " + cap(theme) : "") : "";
+    if (!list.length) {
+      const e = el("div", "sr-empty"); e.append(el("strong", null, "No passage found"), el("span", null, theme ? "Nothing in " + cap(theme) + " matches. Try All themes or other words." : "Try a different word, or ask the AI. It can look through the whole Bible."));
+      results.append(e);
+      if (q.trim()) { const a = el("button", "sr-ai", "Ask AI about \u201C" + q.trim().slice(0, 60) + "\u201D"); a.type = "button"; a.addEventListener("click", () => { remember(q); close(false); document.dispatchEvent(new CustomEvent("bm:ask", { detail: q.trim() })); }); results.append(a); }
+      return;
+    }
+    list.slice(0, shown).forEach(({ entry, mark }) => {
+      const it = entry.item, b = el("button", "sr-item"); b.type = "button"; b.dataset.id = it.id;
+      const top = el("div", "sr-top"); top.append(el("strong", null, it.reference), el("span", "sr-tr", it.translation || ""), el("span", "sr-no", it.n != null ? "No. " + it.n : ""));
+      const foot = el("div", "sr-foot"); foot.append(el("span", "sr-tag", cap(it.theme || "")), el("span", null, new Date(it.date).toLocaleDateString([], { year: "numeric", month: "short", day: "numeric" })));
+      b.append(top, snippet(it.text, mark), foot);
+      b.addEventListener("click", () => pick(it.id));
+      results.append(b);
+    });
+    if (list.length > shown) { const more = el("button", "ghost sr-more", "Show more (" + (list.length - shown) + ")"); more.type = "button"; more.addEventListener("click", () => { shown += 40; draw(); }); results.append(more); }
+    if (q.trim()) { const a = el("button", "sr-ai", "Ask AI about \u201C" + q.trim().slice(0, 60) + "\u201D"); a.type = "button"; a.addEventListener("click", () => { remember(q); close(false); document.dispatchEvent(new CustomEvent("bm:ask", { detail: q.trim() })); }); results.append(a); }
+  }
+  input.addEventListener("input", () => { shown = 40; clearTimeout(timer); timer = setTimeout(draw, 110); });
+  input.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); clearTimeout(timer); draw(); const first = results.querySelector(".sr-item"); if (first && input.value.trim()) { first.focus(); } input.blur(); } });
+  clear.addEventListener("click", () => setQuery(""));
+  back.addEventListener("click", () => close(false));
+
+  function open(prefill) {
+    if (isOpen) { if (prefill != null) setQuery(prefill); return; }
+    isOpen = true; lastFocus = document.activeElement; theme = ""; shown = 40;
+    box.hidden = false; document.body.classList.add("search-open");
+    try { history.pushState({ bmSearch: 1 }, ""); pushed = true; } catch (e) { pushed = false; }
+    input.value = prefill || ""; drawChips(); draw();
+    setTimeout(() => input.focus(), 40);
+  }
+  function close(fromPop) {
+    if (!isOpen) return;
+    isOpen = false; clearTimeout(timer);
+    box.hidden = true; document.body.classList.remove("search-open");
+    if (pushed && !fromPop) { pushed = false; try { history.back(); } catch (e) {} } else pushed = false;
+    if (lastFocus && lastFocus.focus) try { lastFocus.focus({ preventScroll: true }); } catch (e) {}
+  }
+  const pill = document.getElementById("search-pill"), side = document.getElementById("side-search");
+  if (pill) pill.addEventListener("click", () => open());
+  if (side) side.addEventListener("click", () => open());
+  addEventListener("popstate", () => { if (isOpen) close(true); });
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && isOpen) { close(false); return; }
+    const t = e.target, typing = t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable);
+    if (!isOpen && !typing && !e.ctrlKey && !e.metaKey && !e.altKey && e.key === "/" && !document.body.classList.contains("assist-open") && !document.body.classList.contains("room-open")) { e.preventDefault(); open(); }
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k" && !document.body.classList.contains("assist-open") && !document.body.classList.contains("room-open")) { e.preventDefault(); isOpen ? input.focus() : open(); }
+  });
+  window.bmSearch = { open, close: () => close(false), isOpen: () => isOpen, run: (q, th) => run(q, th).list.map(r => r.entry.item.id), parseRef };
+})();
+
 /* ---------- Open Room: one chat for everyone (text and voice notes) ----------
    Anyone can read; sending needs a Google sign-in. Stored by the account Worker (D1).
    New messages arrive by polling every few seconds while the room is open. */
@@ -2377,6 +2739,7 @@ body.room-open{overflow:hidden}
 
   openBtn.addEventListener("click", () => openPanel(true));
   document.addEventListener("bm:lesson", e => lesson(e.detail));
+  document.addEventListener("bm:ask", e => { openPanel(false); ask(String(e.detail || "")); });
   $("assist-close").addEventListener("click", closePanel);
   $("assist-scrim").addEventListener("click", closePanel);
   newBtn.addEventListener("click", startNewChat);
