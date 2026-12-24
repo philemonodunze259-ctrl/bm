@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-24T09:53:24Z",
+ "generated": "2026-12-24T10:54:21Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-24T10:00:00Z",
+   "reference": "Isaiah 44:22",
+   "text": "I have blotted out, as a thick cloud, thy transgressions, and, as a cloud, thy sins: return unto me; for I have redeemed thee.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-24T10:00:00Z",
+   "translation": "KJV",
+   "n": 587
+  },
   {
    "id": "2026-12-24T09:00:00Z",
    "reference": "Psalm 32:11",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-14T11:00:00Z",
    "translation": "KJV",
    "n": 348
-  },
-  {
-   "id": "2026-12-14T10:00:00Z",
-   "reference": "Romans 8:38-39",
-   "text": "For I am persuaded, that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come, Nor height, nor depth, nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-14T10:00:00Z",
-   "translation": "KJV",
-   "n": 347
   }
  ]
 }
