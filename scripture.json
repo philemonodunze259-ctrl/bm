@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-24T12:56:47Z",
+ "generated": "2026-12-24T14:00:27Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-24T14:00:00Z",
+   "reference": "Isaiah 40:29",
+   "text": "He giveth power to the faint; and to them that have no might he increaseth strength.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-24T14:00:00Z",
+   "translation": "KJV",
+   "n": 591
+  },
+  {
+   "id": "2026-12-24T13:00:00Z",
+   "reference": "Psalm 95:1",
+   "text": "O come, let us sing unto the LORD: let us make a joyful noise to the rock of our salvation.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-24T13:00:00Z",
+   "translation": "KJV",
+   "n": 590
+  },
   {
    "id": "2026-12-24T12:00:00Z",
    "reference": "Micah 5:2",
@@ -2417,26 +2437,6 @@
    "date": "2026-12-14T15:00:00Z",
    "translation": "KJV",
    "n": 352
-  },
-  {
-   "id": "2026-12-14T14:00:00Z",
-   "reference": "Proverbs 24:3",
-   "text": "Through wisdom is an house builded; and by understanding it is established:",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-14T14:00:00Z",
-   "translation": "KJV",
-   "n": 351
-  },
-  {
-   "id": "2026-12-14T13:00:00Z",
-   "reference": "Psalm 23:4",
-   "text": "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-14T13:00:00Z",
-   "translation": "KJV",
-   "n": 350
   }
  ]
 }
