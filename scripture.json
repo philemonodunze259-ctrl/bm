@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-24T14:53:21Z",
+ "generated": "2026-12-24T15:50:53Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-24T15:00:00Z",
+   "reference": "1 Corinthians 16:13",
+   "text": "Watch ye, stand fast in the faith, quit you like men, be strong.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-24T15:00:00Z",
+   "translation": "KJV",
+   "n": 592
+  },
   {
    "id": "2026-12-24T14:00:00Z",
    "reference": "Isaiah 40:29",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-14T16:00:00Z",
    "translation": "KJV",
    "n": 353
-  },
-  {
-   "id": "2026-12-14T15:00:00Z",
-   "reference": "Proverbs 11:14",
-   "text": "Where no counsel is, the people fall: but in the multitude of counsellors there is safety.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-14T15:00:00Z",
-   "translation": "KJV",
-   "n": 352
   }
  ]
 }
