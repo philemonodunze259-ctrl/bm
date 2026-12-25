@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-25T18:48:06Z",
+ "generated": "2026-12-25T19:43:51Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-25T19:00:00Z",
+   "reference": "Jeremiah 31:34",
+   "text": "And they shall teach no more every man his neighbour, and every man his brother, saying, Know the LORD: for they shall all know me, from the least of them unto the greatest of them, saith the LORD; for I will forgive their iniquity, and I will remember their sin no more.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-25T19:00:00Z",
+   "translation": "KJV",
+   "n": 620
+  },
   {
    "id": "2026-12-25T18:00:00Z",
    "reference": "Matthew 2:10-11",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-15T20:00:00Z",
    "translation": "KJV",
    "n": 381
-  },
-  {
-   "id": "2026-12-15T19:00:00Z",
-   "reference": "1 John 4:10",
-   "text": "Herein is love, not that we loved God, but that he loved us, and sent his Son to be the propitiation for our sins.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-15T19:00:00Z",
-   "translation": "KJV",
-   "n": 380
   }
  ]
 }
