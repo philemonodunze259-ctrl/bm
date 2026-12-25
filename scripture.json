@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-25T09:49:46Z",
+ "generated": "2026-12-25T10:46:44Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-25T10:00:00Z",
+   "reference": "Luke 2:15",
+   "text": "And it came to pass, as the angels were gone away from them into heaven, the shepherds said one to another, Let us now go even unto Bethlehem, and see this thing which is come to pass, which the Lord hath made known unto us.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-25T10:00:00Z",
+   "translation": "KJV",
+   "n": 611
+  },
   {
    "id": "2026-12-25T09:00:00Z",
    "reference": "1 Peter 1:13",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-15T11:00:00Z",
    "translation": "KJV",
    "n": 372
-  },
-  {
-   "id": "2026-12-15T10:00:00Z",
-   "reference": "Psalm 27:1",
-   "text": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-15T10:00:00Z",
-   "translation": "KJV",
-   "n": 371
   }
  ]
 }
