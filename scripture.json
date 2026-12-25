@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-25T05:54:54Z",
+ "generated": "2026-12-25T07:05:42Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-25T07:00:00Z",
+   "reference": "Psalm 126:5",
+   "text": "They that sow in tears shall reap in joy.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-25T07:00:00Z",
+   "translation": "KJV",
+   "n": 608
+  },
+  {
+   "id": "2026-12-25T06:00:00Z",
+   "reference": "Titus 3:4-5",
+   "text": "But after that the kindness and love of God our Saviour toward man appeared, Not by works of righteousness which we have done, but according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost;",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-25T06:00:00Z",
+   "translation": "KJV",
+   "n": 607
+  },
   {
    "id": "2026-12-25T05:00:00Z",
    "reference": "Galatians 2:20",
@@ -2417,26 +2437,6 @@
    "date": "2026-12-15T08:00:00Z",
    "translation": "KJV",
    "n": 369
-  },
-  {
-   "id": "2026-12-15T07:00:00Z",
-   "reference": "Psalm 62:5",
-   "text": "My soul, wait thou only upon God; for my expectation is from him.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-15T07:00:00Z",
-   "translation": "KJV",
-   "n": 368
-  },
-  {
-   "id": "2026-12-15T06:00:00Z",
-   "reference": "Luke 1:46-47",
-   "text": "And Mary said, My soul doth magnify the Lord, And my spirit hath rejoiced in God my Saviour.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-15T06:00:00Z",
-   "translation": "KJV",
-   "n": 367
   }
  ]
 }
