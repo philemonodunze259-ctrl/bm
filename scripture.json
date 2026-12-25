@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-25T13:54:55Z",
+ "generated": "2026-12-25T14:47:49Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-25T14:00:00Z",
+   "reference": "Luke 2:19",
+   "text": "But Mary kept all these things, and pondered them in her heart.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-25T14:00:00Z",
+   "translation": "KJV",
+   "n": 615
+  },
   {
    "id": "2026-12-25T13:00:00Z",
    "reference": "Isaiah 41:10",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-15T15:00:00Z",
    "translation": "KJV",
    "n": 376
-  },
-  {
-   "id": "2026-12-15T14:00:00Z",
-   "reference": "Hebrews 12:2",
-   "text": "Looking unto Jesus the author and finisher of our faith; who for the joy that was set before him endured the cross, despising the shame, and is set down at the right hand of the throne of God.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-15T14:00:00Z",
-   "translation": "KJV",
-   "n": 375
   }
  ]
 }
