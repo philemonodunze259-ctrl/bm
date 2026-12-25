@@ -1109,13 +1109,14 @@ body.search-open{overflow:hidden}
     if (!supported) { text = iosBrowser ? "On iPhone, first add BibleMessage to your Home Screen" : "Not available on this browser"; off = true; }
     else if (busy) text = "Working…";
     else if (Notification.permission === "denied") { text = "Blocked. Allow notifications in your browser settings"; off = true; }
-    else if (sub) text = signedIn ? "On. Linked to your account" : "On. Sign in to link your account";
+    else if (!signedIn) text = "Sign in to turn on";
+    else if (sub) text = "On for your account";
     else text = "Tap to turn on";
     stateEl.textContent = text;
     btn.disabled = off || busy;
     btn.setAttribute("aria-pressed", String(!!sub));
     btn.title = sub ? "Notifications are on (tap to turn off)" : "Turn on notifications";
-    histBtn.hidden = false;
+    histBtn.hidden = !signedIn;
     if (top) { top.disabled = btn.disabled; top.setAttribute("aria-pressed", String(!!sub)); const l = sub ? "Notifications are on (tap to turn off)" : off ? text : "Turn on notifications"; top.title = l; top.setAttribute("aria-label", l); }
   }
 
@@ -1140,21 +1141,28 @@ body.search-open{overflow:hidden}
     let s = await reg.pushManager.getSubscription();
     if (s && !sameKey(s, publicKey)) { await s.unsubscribe(); s = null; }   // made with an old key
     if (!s) s = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: toBytes(publicKey) });
-    await call("/subscribe", "POST", { subscription: s.toJSON(), userId: userId() });   // userId ties the device to the account when signed in
-    linkedFor = userId() ? s.endpoint : "";
+    await call("/subscribe", "POST", { subscription: s.toJSON() }, true);   // the Worker reads who you are from your sign-in token
+    linkedFor = s.endpoint;
     writeWant({ on: true, syncedAt: Date.now() });
     return s;
   }
 
+  // Notifications are for signed-in readers only.
+  function needSignIn() {
+    toast("Sign in to turn on notifications.");
+    const m = $("side-toggle"); if (m && m.getAttribute("aria-expanded") !== "true") m.click();
+  }
+
   async function turnOn() {
     if (busy || !supported) return;
+    if (!token()) { needSignIn(); return; }
     busy = true; render();
     try {
       // Asked first, straight from the tap, because browsers only allow the prompt then.
       const perm = Notification.permission === "granted" ? "granted" : await Notification.requestPermission();
       if (perm !== "granted") { toast("Notifications were not allowed."); return; }
       sub = await subscribeNow(await getReg());
-      toast(token() ? "Notifications are on and linked to your account." : "Notifications are on.");
+      toast("Notifications are on for your account.");
     } catch (e) {
       console.warn("BibleMessage notifications:", e);
       toast(friendly(e));
@@ -1181,8 +1189,12 @@ body.search-open{overflow:hidden}
     try {
       if (signedIn && !wasIn) {
         wasIn = true;
-        if (sub && linkedFor !== sub.endpoint) { await call("/subscribe", "POST", { subscription: sub.toJSON(), userId: userId() }); linkedFor = sub.endpoint; }
-      } else if (!signedIn && wasIn) { wasIn = false; linkedFor = ""; closeSheet(); }
+        if (sub && linkedFor !== sub.endpoint) { await call("/subscribe", "POST", { subscription: sub.toJSON() }, true); linkedFor = sub.endpoint; }
+      } else if (!signedIn) {
+        // Signed out: this device stops receiving notifications.
+        wasIn = false; linkedFor = ""; closeSheet(); writeWant(null);
+        if (sub) { try { await sub.unsubscribe(); } catch (e) {} sub = null; }
+      }
     } catch (e) { console.warn("BibleMessage account link:", e); }
     render();
   }
@@ -1190,13 +1202,13 @@ body.search-open{overflow:hidden}
   // Quietly keeps things working: restores a subscription the browser dropped, and re-confirms it once a day.
   async function keepAlive() {
     const want = readWant();
-    if (!supported || !want.on || Notification.permission !== "granted") return;
+    if (!supported || !want.on || Notification.permission !== "granted" || !token()) return;
     try {
       const reg = await getReg();
       if (!sub) { sub = await subscribeNow(reg); render(); }
       else if (Date.now() - (want.syncedAt || 0) > SYNC_EVERY) {
-        await call("/subscribe", "POST", { subscription: sub.toJSON(), userId: userId() });
-        if (userId()) linkedFor = sub.endpoint;
+        await call("/subscribe", "POST", { subscription: sub.toJSON() }, true);
+        linkedFor = sub.endpoint;
         writeWant({ on: true, syncedAt: Date.now() });
       }
     } catch (e) { console.warn("BibleMessage notifications keep-alive:", e); }
