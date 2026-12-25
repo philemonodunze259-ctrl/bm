@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-25T19:43:51Z",
+ "generated": "2026-12-25T20:40:37Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-25T20:00:00Z",
+   "reference": "Luke 2:7",
+   "text": "And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-25T20:00:00Z",
+   "translation": "KJV",
+   "n": 621
+  },
   {
    "id": "2026-12-25T19:00:00Z",
    "reference": "Jeremiah 31:34",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-15T21:00:00Z",
    "translation": "KJV",
    "n": 382
-  },
-  {
-   "id": "2026-12-15T20:00:00Z",
-   "reference": "Psalm 34:1",
-   "text": "I will bless the LORD at all times: his praise shall continually be in my mouth.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-15T20:00:00Z",
-   "translation": "KJV",
-   "n": 381
   }
  ]
 }
