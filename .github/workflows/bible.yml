@@ -1,0 +1,36 @@
+name: Build the Bible
+
+# Downloads the whole King James Bible into the bible/ folder (about an hour).
+# Run it once from the Actions tab (Run workflow). If it stops part way, run it again: finished books are kept.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bible-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download the chapters
+        run: python scripts/build_bible.py
+
+      - name: Commit the Bible
+        if: ${{ always() }}
+        run: |
+          git config user.name "biblemessage-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add bible
+          git diff --staged --quiet || (git commit -m "Add the King James Bible text" && git pull --rebase && git push)
