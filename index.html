@@ -427,6 +427,11 @@ body{padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom))}
 .tab:hover{background:transparent;color:#cfcfcf}
 .tab svg{width:1.75rem;height:1.75rem;display:block}
 .tab[aria-current="page"],.tab.on{color:#fff}
+.tab .ic-night{display:none}
+.tab[data-phase="night"] .ic-day{display:none}
+.tab[data-phase="night"] .ic-night{display:block}
+@media(prefers-reduced-motion:no-preference){.tab[data-tab="today"] svg{animation:bm-icon .5s ease}}
+@keyframes bm-icon{from{opacity:0;transform:rotate(-40deg) scale(.7)}}
 .tab:focus-visible{outline:2px solid #fff;outline-offset:-4px}
 @media(min-width:901px){.tabbar{left:calc(var(--side-w) + env(safe-area-inset-left))}}
 .ask-fab{display:none!important}
@@ -637,7 +642,7 @@ body{padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom))}
 
 <nav class="tabbar" id="tabbar" aria-label="Main">
   <div class="tabbar-in">
-    <button type="button" class="tab" data-tab="today" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span>Today</span></button>
+    <button type="button" class="tab" data-tab="today" aria-current="page"><svg class="ic-day" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="ic-night" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><span>Today</span></button>
     <button type="button" class="tab" data-tab="bible"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M7.5 16.5h9" stroke-width="3"/></svg><span>Bible</span></button>
     <button type="button" class="tab" data-tab="ask" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg><span>Ask AI</span></button>
     <button type="button" class="tab" data-tab="profile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5a4.2 4.2 0 0 1 4.2 4.2c0 2.6-1.9 4.6-2.7 5.5-.3.4-.2.8.3 1l4.6 2.1c1 .5 1.6 1.4 1.6 2.5v1.7a.5.5 0 0 1-.5.5h-15a.5.5 0 0 1-.5-.5v-1.7c0-1.1.6-2 1.6-2.5l4.6-2.1c.5-.2.6-.6.3-1-.8-.9-2.7-2.9-2.7-5.5A4.2 4.2 0 0 1 12 3.5z"/></svg><span>Profile</span></button>
@@ -980,6 +985,73 @@ body{padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom))}
   new MutationObserver(() => askTab.classList.toggle("on", document.body.classList.contains("assist-open"))).observe(document.body, { attributes: true, attributeFilter: ["class"] });
   window.bmRouter = { view: () => cur, go, scrollOf: k => scrolls[k] || 0 };
   addEventListener("hashchange", route); route();
+})();
+
+/* ---------- Today icon: a sun while the sun is up, a moon after sunset ----------
+   Sunrise and sunset are worked out on the device (NOAA solar formulas) for the reader's place:
+   the exact location if the browser already has permission (it is never asked for), else the
+   town of their time zone, else a spot on the equator at their longitude. Nothing is sent anywhere. */
+(() => {
+  const tab = document.querySelector('#tabbar .tab[data-tab="today"]');
+  if (!tab) return;
+  const ZONES = { "Africa/Lagos": [6.5, 3.4], "Africa/Accra": [5.6, -0.2], "Africa/Abidjan": [5.3, -4], "Africa/Dakar": [14.7, -17.4], "Africa/Nairobi": [-1.3, 36.8], "Africa/Kampala": [0.3, 32.6], "Africa/Dar_es_Salaam": [-6.8, 39.3], "Africa/Addis_Ababa": [9, 38.7], "Africa/Kinshasa": [-4.3, 15.3], "Africa/Luanda": [-8.8, 13.2], "Africa/Lusaka": [-15.4, 28.3], "Africa/Harare": [-17.8, 31], "Africa/Johannesburg": [-26.2, 28], "Africa/Maputo": [-25.9, 32.6], "Africa/Cairo": [30, 31.2], "Africa/Algiers": [36.7, 3], "Africa/Casablanca": [33.6, -7.6], "Africa/Tunis": [36.8, 10.2], "Europe/London": [51.5, -0.1], "Europe/Dublin": [53.3, -6.3], "Europe/Paris": [48.9, 2.4], "Europe/Berlin": [52.5, 13.4], "Europe/Madrid": [40.4, -3.7], "Europe/Rome": [41.9, 12.5], "Europe/Amsterdam": [52.4, 4.9], "Europe/Stockholm": [59.3, 18.1], "Europe/Athens": [38, 23.7], "Europe/Istanbul": [41, 29], "Europe/Moscow": [55.8, 37.6], "Europe/Kiev": [50.4, 30.5], "Europe/Kyiv": [50.4, 30.5], "America/New_York": [40.7, -74], "America/Toronto": [43.7, -79.4], "America/Chicago": [41.9, -87.6], "America/Denver": [39.7, -105], "America/Phoenix": [33.4, -112], "America/Los_Angeles": [34, -118.2], "America/Anchorage": [61.2, -149.9], "America/Mexico_City": [19.4, -99.1], "America/Bogota": [4.7, -74.1], "America/Lima": [-12, -77], "America/Sao_Paulo": [-23.5, -46.6], "America/Argentina/Buenos_Aires": [-34.6, -58.4], "America/Santiago": [-33.4, -70.6], "America/Jamaica": [18, -76.8], "Asia/Jerusalem": [31.8, 35.2], "Asia/Riyadh": [24.7, 46.7], "Asia/Dubai": [25.2, 55.3], "Asia/Tehran": [35.7, 51.4], "Asia/Karachi": [24.9, 67], "Asia/Kolkata": [19, 77], "Asia/Calcutta": [19, 77], "Asia/Dhaka": [23.8, 90.4], "Asia/Colombo": [6.9, 79.9], "Asia/Bangkok": [13.8, 100.5], "Asia/Jakarta": [-6.2, 106.8], "Asia/Singapore": [1.3, 103.8], "Asia/Kuala_Lumpur": [3.1, 101.7], "Asia/Manila": [14.6, 121], "Asia/Hong_Kong": [22.3, 114.2], "Asia/Shanghai": [31.2, 121.5], "Asia/Seoul": [37.6, 127], "Asia/Tokyo": [35.7, 139.7], "Australia/Perth": [-31.9, 115.9], "Australia/Sydney": [-33.9, 151.2], "Australia/Melbourne": [-37.8, 145], "Pacific/Auckland": [-36.9, 174.8], "Pacific/Honolulu": [21.3, -157.9] };
+  const GEO_KEY = "biblemessage-place-v1";
+  const RAD = Math.PI / 180, DAY = 864e5;
+  let place = null, timer = 0, forced = "";
+
+  function guess() {
+    let tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
+    if (ZONES[tz]) return { lat: ZONES[tz][0], lon: ZONES[tz][1], from: "zone" };
+    return { lat: 0, lon: -new Date().getTimezoneOffset() / 4, from: "offset" };   // 15 degrees of longitude per hour
+  }
+  function load() {
+    place = guess();
+    try { const g = JSON.parse(localStorage.getItem(GEO_KEY)); if (g && Math.abs(g.lat) <= 90 && Math.abs(g.lon) <= 180) place = { lat: g.lat, lon: g.lon, from: "gps" }; } catch (e) {}
+    // Only if the reader has already allowed location for this site: refresh the saved place, never ask.
+    try {
+      if (navigator.permissions && navigator.geolocation) navigator.permissions.query({ name: "geolocation" }).then(st => {
+        if (st.state !== "granted") return;
+        navigator.geolocation.getCurrentPosition(pos => {
+          const g = { lat: Math.round(pos.coords.latitude * 10) / 10, lon: Math.round(pos.coords.longitude * 10) / 10 };
+          try { localStorage.setItem(GEO_KEY, JSON.stringify(g)); } catch (e) {}
+          place = { ...g, from: "gps" }; update();
+        }, () => {}, { maximumAge: 7 * DAY, timeout: 8000 });
+      }).catch(() => {});
+    } catch (e) {}
+  }
+
+  // Sunrise and sunset (UTC milliseconds) for the UTC day that starts at dayStart.
+  function sunOf(dayStart, lat, lon) {
+    const n = Math.floor((dayStart - Date.UTC(new Date(dayStart).getUTCFullYear(), 0, 0)) / DAY) + 0.5;
+    const g = 2 * Math.PI / 365 * (n - 1);
+    const eqt = 229.18 * (0.000075 + 0.001868 * Math.cos(g) - 0.032077 * Math.sin(g) - 0.014615 * Math.cos(2 * g) - 0.040849 * Math.sin(2 * g));
+    const decl = 0.006918 - 0.399912 * Math.cos(g) + 0.070257 * Math.sin(g) - 0.006758 * Math.cos(2 * g) + 0.000907 * Math.sin(2 * g) - 0.002697 * Math.cos(3 * g) + 0.00148 * Math.sin(3 * g);
+    const la = Math.max(-66, Math.min(66, lat)) * RAD;
+    const c = Math.cos(90.833 * RAD) / (Math.cos(la) * Math.cos(decl)) - Math.tan(la) * Math.tan(decl);
+    const ha = Math.acos(Math.max(-1, Math.min(1, c))) / RAD;
+    return { rise: dayStart + (720 - 4 * (lon + ha) - eqt) * 6e4, set: dayStart + (720 - 4 * (lon - ha) - eqt) * 6e4 };
+  }
+  // Is it day right now, and when does that next change?
+  function phase(now) {
+    const t0 = Date.UTC(new Date(now).getUTCFullYear(), new Date(now).getUTCMonth(), new Date(now).getUTCDate());
+    const events = [];
+    for (let d = -2; d <= 2; d++) { const s = sunOf(t0 + d * DAY, place.lat, place.lon); events.push([s.rise, "rise"], [s.set, "set"]); }
+    events.sort((a, b) => a[0] - b[0]);
+    let last = null, next = null;
+    events.forEach(e => { if (e[0] <= now) last = e; else if (!next) next = e; });
+    return { day: !!last && last[1] === "rise", next: next ? next[0] : now + 3600e3 };
+  }
+  function update() {
+    clearTimeout(timer);
+    const p = phase(Date.now());
+    const day = forced ? forced === "day" : p.day;
+    const want = day ? "day" : "night";
+    if (tab.dataset.phase !== want) tab.dataset.phase = want;
+    timer = setTimeout(update, Math.min(Math.max(p.next - Date.now() + 1000, 30000), 6 * 3600e3));
+  }
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") update(); });
+  load(); update();
+  window.bmDaylight = { phase: () => tab.dataset.phase, place: () => place, set: v => { forced = v === "day" || v === "night" ? v : ""; update(); }, sun: (t = Date.now()) => { const t0 = Date.UTC(new Date(t).getUTCFullYear(), new Date(t).getUTCMonth(), new Date(t).getUTCDate()); const x = sunOf(t0, place.lat, place.lon); return { rise: new Date(x.rise).toISOString(), set: new Date(x.set).toISOString() }; } };
 })();
 
 /* ---------- Sidebar: always open on wide screens, a slide-in drawer on small ones ---------- */
