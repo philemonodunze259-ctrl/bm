@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-25T17:40:44Z",
+ "generated": "2026-12-25T18:48:06Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-25T18:00:00Z",
+   "reference": "Matthew 2:10-11",
+   "text": "When they saw the star, they rejoiced with exceeding great joy. And when they were come into the house, they saw the young child with Mary his mother, and fell down, and worshipped him: and when they had opened their treasures, they presented unto him gifts; gold, and frankincense, and myrrh.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-25T18:00:00Z",
+   "translation": "KJV",
+   "n": 619
+  },
   {
    "id": "2026-12-25T17:00:00Z",
    "reference": "Psalm 92:1",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-15T19:00:00Z",
    "translation": "KJV",
    "n": 380
-  },
-  {
-   "id": "2026-12-15T18:00:00Z",
-   "reference": "Luke 1:78-79",
-   "text": "Through the tender mercy of our God; whereby the dayspring from on high hath visited us, To give light to them that sit in darkness and in the shadow of death, to guide our feet into the way of peace.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-15T18:00:00Z",
-   "translation": "KJV",
-   "n": 379
   }
  ]
 }
