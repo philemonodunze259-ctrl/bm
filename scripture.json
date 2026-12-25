@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-25T16:45:20Z",
+ "generated": "2026-12-25T17:40:44Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-25T17:00:00Z",
+   "reference": "Psalm 92:1",
+   "text": "It is a good thing to give thanks unto the LORD, and to sing praises unto thy name, O most High:",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-25T17:00:00Z",
+   "translation": "KJV",
+   "n": 618
+  },
   {
    "id": "2026-12-25T16:00:00Z",
    "reference": "2 Corinthians 9:15",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-15T18:00:00Z",
    "translation": "KJV",
    "n": 379
-  },
-  {
-   "id": "2026-12-15T17:00:00Z",
-   "reference": "Psalm 32:1",
-   "text": "Blessed is he whose transgression is forgiven, whose sin is covered.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-15T17:00:00Z",
-   "translation": "KJV",
-   "n": 378
   }
  ]
 }
