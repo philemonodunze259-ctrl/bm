@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-25T15:45:14Z",
+ "generated": "2026-12-25T16:45:20Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-25T16:00:00Z",
+   "reference": "2 Corinthians 9:15",
+   "text": "Thanks be unto God for his unspeakable gift.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-25T16:00:00Z",
+   "translation": "KJV",
+   "n": 617
+  },
   {
    "id": "2026-12-25T15:00:00Z",
    "reference": "Proverbs 11:14",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-15T17:00:00Z",
    "translation": "KJV",
    "n": 378
-  },
-  {
-   "id": "2026-12-15T16:00:00Z",
-   "reference": "Psalm 90:14",
-   "text": "O satisfy us early with thy mercy; that we may rejoice and be glad all our days.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-15T16:00:00Z",
-   "translation": "KJV",
-   "n": 377
   }
  ]
 }
