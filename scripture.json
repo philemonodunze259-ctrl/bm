@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-25T03:54:05Z",
+ "generated": "2026-12-25T04:57:04Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-25T04:00:00Z",
+   "reference": "Matthew 2:2",
+   "text": "Saying, Where is he that is born King of the Jews? for we have seen his star in the east, and are come to worship him.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-25T04:00:00Z",
+   "translation": "KJV",
+   "n": 605
+  },
   {
    "id": "2026-12-25T03:00:00Z",
    "reference": "Proverbs 10:12",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-15T05:00:00Z",
    "translation": "KJV",
    "n": 366
-  },
-  {
-   "id": "2026-12-15T04:00:00Z",
-   "reference": "Psalm 136:1",
-   "text": "O give thanks unto the LORD; for he is good: for his mercy endureth for ever.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-15T04:00:00Z",
-   "translation": "KJV",
-   "n": 365
   }
  ]
 }
