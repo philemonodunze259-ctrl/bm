@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-25T22:41:13Z",
+ "generated": "2026-12-25T23:37:25Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-25T23:00:00Z",
+   "reference": "Isaiah 41:13",
+   "text": "For I the LORD thy God will hold thy right hand, saying unto thee, Fear not; I will help thee.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-25T23:00:00Z",
+   "translation": "KJV",
+   "n": 624
+  },
   {
    "id": "2026-12-25T22:00:00Z",
    "reference": "John 1:9",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-16T00:00:00Z",
    "translation": "KJV",
    "n": 385
-  },
-  {
-   "id": "2026-12-15T23:00:00Z",
-   "reference": "Proverbs 29:25",
-   "text": "The fear of man bringeth a snare: but whoso putteth his trust in the LORD shall be safe.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-15T23:00:00Z",
-   "translation": "KJV",
-   "n": 384
   }
  ]
 }
