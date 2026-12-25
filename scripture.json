@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-25T10:46:44Z",
+ "generated": "2026-12-25T11:41:43Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-25T11:00:00Z",
+   "reference": "Psalm 24:1",
+   "text": "The earth is the LORD’S, and the fulness thereof; the world, and they that dwell therein.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-25T11:00:00Z",
+   "translation": "KJV",
+   "n": 612
+  },
   {
    "id": "2026-12-25T10:00:00Z",
    "reference": "Luke 2:15",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-15T12:00:00Z",
    "translation": "KJV",
    "n": 373
-  },
-  {
-   "id": "2026-12-15T11:00:00Z",
-   "reference": "Joshua 1:7",
-   "text": "Only be thou strong and very courageous, that thou mayest observe to do according to all the law, which Moses my servant commanded thee: turn not from it to the right hand or to the left, that thou mayest prosper whithersoever thou goest.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-15T11:00:00Z",
-   "translation": "KJV",
-   "n": 372
   }
  ]
 }
