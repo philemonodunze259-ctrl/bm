@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-25T21:39:36Z",
+ "generated": "2026-12-25T22:41:13Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-25T22:00:00Z",
+   "reference": "John 1:9",
+   "text": "That was the true Light, which lighteth every man that cometh into the world.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-25T22:00:00Z",
+   "translation": "KJV",
+   "n": 623
+  },
   {
    "id": "2026-12-25T21:00:00Z",
    "reference": "Psalm 63:3",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-15T23:00:00Z",
    "translation": "KJV",
    "n": 384
-  },
-  {
-   "id": "2026-12-15T22:00:00Z",
-   "reference": "Deuteronomy 31:8",
-   "text": "And the LORD, he it is that doth go before thee; he will be with thee, he will not fail thee, neither forsake thee: fear not, neither be dismayed.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-15T22:00:00Z",
-   "translation": "KJV",
-   "n": 383
   }
  ]
 }
