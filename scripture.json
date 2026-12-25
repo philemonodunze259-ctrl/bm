@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-25T04:57:04Z",
+ "generated": "2026-12-25T05:54:54Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-25T05:00:00Z",
+   "reference": "Galatians 2:20",
+   "text": "I am crucified with Christ: nevertheless I live; yet not I, but Christ liveth in me: and the life which I now live in the flesh I live by the faith of the Son of God, who loved me, and gave himself for me.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-25T05:00:00Z",
+   "translation": "KJV",
+   "n": 606
+  },
   {
    "id": "2026-12-25T04:00:00Z",
    "reference": "Matthew 2:2",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-15T06:00:00Z",
    "translation": "KJV",
    "n": 367
-  },
-  {
-   "id": "2026-12-15T05:00:00Z",
-   "reference": "Psalm 19:8",
-   "text": "The statutes of the LORD are right, rejoicing the heart: the commandment of the LORD is pure, enlightening the eyes.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-15T05:00:00Z",
-   "translation": "KJV",
-   "n": 366
   }
  ]
 }
