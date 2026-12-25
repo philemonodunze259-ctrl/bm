@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-25T07:05:42Z",
+ "generated": "2026-12-25T08:54:17Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-25T08:00:00Z",
+   "reference": "John 1:14",
+   "text": "And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-25T08:00:00Z",
+   "translation": "KJV",
+   "n": 609
+  },
   {
    "id": "2026-12-25T07:00:00Z",
    "reference": "Psalm 126:5",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-15T09:00:00Z",
    "translation": "KJV",
    "n": 370
-  },
-  {
-   "id": "2026-12-15T08:00:00Z",
-   "reference": "1 Corinthians 13:4-7",
-   "text": "Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up, Doth not behave itself unseemly, seeketh not her own, is not easily provoked, thinketh no evil; Rejoiceth not in iniquity, but rejoiceth in the truth; Beareth all things, believeth all things, hopeth all things, endureth all things.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-15T08:00:00Z",
-   "translation": "KJV",
-   "n": 369
   }
  ]
 }
