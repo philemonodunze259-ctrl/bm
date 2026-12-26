@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-26T16:39:03Z",
+ "generated": "2026-12-26T17:35:20Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-26T17:00:00Z",
+   "reference": "Isaiah 1:18",
+   "text": "Come now, and let us reason together, saith the LORD: though your sins be as scarlet, they shall be as white as snow; though they be red like crimson, they shall be as wool.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-26T17:00:00Z",
+   "translation": "KJV",
+   "n": 642
+  },
   {
    "id": "2026-12-26T16:00:00Z",
    "reference": "Psalm 4:7",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-16T18:00:00Z",
    "translation": "KJV",
    "n": 403
-  },
-  {
-   "id": "2026-12-16T17:00:00Z",
-   "reference": "Psalm 117:2",
-   "text": "For his merciful kindness is great toward us: and the truth of the LORD endureth for ever. Praise ye the LORD.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-16T17:00:00Z",
-   "translation": "KJV",
-   "n": 402
   }
  ]
 }
