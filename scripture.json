@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-26T10:37:21Z",
+ "generated": "2026-12-26T11:36:17Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-26T11:00:00Z",
+   "reference": "Isaiah 43:2",
+   "text": "When thou passest through the waters, I will be with thee; and through the rivers, they shall not overflow thee: when thou walkest through the fire, thou shalt not be burned; neither shall the flame kindle upon thee.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-26T11:00:00Z",
+   "translation": "KJV",
+   "n": 636
+  },
   {
    "id": "2026-12-26T10:00:00Z",
    "reference": "Exodus 15:2",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-16T12:00:00Z",
    "translation": "KJV",
    "n": 397
-  },
-  {
-   "id": "2026-12-16T11:00:00Z",
-   "reference": "Proverbs 16:9",
-   "text": "A man’s heart deviseth his way: but the LORD directeth his steps.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-16T11:00:00Z",
-   "translation": "KJV",
-   "n": 396
   }
  ]
 }
