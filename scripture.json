@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-26T05:43:02Z",
+ "generated": "2026-12-26T06:55:52Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-26T06:00:00Z",
+   "reference": "Luke 2:10-11",
+   "text": "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-26T06:00:00Z",
+   "translation": "KJV",
+   "n": 631
+  },
   {
    "id": "2026-12-26T05:00:00Z",
    "reference": "Psalm 100:2",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-16T07:00:00Z",
    "translation": "KJV",
    "n": 392
-  },
-  {
-   "id": "2026-12-16T06:00:00Z",
-   "reference": "Romans 13:11",
-   "text": "And that, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we believed.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-16T06:00:00Z",
-   "translation": "KJV",
-   "n": 391
   }
  ]
 }
