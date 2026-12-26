@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-26T17:35:20Z",
+ "generated": "2026-12-26T18:43:34Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-26T18:00:00Z",
+   "reference": "1 John 4:9",
+   "text": "In this was manifested the love of God toward us, because that God sent his only begotten Son into the world, that we might live through him.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-26T18:00:00Z",
+   "translation": "KJV",
+   "n": 643
+  },
   {
    "id": "2026-12-26T17:00:00Z",
    "reference": "Isaiah 1:18",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-16T19:00:00Z",
    "translation": "KJV",
    "n": 404
-  },
-  {
-   "id": "2026-12-16T18:00:00Z",
-   "reference": "Jeremiah 33:14",
-   "text": "Behold, the days come, saith the LORD, that I will perform that good thing which I have promised unto the house of Israel and to the house of Judah.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-16T18:00:00Z",
-   "translation": "KJV",
-   "n": 403
   }
  ]
 }
