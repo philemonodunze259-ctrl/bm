@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-26T11:36:17Z",
+ "generated": "2026-12-26T12:49:03Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-26T12:00:00Z",
+   "reference": "Luke 2:14",
+   "text": "Glory to God in the highest, and on earth peace, good will toward men.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-26T12:00:00Z",
+   "translation": "KJV",
+   "n": 637
+  },
   {
    "id": "2026-12-26T11:00:00Z",
    "reference": "Isaiah 43:2",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-16T13:00:00Z",
    "translation": "KJV",
    "n": 398
-  },
-  {
-   "id": "2026-12-16T12:00:00Z",
-   "reference": "Zechariah 9:9",
-   "text": "Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-16T12:00:00Z",
-   "translation": "KJV",
-   "n": 397
   }
  ]
 }
