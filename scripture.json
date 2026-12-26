@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-26T14:36:57Z",
+ "generated": "2026-12-26T15:36:39Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-26T15:00:00Z",
+   "reference": "Psalm 106:1",
+   "text": "Praise ye the LORD. O give thanks unto the LORD; for he is good: for his mercy endureth for ever.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-26T15:00:00Z",
+   "translation": "KJV",
+   "n": 640
+  },
   {
    "id": "2026-12-26T14:00:00Z",
    "reference": "Hebrews 12:2",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-16T16:00:00Z",
    "translation": "KJV",
    "n": 401
-  },
-  {
-   "id": "2026-12-16T15:00:00Z",
-   "reference": "Isaiah 43:25",
-   "text": "I, even I, am he that blotteth out thy transgressions for mine own sake, and will not remember thy sins.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-16T15:00:00Z",
-   "translation": "KJV",
-   "n": 400
   }
  ]
 }
