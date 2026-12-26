@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-26T06:55:52Z",
+ "generated": "2026-12-26T07:56:09Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-26T07:00:00Z",
+   "reference": "Titus 2:13",
+   "text": "Looking for that blessed hope, and the glorious appearing of the great God and our Saviour Jesus Christ;",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-26T07:00:00Z",
+   "translation": "KJV",
+   "n": 632
+  },
   {
    "id": "2026-12-26T06:00:00Z",
    "reference": "Luke 2:10-11",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-16T08:00:00Z",
    "translation": "KJV",
    "n": 393
-  },
-  {
-   "id": "2026-12-16T07:00:00Z",
-   "reference": "Psalm 63:1",
-   "text": "O God, thou art my God; early will I seek thee: my soul thirsteth for thee, my flesh longeth for thee in a dry and thirsty land, where no water is;",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-16T07:00:00Z",
-   "translation": "KJV",
-   "n": 392
   }
  ]
 }
