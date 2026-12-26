@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-26T18:43:34Z",
+ "generated": "2026-12-26T19:38:05Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-26T19:00:00Z",
+   "reference": "Jeremiah 31:3",
+   "text": "The LORD hath appeared of old unto me, saying, Yea, I have loved thee with an everlasting love: therefore with lovingkindness have I drawn thee.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-26T19:00:00Z",
+   "translation": "KJV",
+   "n": 644
+  },
   {
    "id": "2026-12-26T18:00:00Z",
    "reference": "1 John 4:9",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-16T20:00:00Z",
    "translation": "KJV",
    "n": 405
-  },
-  {
-   "id": "2026-12-16T19:00:00Z",
-   "reference": "2 Samuel 22:33",
-   "text": "God is my strength and power: and he maketh my way perfect.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-16T19:00:00Z",
-   "translation": "KJV",
-   "n": 404
   }
  ]
 }
