@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-26T03:46:43Z",
+ "generated": "2026-12-26T04:48:16Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-26T04:00:00Z",
+   "reference": "Psalm 7:17",
+   "text": "I will praise the LORD according to his righteousness: and will sing praise to the name of the LORD most high.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-26T04:00:00Z",
+   "translation": "KJV",
+   "n": 629
+  },
   {
    "id": "2026-12-26T03:00:00Z",
    "reference": "Mark 9:23",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-16T05:00:00Z",
    "translation": "KJV",
    "n": 390
-  },
-  {
-   "id": "2026-12-16T04:00:00Z",
-   "reference": "Psalm 51:7",
-   "text": "Purge me with hyssop, and I shall be clean: wash me, and I shall be whiter than snow.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-16T04:00:00Z",
-   "translation": "KJV",
-   "n": 389
   }
  ]
 }
