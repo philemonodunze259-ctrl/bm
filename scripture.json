@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-26T15:36:39Z",
+ "generated": "2026-12-26T16:39:03Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-26T16:00:00Z",
+   "reference": "Psalm 4:7",
+   "text": "Thou hast put gladness in my heart, more than in the time that their corn and their wine increased.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-26T16:00:00Z",
+   "translation": "KJV",
+   "n": 641
+  },
   {
    "id": "2026-12-26T15:00:00Z",
    "reference": "Psalm 106:1",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-16T17:00:00Z",
    "translation": "KJV",
    "n": 402
-  },
-  {
-   "id": "2026-12-16T16:00:00Z",
-   "reference": "Psalm 42:11",
-   "text": "Why art thou cast down, O my soul? and why art thou disquieted within me? hope thou in God: for I shall yet praise him, who is the health of my countenance, and my God.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-16T16:00:00Z",
-   "translation": "KJV",
-   "n": 401
   }
  ]
 }
