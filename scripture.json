@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-26T13:45:45Z",
+ "generated": "2026-12-26T14:36:57Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-26T14:00:00Z",
+   "reference": "Hebrews 12:2",
+   "text": "Looking unto Jesus the author and finisher of our faith; who for the joy that was set before him endured the cross, despising the shame, and is set down at the right hand of the throne of God.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-26T14:00:00Z",
+   "translation": "KJV",
+   "n": 639
+  },
   {
    "id": "2026-12-26T13:00:00Z",
    "reference": "Psalm 25:12",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-16T15:00:00Z",
    "translation": "KJV",
    "n": 400
-  },
-  {
-   "id": "2026-12-16T14:00:00Z",
-   "reference": "1 Peter 1:8",
-   "text": "Whom having not seen, ye love; in whom, though now ye see him not, yet believing, ye rejoice with joy unspeakable and full of glory:",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-16T14:00:00Z",
-   "translation": "KJV",
-   "n": 399
   }
  ]
 }
