@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-25T23:37:25Z",
+ "generated": "2026-12-26T00:59:05Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-26T00:00:00Z",
+   "reference": "Psalm 23:4",
+   "text": "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-26T00:00:00Z",
+   "translation": "KJV",
+   "n": 625
+  },
   {
    "id": "2026-12-25T23:00:00Z",
    "reference": "Isaiah 41:13",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-16T01:00:00Z",
    "translation": "KJV",
    "n": 386
-  },
-  {
-   "id": "2026-12-16T00:00:00Z",
-   "reference": "Isaiah 30:21",
-   "text": "And thine ears shall hear a word behind thee, saying, This is the way, walk ye in it, when ye turn to the right hand, and when ye turn to the left.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-16T00:00:00Z",
-   "translation": "KJV",
-   "n": 385
   }
  ]
 }
