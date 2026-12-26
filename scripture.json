@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-26T07:56:09Z",
+ "generated": "2026-12-26T08:45:18Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-26T08:00:00Z",
+   "reference": "John 13:34",
+   "text": "A new commandment I give unto you, That ye love one another; as I have loved you, that ye also love one another.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-26T08:00:00Z",
+   "translation": "KJV",
+   "n": 633
+  },
   {
    "id": "2026-12-26T07:00:00Z",
    "reference": "Titus 2:13",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-16T09:00:00Z",
    "translation": "KJV",
    "n": 394
-  },
-  {
-   "id": "2026-12-16T08:00:00Z",
-   "reference": "Isaiah 33:2",
-   "text": "O LORD, be gracious unto us; we have waited for thee: be thou their arm every morning, our salvation also in the time of trouble.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-16T08:00:00Z",
-   "translation": "KJV",
-   "n": 393
   }
  ]
 }
