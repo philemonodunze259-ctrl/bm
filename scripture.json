@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-26T20:37:50Z",
+ "generated": "2026-12-26T21:35:55Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-26T21:00:00Z",
+   "reference": "Isaiah 12:2",
+   "text": "Behold, God is my salvation; I will trust, and not be afraid: for the LORD JEHOVAH is my strength and my song; he also is become my salvation.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-26T21:00:00Z",
+   "translation": "KJV",
+   "n": 646
+  },
   {
    "id": "2026-12-26T20:00:00Z",
    "reference": "Psalm 96:9",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-16T22:00:00Z",
    "translation": "KJV",
    "n": 407
-  },
-  {
-   "id": "2026-12-16T21:00:00Z",
-   "reference": "Proverbs 9:10",
-   "text": "The fear of the LORD is the beginning of wisdom: and the knowledge of the holy is understanding.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-16T21:00:00Z",
-   "translation": "KJV",
-   "n": 406
   }
  ]
 }
