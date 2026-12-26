@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-26T19:38:05Z",
+ "generated": "2026-12-26T20:37:50Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-26T20:00:00Z",
+   "reference": "Psalm 96:9",
+   "text": "O worship the LORD in the beauty of holiness: fear before him, all the earth.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-26T20:00:00Z",
+   "translation": "KJV",
+   "n": 645
+  },
   {
    "id": "2026-12-26T19:00:00Z",
    "reference": "Jeremiah 31:3",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-16T21:00:00Z",
    "translation": "KJV",
    "n": 406
-  },
-  {
-   "id": "2026-12-16T20:00:00Z",
-   "reference": "Isaiah 54:4",
-   "text": "Fear not; for thou shalt not be ashamed: neither be thou confounded; for thou shalt not be put to shame: for thou shalt forget the shame of thy youth, and shalt not remember the reproach of thy widowhood any more.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-16T20:00:00Z",
-   "translation": "KJV",
-   "n": 405
   }
  ]
 }
