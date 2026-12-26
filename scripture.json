@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-26T09:39:30Z",
+ "generated": "2026-12-26T10:37:21Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-26T10:00:00Z",
+   "reference": "Exodus 15:2",
+   "text": "The LORD is my strength and song, and he is become my salvation: he is my God, and I will prepare him an habitation; my father’s God, and I will exalt him.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-26T10:00:00Z",
+   "translation": "KJV",
+   "n": 635
+  },
   {
    "id": "2026-12-26T09:00:00Z",
    "reference": "Psalm 33:1",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-16T11:00:00Z",
    "translation": "KJV",
    "n": 396
-  },
-  {
-   "id": "2026-12-16T10:00:00Z",
-   "reference": "Psalm 111:10",
-   "text": "The fear of the LORD is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-16T10:00:00Z",
-   "translation": "KJV",
-   "n": 395
   }
  ]
 }
