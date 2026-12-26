@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-26T04:48:16Z",
+ "generated": "2026-12-26T05:43:02Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-26T05:00:00Z",
+   "reference": "Psalm 100:2",
+   "text": "Serve the LORD with gladness: come before his presence with singing.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-26T05:00:00Z",
+   "translation": "KJV",
+   "n": 630
+  },
   {
    "id": "2026-12-26T04:00:00Z",
    "reference": "Psalm 7:17",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-16T06:00:00Z",
    "translation": "KJV",
    "n": 391
-  },
-  {
-   "id": "2026-12-16T05:00:00Z",
-   "reference": "Psalm 119:114",
-   "text": "Thou art my hiding place and my shield: I hope in thy word.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-16T05:00:00Z",
-   "translation": "KJV",
-   "n": 390
   }
  ]
 }
