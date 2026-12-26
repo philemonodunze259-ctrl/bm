@@ -459,35 +459,68 @@ body{padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom))}
 @media print{.tabbar{display:none}}
 
 /* ---------- Bible ---------- */
-.bible{width:100%;max-width:44rem;margin:0 auto;padding-bottom:6.5rem}
-.bb-bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:.5rem;padding:.6rem 0;background:#fff;border-bottom:1px solid var(--line)}
-.bb-ref{flex:1;min-width:0;justify-content:flex-start;gap:.5rem;background:#fff;color:#000;border:1px solid #cfcfcf;font-size:1.05rem;padding:.4rem 1rem}
-.bb-ref:hover{background:#f2f2f2}
-.bb-ref span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.bb-ref svg{width:1rem;height:1rem;flex:none;margin-left:auto}
-.bb-ver{font-size:.75rem;font-weight:800;letter-spacing:.06em;color:var(--soft)}
-.bb-ic{width:2.75rem;height:2.75rem;min-height:0;padding:0;border-radius:50%;background:#fff;color:#000;border:1px solid #cfcfcf;font-weight:800}
-.bb-ic:hover{background:#f2f2f2}
-.bb-ic svg{width:1.3rem;height:1.3rem;display:block}
-.bb-ic[aria-pressed="true"]{background:#000;color:#fff;border-color:#000}
-.bb-text{font-family:var(--serif);font-size:var(--bb-fs,1.2rem);line-height:1.85;padding:1.2rem 0 .5rem}
-.bb-text h1{font-family:var(--font);margin:0 0 .15rem;font-size:1.9rem}
-.bb-sub{margin:0 0 1.1rem;color:var(--soft);font:700 .85rem var(--font)}
+.bible{width:100%;max-width:44rem;margin:0 auto;padding-bottom:9rem}
+body.in-bible .top{display:none}
+.bb-bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:.25rem;padding:.7rem 0;background:#fff}
+.bb-pill{display:flex;align-items:stretch;flex:none;max-width:62%;border:2px solid #000;border-radius:999px;overflow:hidden;background:#fff}
+.bb-pill button{min-height:2.75rem;padding:0 1rem;border:0;border-radius:0;background:#fff;color:#000;font:800 1rem var(--font);white-space:nowrap}
+.bb-pill button:hover{background:#f2f2f2;color:#000}
+.bb-pill #bb-ref{min-width:0;padding-right:.9rem}
+.bb-pill #bb-ref span{display:block;overflow:hidden;text-overflow:ellipsis}
+.bb-pill #bb-ver{border-left:2px solid #000;padding:0 .9rem;font-size:.9rem;letter-spacing:.04em}
+.bb-sp{flex:1}
+.bb-ic{width:2.9rem;height:2.9rem;min-height:0;padding:0;border-radius:50%;background:transparent;color:#000;border:0}
+.bb-ic:hover{background:#f2f2f2;color:#000}
+.bb-ic svg{width:1.6rem;height:1.6rem;display:block}
+.bb-ic[aria-pressed="true"]{background:#000;color:#fff}
+.bb-ic[hidden]{display:none}
+.bb-text{font-family:var(--serif);font-size:var(--bb-fs,1.2rem);line-height:2;padding:.5rem .25rem .5rem}
+.bible.sans .bb-text{font-family:var(--font);line-height:1.8}
+.bb-title{margin:0;padding:1.2rem 0 2rem;text-align:center;font-family:var(--serif);font-weight:800}
+.bb-book{display:block;font-size:2rem;line-height:1.2;color:#6b6b6b}
+.bb-chnum{display:block;font-size:6.5rem;line-height:1.05;letter-spacing:-.02em;color:#000}
 .bb-text p.bb-body{margin:0}
+.bible.nonum .v sup{display:none}
 .bb-note{padding:2rem 0;font:600 1rem var(--font);color:var(--soft)}
 .bb-note button{margin-top:1rem}
 .v{cursor:pointer;border-radius:4px;-webkit-tap-highlight-color:transparent}
 .v sup{font:800 .62em var(--font);color:var(--soft);margin-right:.3em;vertical-align:.4em}
-.v.sel{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.v.sel{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;background:#efefef}
 .v.h1{background:#fff2a0}.v.h2{background:#c8efc2}.v.h3{background:#c3e0ff}.v.h4{background:#ffd3e6}
 .v.bm::after{content:"";display:inline-block;width:.45em;height:.8em;margin-left:.3em;vertical-align:-.05em;background:#000;clip-path:polygon(0 0,100% 0,100% 100%,50% 72%,0 100%)}
 .v.goto{animation:bm-goto 2.4s ease}
 @keyframes bm-goto{0%,60%{background:#ffe27a}}
-.bb-nav{display:flex;gap:.6rem;justify-content:space-between;padding:1.2rem 0 1.5rem}
-.bb-nav button{flex:1}
-.bb-nav .ghost,.bb-ghost{background:#fff;color:#000;border:1px solid #cfcfcf}
-.bb-nav .ghost:hover,.bb-ghost:hover{background:#f2f2f2}
-.bb-nav button[hidden]{display:none}
+.bb-ghost{background:#fff;color:#000;border:1px solid #cfcfcf}
+.bb-ghost:hover{background:#f2f2f2;color:#000}
+.bb-float{position:fixed;left:0;right:0;bottom:calc(var(--tab-h) + env(safe-area-inset-bottom) + .9rem);z-index:30;display:flex;justify-content:center;pointer-events:none}
+.bb-float[hidden]{display:none}
+@media(min-width:901px){.bb-float{left:calc(var(--side-w) + env(safe-area-inset-left))}}
+.bb-float-in{display:flex;align-items:center;justify-content:space-between;width:min(100%,44rem);padding:0 1.2rem}
+.bb-fab{pointer-events:auto;display:grid;place-items:center;width:4.2rem;height:4.2rem;min-height:0;padding:0;border-radius:50%;border:0;background:rgba(0,0,0,.9);color:#fff;box-shadow:0 6px 20px rgba(0,0,0,.3);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.bb-fab:hover{background:#000;color:#fff}
+.bb-fab svg{width:1.7rem;height:1.7rem}
+.bb-fab:disabled{opacity:.3}
+.bb-fab[hidden]{display:none}
+.bbs-scrim{position:fixed;inset:0;z-index:57;background:rgba(0,0,0,.45)}
+.bbs{position:fixed;left:0;right:0;bottom:0;z-index:58;margin:0 auto;width:min(100%,32rem);max-height:85vh;overflow-y:auto;padding:1.1rem 1.2rem calc(1.2rem + env(safe-area-inset-bottom));border-radius:24px 24px 0 0;background:#fff;color:#000;box-shadow:0 -10px 40px rgba(0,0,0,.25)}
+.bbs[hidden],.bbs-scrim[hidden]{display:none}
+.bbs-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:.4rem}
+.bbs-head h2{margin:0;font-size:1.2rem}
+.bbs-x{width:2.6rem;height:2.6rem;min-height:0;padding:0;border-radius:50%;background:#f2f2f2;color:#000;border:0}
+.bbs-x svg{width:1.1rem;height:1.1rem}
+.bbs-lab{margin:1.1rem 0 .45rem;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.bbs-seg{display:flex;gap:.4rem}
+.bbs-seg button{flex:1;min-height:2.9rem;padding:0 .4rem;border-radius:14px;background:#f2f2f2;color:#000;border:0;font-weight:800}
+.bbs-seg button:hover{background:#e6e6e6;color:#000}
+.bbs-seg button[aria-pressed="true"]{background:#000;color:#fff}
+.bbs-size{display:flex;align-items:center;gap:.7rem}
+.bbs-size button{flex:none;width:3rem;height:3rem;min-height:0;padding:0;border-radius:50%;background:#f2f2f2;color:#000;border:0;font-weight:800}
+.bbs-size button:hover{background:#e6e6e6;color:#000}
+.bbs-size button:disabled{opacity:.35}
+.bbs-dots{flex:1;display:flex;justify-content:space-between;align-items:center;padding:0 .3rem}
+.bbs-dots i{width:.7rem;height:.7rem;border-radius:50%;background:#d6d6d6}
+.bbs-dots i.on{background:#000}
+.bbs-sample{margin:.9rem 0 0;padding:.9rem 1rem;border-radius:14px;background:#f7f7f7;font-family:var(--serif);line-height:1.7}
 .bb-ask{display:flex;justify-content:center;padding:0 0 .5rem}
 .bb-ask button{gap:.5rem}
 .bb-ask svg{width:1.1rem;height:1.1rem}
@@ -616,15 +649,22 @@ body{padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom))}
 
   <div id="bible-view" class="bible" hidden>
     <div class="bb-bar">
-      <button type="button" class="bb-ref" id="bb-ref" aria-haspopup="dialog" aria-label="Choose a book and chapter"><span id="bb-ref-t">John 3</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-      <span class="bb-ver" title="King James Version">KJV</span>
-      <button type="button" class="bb-ic" id="bb-search" aria-label="Search the Bible" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></button>
-      <button type="button" class="bb-ic" id="bb-size" aria-label="Text size" title="Text size">Aa</button>
-      <button type="button" class="bb-ic" id="bb-listen" aria-label="Listen to this chapter" aria-pressed="false" title="Listen" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>
+      <div class="bb-pill">
+        <button type="button" id="bb-ref" aria-haspopup="dialog" aria-label="Choose a book and chapter"><span id="bb-ref-t">John 1</span></button>
+        <button type="button" id="bb-ver" aria-label="Translation: King James Version">KJV</button>
+      </div>
+      <span class="bb-sp"></span>
+      <button type="button" class="bb-ic" id="bb-listen" aria-label="Listen to this chapter" aria-pressed="false" title="Listen" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 15.5a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2zM3 15.5a2 2 0 0 0 2 2h1v-6H5a2 2 0 0 0-2 2z" fill="currentColor"/></svg></button>
+      <button type="button" class="bb-ic" id="bb-search" aria-label="Search the Bible" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"/><path d="M21 21l-4.6-4.6"/></svg></button>
+      <button type="button" class="bb-ic" id="bb-set" aria-label="Reading settings" aria-haspopup="dialog" title="Reading settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2" fill="currentColor"/><path d="M19.4 13.5a7.6 7.6 0 0 0 0-3l2-1.6-2-3.4-2.4 1a7.6 7.6 0 0 0-2.6-1.5L14 2.5h-4l-.4 2.5a7.6 7.6 0 0 0-2.6 1.5l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 0 0 0 3l-2 1.6 2 3.4 2.4-1a7.6 7.6 0 0 0 2.6 1.5l.4 2.5h4l.4-2.5a7.6 7.6 0 0 0 2.6-1.5l2.4 1 2-3.4z"/></svg></button>
     </div>
     <article id="bb-text" class="bb-text" aria-live="polite"></article>
     <div class="bb-ask" id="bb-ask" hidden><button type="button" class="bb-ghost" id="bb-ask-btn"></button></div>
-    <div class="bb-nav"><button type="button" class="ghost" id="bb-prev" hidden></button><button type="button" id="bb-next" hidden></button></div>
+    <div class="bb-float" id="bb-float"><div class="bb-float-in">
+      <button type="button" class="bb-fab" id="bb-prev" aria-label="Previous chapter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="bb-fab" id="bb-play" aria-label="Listen to this chapter" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg></button>
+      <button type="button" class="bb-fab" id="bb-next" aria-label="Next chapter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div></div>
   </div>
 
   <div id="profile-view" class="profile" hidden></div>
@@ -2456,22 +2496,28 @@ body{padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom))}
   }
 
   /* ----- the page ----- */
-  const SIZES = [["Small", 1.05], ["Medium", 1.2], ["Large", 1.4], ["Extra large", 1.65]];
-  let sizeIx = 1; try { sizeIx = Math.min(3, Math.max(0, +localStorage.getItem("biblemessage-bible-size") || 1)); } catch (e) {}
-  const applySize = () => view.style.setProperty("--bb-fs", SIZES[sizeIx][1] + "rem");
-  applySize();
+  const SIZES = [1.0, 1.15, 1.3, 1.5, 1.75];
+  const PKEY = "biblemessage-bible-prefs-v1", RATES = [0.8, 1, 1.25, 1.5];
+  let prefs = { size: 1, sans: false, nums: true, rate: 1 };
+  try { const q = JSON.parse(localStorage.getItem(PKEY)); if (q && typeof q === "object") prefs = { size: Math.min(4, Math.max(0, +q.size >= 0 ? +q.size : 1)), sans: !!q.sans, nums: q.nums !== false, rate: RATES.includes(+q.rate) ? +q.rate : 1 }; } catch (e) {}
+  const savePrefs = () => { try { localStorage.setItem(PKEY, JSON.stringify(prefs)); } catch (e) {} };
+  function applyPrefs() {
+    view.style.setProperty("--bb-fs", SIZES[prefs.size] + "rem");
+    view.classList.toggle("sans", prefs.sans); view.classList.toggle("nonum", !prefs.nums);
+  }
+  applyPrefs();
   const text = $("bb-text"), refT = $("bb-ref-t"), prevB = $("bb-prev"), nextB = $("bb-next"), askBox = $("bb-ask"), askBtn = $("bb-ask-btn");
-  let cur = { b: BK[42], c: 1 }, verses = [], rendered = false, reqId = 0, selected = new Set();
+  let cur = { b: BK[42], c: 1 }, verses = [], rendered = false, reqId = 0, selected = new Set(), carry = false;
 
   function adj(b, c, d) {
     if (d > 0) { if (c < b.ch) return [b, c + 1]; const nb = BK[b.n]; return nb ? [nb, 1] : null; }
     if (c > 1) return [b, c - 1]; const pb = BK[b.n - 2]; return pb ? [pb, pb.ch] : null;
   }
   function navButtons() {
-    [[prevB, -1, "\u2039 "], [nextB, 1, ""]].forEach(([btn, d, pre]) => {
+    [[prevB, -1, "Previous chapter"], [nextB, 1, "Next chapter"]].forEach(([btn, d, label]) => {
       const a = adj(cur.b, cur.c, d);
-      btn.hidden = !a || !rendered;
-      if (a) btn.textContent = d < 0 ? "\u2039 " + a[0].name + " " + a[1] : a[0].name + " " + a[1] + " \u203A";
+      btn.disabled = !a;
+      btn.setAttribute("aria-label", a ? label + ": " + a[0].name + " " + a[1] : label);
     });
   }
   function markVerse(s) {
@@ -2482,7 +2528,8 @@ body{padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom))}
   function paint() {
     const p = el("p", "bb-body");
     verses.forEach((t, i) => { const s = el("span", "v"); s.dataset.v = i + 1; s.append(el("sup", null, String(i + 1)), document.createTextNode(t + " ")); p.append(s); });
-    text.replaceChildren(el("h1", null, cur.b.name + " " + cur.c), el("p", "bb-sub", "King James Version"), p);
+    const h = el("h1", "bb-title"); h.append(el("span", "bb-book", cur.b.name), el("span", "bb-chnum", String(cur.c)));
+    text.replaceChildren(h, p);
     markAll();
   }
   const note = (msg, retry) => {
@@ -2492,7 +2539,7 @@ body{padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom))}
   };
   async function show(b, c, o) {
     o = o || {};
-    const id = ++reqId;
+    const id = ++reqId, resume = carry; carry = false;
     stopListen(); clearSel();
     cur = { b, c }; rendered = false; refT.textContent = b.name + " " + c; navButtons(); askBox.hidden = true;
     note("Loading " + b.name + " " + c + "\u2026");
@@ -2512,13 +2559,14 @@ body{padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom))}
     } else window.scrollTo({ top: 0, behavior: "instant" });
     setLast(b.n, c);
     canonical(o.v1, o.v2);
+    if (resume) startListen(0);
     const nx = adj(b, c, 1); if (nx) setTimeout(() => { if (id === reqId) peek(nx[0], nx[1]).then(v => { if (!v && !filesMissing) { /* files cover it */ } }); }, 600);
   }
   function canonical(v1, v2) {
     if (window.bmRouter && window.bmRouter.view() !== "bible") return;
     try { history.replaceState(history.state, "", hashFor(cur.b, cur.c, v1, v2)); } catch (e) {}
   }
-  const step = d => { const a = adj(cur.b, cur.c, d); if (a) show(a[0], a[1]); };
+  const step = d => { const a = adj(cur.b, cur.c, d); if (a) { carry = listening; show(a[0], a[1]); } };
   prevB.addEventListener("click", () => step(-1)); nextB.addEventListener("click", () => step(1));
   function navigate(b, c, v1, v2) {
     const h = hashFor(b, c, v1, v2);
@@ -2535,6 +2583,7 @@ body{padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom))}
   }
   function onRoute(e) {
     const v = e.detail && e.detail.view;
+    document.body.classList.toggle("in-bible", v === "bible");
     if (v !== "bible") { if (e.detail && e.detail.from === "bible") stopListen(); return; }
     if (Date.now() - lastSync > 60000) sync();
     const p = parseHash();
@@ -2578,6 +2627,7 @@ body{padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom))}
   function drawAct() {
     const n = selected.size;
     act.hidden = n === 0 || view.hidden;
+    $("bb-float").hidden = n > 0;
     if (!n) { pal.hidden = true; return; }
     lbl.textContent = refLabel();
     bBm.querySelector("span").textContent = keys().every(isBm) ? "Remove" : "Bookmark";
@@ -2608,27 +2658,66 @@ body{padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom))}
   document.addEventListener("bm:route", () => drawAct());
 
   /* ----- text size, listening, swiping, arrow keys ----- */
-  $("bb-size").addEventListener("click", () => { sizeIx = (sizeIx + 1) % SIZES.length; applySize(); try { localStorage.setItem("biblemessage-bible-size", String(sizeIx)); } catch (e) {} toast("Text size: " + SIZES[sizeIx][0]); });
-  const synth = window.speechSynthesis, listenBtn = $("bb-listen");
+  /* ----- reading settings ----- */
+  const X = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+  let sheet = null, scrim = null;
+  function seg(items, isOn, pick) {
+    const w = el("div", "bbs-seg");
+    items.forEach(([label, val]) => { const b = el("button", null, label); b.type = "button"; b.setAttribute("aria-pressed", String(isOn(val))); b.addEventListener("click", () => { pick(val); w.querySelectorAll("button").forEach((x, i) => x.setAttribute("aria-pressed", String(isOn(items[i][1])))); }); w.append(b); });
+    return w;
+  }
+  function buildSheet() {
+    scrim = el("div", "bbs-scrim"); scrim.hidden = true;
+    sheet = el("div", "bbs"); sheet.hidden = true; sheet.setAttribute("role", "dialog"); sheet.setAttribute("aria-modal", "true"); sheet.setAttribute("aria-label", "Reading settings");
+    const head = el("div", "bbs-head"), x = el("button", "bbs-x"); x.type = "button"; x.innerHTML = X; x.setAttribute("aria-label", "Close"); head.append(el("h2", null, "Reading settings"), x);
+    const dots = el("div", "bbs-dots"); for (let i = 0; i < SIZES.length; i++) dots.append(el("i"));
+    const minus = el("button", null, "A"), plus = el("button", null, "A"); minus.type = plus.type = "button"; minus.style.fontSize = ".95rem"; plus.style.fontSize = "1.5rem"; minus.setAttribute("aria-label", "Smaller text"); plus.setAttribute("aria-label", "Larger text");
+    const sample = el("p", "bbs-sample", "The Lord is my shepherd; I shall not want.");
+    const draw = () => { dots.querySelectorAll("i").forEach((d, i) => d.classList.toggle("on", i === prefs.size)); minus.disabled = prefs.size === 0; plus.disabled = prefs.size === SIZES.length - 1; sample.style.fontSize = SIZES[prefs.size] + "rem"; sample.style.fontFamily = prefs.sans ? "var(--font)" : "var(--serif)"; };
+    const size = el("div", "bbs-size"); size.append(minus, dots, plus);
+    minus.addEventListener("click", () => { prefs.size = Math.max(0, prefs.size - 1); savePrefs(); applyPrefs(); draw(); });
+    plus.addEventListener("click", () => { prefs.size = Math.min(SIZES.length - 1, prefs.size + 1); savePrefs(); applyPrefs(); draw(); });
+    sheet.append(head, el("div", "bbs-lab", "Text size"), size, sample,
+      el("div", "bbs-lab", "Font"), seg([["Serif", false], ["Sans", true]], v => prefs.sans === v, v => { prefs.sans = v; savePrefs(); applyPrefs(); draw(); }),
+      el("div", "bbs-lab", "Verse numbers"), seg([["Show", true], ["Hide", false]], v => prefs.nums === v, v => { prefs.nums = v; savePrefs(); applyPrefs(); }),
+      el("div", "bbs-lab", "Listening speed"), seg(RATES.map(r => [r + "\u00D7", r]), v => prefs.rate === v, v => { prefs.rate = v; savePrefs(); if (listening) { const at = li; try { synth.cancel(); } catch (e) {} li = at; say(); } }));
+    draw();
+    document.body.append(scrim, sheet);
+    x.addEventListener("click", closeSheet); scrim.addEventListener("click", closeSheet);
+  }
+  function openSheet() { if (!sheet) buildSheet(); sheet.hidden = scrim.hidden = false; setTimeout(() => sheet.querySelector(".bbs-x").focus(), 30); }
+  function closeSheet() { if (sheet) { sheet.hidden = scrim.hidden = true; $("bb-set").focus({ preventScroll: true }); } }
+  $("bb-set").addEventListener("click", openSheet);
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && sheet && !sheet.hidden) { e.stopImmediatePropagation(); closeSheet(); } }, true);
+  $("bb-ver").addEventListener("click", () => toast("King James Version (KJV), the Authorized Version."));
+
+  /* ----- listening ----- */
+  const synth = window.speechSynthesis, listenBtn = $("bb-listen"), playBtn = $("bb-play");
+  const PLAY = playBtn.innerHTML, PAUSE = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>';
   let listening = false, li = 0;
-  function stopListen() { if (!listening) return; listening = false; try { synth.cancel(); } catch (e) {} listenBtn.setAttribute("aria-pressed", "false"); text.querySelectorAll(".v.say").forEach(s => s.classList.remove("say")); }
+  function paintListen() {
+    listenBtn.setAttribute("aria-pressed", String(listening));
+    playBtn.innerHTML = listening ? PAUSE : PLAY; playBtn.setAttribute("aria-label", listening ? "Pause listening" : "Listen to this chapter");
+  }
+  function stopListen() { if (!listening) return; listening = false; try { synth.cancel(); } catch (e) {} paintListen(); text.querySelectorAll(".v.say").forEach(s => s.classList.remove("say")); }
   function say() {
     if (!listening) return;
-    if (li >= verses.length) { stopListen(); return; }
-    const u = new SpeechSynthesisUtterance(verses[li]); u.lang = "en-GB";
+    if (li >= verses.length) { const nx = adj(cur.b, cur.c, 1); if (nx) { carry = true; listening = false; show(nx[0], nx[1]); } else stopListen(); return; }
+    const u = new SpeechSynthesisUtterance(verses[li]); u.lang = "en-GB"; u.rate = prefs.rate;
     const s = text.querySelector('.v[data-v="' + (li + 1) + '"]');
     text.querySelectorAll(".v.say").forEach(x => x.classList.remove("say")); if (s) { s.classList.add("say"); s.scrollIntoView({ block: "center", behavior: "smooth" }); }
-    u.onend = () => { li++; say(); }; u.onerror = () => stopListen();
+    u.onend = () => { li++; say(); }; u.onerror = e => { if (e && (e.error === "interrupted" || e.error === "canceled")) return; stopListen(); };
     synth.speak(u);
   }
+  function startListen(from) {
+    if (!rendered) return;
+    try { if (window.bmPlayer && window.bmPlayer.reading && window.bmPlayer.reading()) window.bmPlayer.pause(); } catch (e) {}
+    listening = true; li = from == null ? (selected.size ? sorted()[0] - 1 : 0) : from; paintListen(); say();
+  }
   if (synth && "SpeechSynthesisUtterance" in window) {
-    listenBtn.hidden = false;
-    listenBtn.addEventListener("click", () => {
-      if (listening) { stopListen(); return; }
-      if (!rendered) return;
-      try { if (window.bmPlayer && window.bmPlayer.reading && window.bmPlayer.reading()) window.bmPlayer.pause(); } catch (e) {}
-      listening = true; li = selected.size ? sorted()[0] - 1 : 0; listenBtn.setAttribute("aria-pressed", "true"); say();
-    });
+    listenBtn.hidden = false; playBtn.hidden = false;
+    const toggle = () => { if (listening) stopListen(); else startListen(); };
+    listenBtn.addEventListener("click", toggle); playBtn.addEventListener("click", toggle);
   }
   let tx = 0, ty = 0, tt = 0;
   text.addEventListener("touchstart", e => { const t = e.touches[0]; tx = t.clientX; ty = t.clientY; tt = Date.now(); }, { passive: true });
