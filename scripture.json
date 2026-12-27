@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-27T10:38:04Z",
+ "generated": "2026-12-27T11:42:08Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-27T11:00:00Z",
+   "reference": "Isaiah 30:21",
+   "text": "And thine ears shall hear a word behind thee, saying, This is the way, walk ye in it, when ye turn to the right hand, and when ye turn to the left.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-27T11:00:00Z",
+   "translation": "KJV",
+   "n": 660
+  },
   {
    "id": "2026-12-27T10:00:00Z",
    "reference": "Proverbs 13:20",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-17T12:00:00Z",
    "translation": "KJV",
    "n": 421
-  },
-  {
-   "id": "2026-12-17T11:00:00Z",
-   "reference": "Hebrews 13:15",
-   "text": "By him therefore let us offer the sacrifice of praise to God continually, that is, the fruit of our lips giving thanks to his name.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-17T11:00:00Z",
-   "translation": "KJV",
-   "n": 420
   }
  ]
 }
