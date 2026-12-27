@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-27T02:51:16Z",
+ "generated": "2026-12-27T03:51:10Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-27T03:00:00Z",
+   "reference": "1 Peter 1:8",
+   "text": "Whom having not seen, ye love; in whom, though now ye see him not, yet believing, ye rejoice with joy unspeakable and full of glory:",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-27T03:00:00Z",
+   "translation": "KJV",
+   "n": 652
+  },
   {
    "id": "2026-12-27T02:00:00Z",
    "reference": "1 Chronicles 16:34",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-17T04:00:00Z",
    "translation": "KJV",
    "n": 413
-  },
-  {
-   "id": "2026-12-17T03:00:00Z",
-   "reference": "Psalm 119:81",
-   "text": "My soul fainteth for thy salvation: but I hope in thy word.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-17T03:00:00Z",
-   "translation": "KJV",
-   "n": 412
   }
  ]
 }
