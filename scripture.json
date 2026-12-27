@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-27T21:35:56Z",
+ "generated": "2026-12-27T22:38:54Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-27T22:00:00Z",
+   "reference": "Isaiah 58:11",
+   "text": "And the LORD shall guide thee continually, and satisfy thy soul in drought, and make fat thy bones: and thou shalt be like a watered garden, and like a spring of water, whose waters fail not.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-27T22:00:00Z",
+   "translation": "KJV",
+   "n": 671
+  },
   {
    "id": "2026-12-27T21:00:00Z",
    "reference": "Proverbs 16:24",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-17T23:00:00Z",
    "translation": "KJV",
    "n": 432
-  },
-  {
-   "id": "2026-12-17T22:00:00Z",
-   "reference": "Philippians 4:6",
-   "text": "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-17T22:00:00Z",
-   "translation": "KJV",
-   "n": 431
   }
  ]
 }
