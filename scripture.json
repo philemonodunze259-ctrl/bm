@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-27T19:39:43Z",
+ "generated": "2026-12-27T20:38:24Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-27T20:00:00Z",
+   "reference": "1 Chronicles 28:20",
+   "text": "And David said to Solomon his son, Be strong and of good courage, and do it: fear not, nor be dismayed: for the LORD God, even my God, will be with thee; he will not fail thee, nor forsake thee, until thou hast finished all the work for the service of the house of the LORD.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-27T20:00:00Z",
+   "translation": "KJV",
+   "n": 669
+  },
   {
    "id": "2026-12-27T19:00:00Z",
    "reference": "Psalm 18:2",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-17T21:00:00Z",
    "translation": "KJV",
    "n": 430
-  },
-  {
-   "id": "2026-12-17T20:00:00Z",
-   "reference": "Psalm 48:14",
-   "text": "For this God is our God for ever and ever: he will be our guide even unto death.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-17T20:00:00Z",
-   "translation": "KJV",
-   "n": 429
   }
  ]
 }
