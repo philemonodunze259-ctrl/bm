@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-27T18:44:13Z",
+ "generated": "2026-12-27T19:39:43Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-27T19:00:00Z",
+   "reference": "Psalm 18:2",
+   "text": "The LORD is my rock, and my fortress, and my deliverer; my God, my strength, in whom I will trust; my buckler, and the horn of my salvation, and my high tower.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-27T19:00:00Z",
+   "translation": "KJV",
+   "n": 668
+  },
   {
    "id": "2026-12-27T18:00:00Z",
    "reference": "Galatians 4:4",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-17T20:00:00Z",
    "translation": "KJV",
    "n": 429
-  },
-  {
-   "id": "2026-12-17T19:00:00Z",
-   "reference": "Proverbs 21:23",
-   "text": "Whoso keepeth his mouth and his tongue keepeth his soul from troubles.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-17T19:00:00Z",
-   "translation": "KJV",
-   "n": 428
   }
  ]
 }
