@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-27T13:47:33Z",
+ "generated": "2026-12-27T14:37:34Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-27T14:00:00Z",
+   "reference": "Zephaniah 3:17",
+   "text": "The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-27T14:00:00Z",
+   "translation": "KJV",
+   "n": 663
+  },
   {
    "id": "2026-12-27T13:00:00Z",
    "reference": "Psalm 100:4",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-17T15:00:00Z",
    "translation": "KJV",
    "n": 424
-  },
-  {
-   "id": "2026-12-17T14:00:00Z",
-   "reference": "Colossians 1:27",
-   "text": "To whom God would make known what is the riches of the glory of this mystery among the Gentiles; which is Christ in you, the hope of glory:",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-17T14:00:00Z",
-   "translation": "KJV",
-   "n": 423
   }
  ]
 }
