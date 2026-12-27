@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-27T07:54:50Z",
+ "generated": "2026-12-27T08:45:41Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-27T08:00:00Z",
+   "reference": "Psalm 84:5",
+   "text": "Blessed is the man whose strength is in thee; in whose heart are the ways of them.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-27T08:00:00Z",
+   "translation": "KJV",
+   "n": 657
+  },
   {
    "id": "2026-12-27T07:00:00Z",
    "reference": "Revelation 4:11",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-17T09:00:00Z",
    "translation": "KJV",
    "n": 418
-  },
-  {
-   "id": "2026-12-17T08:00:00Z",
-   "reference": "Ecclesiastes 4:9",
-   "text": "Two are better than one; because they have a good reward for their labour.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-17T08:00:00Z",
-   "translation": "KJV",
-   "n": 417
   }
  ]
 }
