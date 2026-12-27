@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-27T12:51:26Z",
+ "generated": "2026-12-27T13:47:33Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-27T13:00:00Z",
+   "reference": "Psalm 100:4",
+   "text": "Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-27T13:00:00Z",
+   "translation": "KJV",
+   "n": 662
+  },
   {
    "id": "2026-12-27T12:00:00Z",
    "reference": "John 1:14",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-17T14:00:00Z",
    "translation": "KJV",
    "n": 423
-  },
-  {
-   "id": "2026-12-17T13:00:00Z",
-   "reference": "2 Corinthians 5:17",
-   "text": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-17T13:00:00Z",
-   "translation": "KJV",
-   "n": 422
   }
  ]
 }
