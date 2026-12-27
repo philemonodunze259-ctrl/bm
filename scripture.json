@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-27T03:51:10Z",
+ "generated": "2026-12-27T04:51:35Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-27T04:00:00Z",
+   "reference": "Matthew 18:21-22",
+   "text": "Then came Peter to him, and said, Lord, how oft shall my brother sin against me, and I forgive him? till seven times? Jesus saith unto him, I say not unto thee, Until seven times: but, Until seventy times seven.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-27T04:00:00Z",
+   "translation": "KJV",
+   "n": 653
+  },
   {
    "id": "2026-12-27T03:00:00Z",
    "reference": "1 Peter 1:8",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-17T05:00:00Z",
    "translation": "KJV",
    "n": 414
-  },
-  {
-   "id": "2026-12-17T04:00:00Z",
-   "reference": "Psalm 36:7",
-   "text": "How excellent is thy lovingkindness, O God! therefore the children of men put their trust under the shadow of thy wings.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-17T04:00:00Z",
-   "translation": "KJV",
-   "n": 413
   }
  ]
 }
