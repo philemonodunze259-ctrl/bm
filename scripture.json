@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-27T08:45:41Z",
+ "generated": "2026-12-27T09:40:37Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-27T09:00:00Z",
+   "reference": "Joshua 1:7",
+   "text": "Only be thou strong and very courageous, that thou mayest observe to do according to all the law, which Moses my servant commanded thee: turn not from it to the right hand or to the left, that thou mayest prosper whithersoever thou goest.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-27T09:00:00Z",
+   "translation": "KJV",
+   "n": 658
+  },
   {
    "id": "2026-12-27T08:00:00Z",
    "reference": "Psalm 84:5",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-17T10:00:00Z",
    "translation": "KJV",
    "n": 419
-  },
-  {
-   "id": "2026-12-17T09:00:00Z",
-   "reference": "Psalm 37:5",
-   "text": "Commit thy way unto the LORD; trust also in him; and he shall bring it to pass.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-17T09:00:00Z",
-   "translation": "KJV",
-   "n": 418
   }
  ]
 }
