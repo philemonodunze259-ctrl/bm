@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-27T01:57:36Z",
+ "generated": "2026-12-27T02:51:16Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-27T02:00:00Z",
+   "reference": "1 Chronicles 16:34",
+   "text": "O give thanks unto the LORD; for he is good; for his mercy endureth for ever.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-27T02:00:00Z",
+   "translation": "KJV",
+   "n": 651
+  },
   {
    "id": "2026-12-27T01:00:00Z",
    "reference": "Mark 5:36",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-17T03:00:00Z",
    "translation": "KJV",
    "n": 412
-  },
-  {
-   "id": "2026-12-17T02:00:00Z",
-   "reference": "Ephesians 1:7",
-   "text": "In whom we have redemption through his blood, the forgiveness of sins, according to the riches of his grace;",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-17T02:00:00Z",
-   "translation": "KJV",
-   "n": 411
   }
  ]
 }
