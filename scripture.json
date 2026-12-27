@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-27T00:58:45Z",
+ "generated": "2026-12-27T01:57:36Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-27T01:00:00Z",
+   "reference": "Mark 5:36",
+   "text": "As soon as Jesus heard the word that was spoken, he saith unto the ruler of the synagogue, Be not afraid, only believe.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-27T01:00:00Z",
+   "translation": "KJV",
+   "n": 650
+  },
   {
    "id": "2026-12-27T00:00:00Z",
    "reference": "Psalm 73:24",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-17T02:00:00Z",
    "translation": "KJV",
    "n": 411
-  },
-  {
-   "id": "2026-12-17T01:00:00Z",
-   "reference": "Romans 14:17",
-   "text": "For the kingdom of God is not meat and drink; but righteousness, and peace, and joy in the Holy Ghost.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-17T01:00:00Z",
-   "translation": "KJV",
-   "n": 410
   }
  ]
 }
