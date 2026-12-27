@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-27T14:37:34Z",
+ "generated": "2026-12-27T15:36:22Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-27T15:00:00Z",
+   "reference": "Matthew 6:14",
+   "text": "For if ye forgive men their trespasses, your heavenly Father will also forgive you:",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-27T15:00:00Z",
+   "translation": "KJV",
+   "n": 664
+  },
   {
    "id": "2026-12-27T14:00:00Z",
    "reference": "Zephaniah 3:17",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-17T16:00:00Z",
    "translation": "KJV",
    "n": 425
-  },
-  {
-   "id": "2026-12-17T15:00:00Z",
-   "reference": "John 15:12",
-   "text": "This is my commandment, That ye love one another, as I have loved you.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-17T15:00:00Z",
-   "translation": "KJV",
-   "n": 424
   }
  ]
 }
