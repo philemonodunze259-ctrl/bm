@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-27T17:34:31Z",
+ "generated": "2026-12-27T18:44:13Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-27T18:00:00Z",
+   "reference": "Galatians 4:4",
+   "text": "But when the fulness of the time was come, God sent forth his Son, made of a woman, made under the law,",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-27T18:00:00Z",
+   "translation": "KJV",
+   "n": 667
+  },
   {
    "id": "2026-12-27T17:00:00Z",
    "reference": "1 John 4:16",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-17T19:00:00Z",
    "translation": "KJV",
    "n": 428
-  },
-  {
-   "id": "2026-12-17T18:00:00Z",
-   "reference": "Luke 21:28",
-   "text": "And when these things begin to come to pass, then look up, and lift up your heads; for your redemption draweth nigh.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-17T18:00:00Z",
-   "translation": "KJV",
-   "n": 427
   }
  ]
 }
