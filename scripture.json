@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-27T16:39:02Z",
+ "generated": "2026-12-27T17:34:31Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-27T17:00:00Z",
+   "reference": "1 John 4:16",
+   "text": "And we have known and believed the love that God hath to us. God is love; and he that dwelleth in love dwelleth in God, and God in him.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-27T17:00:00Z",
+   "translation": "KJV",
+   "n": 666
+  },
   {
    "id": "2026-12-27T16:00:00Z",
    "reference": "Lamentations 3:22-23",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-17T18:00:00Z",
    "translation": "KJV",
    "n": 427
-  },
-  {
-   "id": "2026-12-17T17:00:00Z",
-   "reference": "1 Chronicles 16:11",
-   "text": "Seek the LORD and his strength, seek his face continually.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-17T17:00:00Z",
-   "translation": "KJV",
-   "n": 426
   }
  ]
 }
