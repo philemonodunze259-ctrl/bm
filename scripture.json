@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-27T22:38:54Z",
+ "generated": "2026-12-27T23:36:00Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-27T23:00:00Z",
+   "reference": "Romans 4:3",
+   "text": "For what saith the scripture? Abraham believed God, and it was counted unto him for righteousness.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-27T23:00:00Z",
+   "translation": "KJV",
+   "n": 672
+  },
   {
    "id": "2026-12-27T22:00:00Z",
    "reference": "Isaiah 58:11",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-18T00:00:00Z",
    "translation": "KJV",
    "n": 433
-  },
-  {
-   "id": "2026-12-17T23:00:00Z",
-   "reference": "John 16:24",
-   "text": "Hitherto have ye asked nothing in my name: ask, and ye shall receive, that your joy may be full.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-17T23:00:00Z",
-   "translation": "KJV",
-   "n": 432
   }
  ]
 }
