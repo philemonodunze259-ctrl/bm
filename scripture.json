@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-26T23:34:33Z",
+ "generated": "2026-12-27T00:58:45Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-27T00:00:00Z",
+   "reference": "Psalm 73:24",
+   "text": "Thou shalt guide me with thy counsel, and afterward receive me to glory.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-27T00:00:00Z",
+   "translation": "KJV",
+   "n": 649
+  },
   {
    "id": "2026-12-26T23:00:00Z",
    "reference": "Proverbs 4:7",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-17T01:00:00Z",
    "translation": "KJV",
    "n": 410
-  },
-  {
-   "id": "2026-12-17T00:00:00Z",
-   "reference": "2 Corinthians 4:15",
-   "text": "For all things are for your sakes, that the abundant grace might through the thanksgiving of many redound to the glory of God.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-17T00:00:00Z",
-   "translation": "KJV",
-   "n": 409
   }
  ]
 }
