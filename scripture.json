@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-28T22:44:53Z",
+ "generated": "2026-12-28T23:42:39Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-28T23:00:00Z",
+   "reference": "Romans 14:17",
+   "text": "For the kingdom of God is not meat and drink; but righteousness, and peace, and joy in the Holy Ghost.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-28T23:00:00Z",
+   "translation": "KJV",
+   "n": 696
+  },
   {
    "id": "2026-12-28T22:00:00Z",
    "reference": "Revelation 7:12",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-19T00:00:00Z",
    "translation": "KJV",
    "n": 457
-  },
-  {
-   "id": "2026-12-18T23:00:00Z",
-   "reference": "Romans 8:28",
-   "text": "And we know that all things work together for good to them that love God, to them who are the called according to his purpose.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-18T23:00:00Z",
-   "translation": "KJV",
-   "n": 456
   }
  ]
 }
