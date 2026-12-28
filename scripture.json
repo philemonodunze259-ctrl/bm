@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-28T18:51:48Z",
+ "generated": "2026-12-28T19:50:47Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-28T19:00:00Z",
+   "reference": "Proverbs 14:12",
+   "text": "There is a way which seemeth right unto a man, but the end thereof are the ways of death.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-28T19:00:00Z",
+   "translation": "KJV",
+   "n": 692
+  },
   {
    "id": "2026-12-28T18:00:00Z",
    "reference": "Luke 2:7",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-18T20:00:00Z",
    "translation": "KJV",
    "n": 453
-  },
-  {
-   "id": "2026-12-18T19:00:00Z",
-   "reference": "Hebrews 11:3",
-   "text": "Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-18T19:00:00Z",
-   "translation": "KJV",
-   "n": 452
   }
  ]
 }
