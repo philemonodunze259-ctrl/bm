@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-28T17:49:21Z",
+ "generated": "2026-12-28T18:51:48Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-28T18:00:00Z",
+   "reference": "Luke 2:7",
+   "text": "And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-28T18:00:00Z",
+   "translation": "KJV",
+   "n": 691
+  },
   {
    "id": "2026-12-28T17:00:00Z",
    "reference": "Isaiah 33:2",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-18T19:00:00Z",
    "translation": "KJV",
    "n": 452
-  },
-  {
-   "id": "2026-12-18T18:00:00Z",
-   "reference": "Isaiah 9:6",
-   "text": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-18T18:00:00Z",
-   "translation": "KJV",
-   "n": 451
   }
  ]
 }
