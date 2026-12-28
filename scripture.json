@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-28T14:09:03Z",
+ "generated": "2026-12-28T15:52:16Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-28T15:00:00Z",
+   "reference": "Psalm 86:15",
+   "text": "But thou, O Lord, art a God full of compassion, and gracious, longsuffering, and plenteous in mercy and truth.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-28T15:00:00Z",
+   "translation": "KJV",
+   "n": 688
+  },
   {
    "id": "2026-12-28T14:00:00Z",
    "reference": "Romans 8:24-25",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-18T16:00:00Z",
    "translation": "KJV",
    "n": 449
-  },
-  {
-   "id": "2026-12-18T15:00:00Z",
-   "reference": "Deuteronomy 33:25",
-   "text": "Thy shoes shall be iron and brass; and as thy days, so shall thy strength be.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-18T15:00:00Z",
-   "translation": "KJV",
-   "n": 448
   }
  ]
 }
