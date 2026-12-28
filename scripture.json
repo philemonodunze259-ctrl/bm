@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-28T10:57:18Z",
+ "generated": "2026-12-28T11:50:58Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-28T11:00:00Z",
+   "reference": "Psalm 9:1",
+   "text": "I will praise thee, O LORD, with my whole heart; I will shew forth all thy marvellous works.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-28T11:00:00Z",
+   "translation": "KJV",
+   "n": 684
+  },
   {
    "id": "2026-12-28T10:00:00Z",
    "reference": "Romans 10:17",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-18T12:00:00Z",
    "translation": "KJV",
    "n": 445
-  },
-  {
-   "id": "2026-12-18T11:00:00Z",
-   "reference": "Colossians 2:13",
-   "text": "And you, being dead in your sins and the uncircumcision of your flesh, hath he quickened together with him, having forgiven you all trespasses;",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-18T11:00:00Z",
-   "translation": "KJV",
-   "n": 444
   }
  ]
 }
