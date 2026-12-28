@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-28T11:50:58Z",
+ "generated": "2026-12-28T12:58:39Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-28T12:00:00Z",
+   "reference": "Luke 2:19",
+   "text": "But Mary kept all these things, and pondered them in her heart.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-28T12:00:00Z",
+   "translation": "KJV",
+   "n": 685
+  },
   {
    "id": "2026-12-28T11:00:00Z",
    "reference": "Psalm 9:1",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-18T13:00:00Z",
    "translation": "KJV",
    "n": 446
-  },
-  {
-   "id": "2026-12-18T12:00:00Z",
-   "reference": "Psalm 24:7",
-   "text": "Lift up your heads, O ye gates; and be ye lift up, ye everlasting doors; and the King of glory shall come in.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-18T12:00:00Z",
-   "translation": "KJV",
-   "n": 445
   }
  ]
 }
