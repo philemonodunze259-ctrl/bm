@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-28T21:41:49Z",
+ "generated": "2026-12-28T22:44:53Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-28T22:00:00Z",
+   "reference": "Revelation 7:12",
+   "text": "Saying, Amen: Blessing, and glory, and wisdom, and thanksgiving, and honour, and power, and might, be unto our God for ever and ever. Amen.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-28T22:00:00Z",
+   "translation": "KJV",
+   "n": 695
+  },
   {
    "id": "2026-12-28T21:00:00Z",
    "reference": "2 Timothy 4:7",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-18T23:00:00Z",
    "translation": "KJV",
    "n": 456
-  },
-  {
-   "id": "2026-12-18T22:00:00Z",
-   "reference": "1 John 1:9",
-   "text": "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-18T22:00:00Z",
-   "translation": "KJV",
-   "n": 455
   }
  ]
 }
