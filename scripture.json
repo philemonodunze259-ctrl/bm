@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-28T19:50:47Z",
+ "generated": "2026-12-28T20:43:35Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-28T20:00:00Z",
+   "reference": "Psalm 37:5",
+   "text": "Commit thy way unto the LORD; trust also in him; and he shall bring it to pass.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-28T20:00:00Z",
+   "translation": "KJV",
+   "n": 693
+  },
   {
    "id": "2026-12-28T19:00:00Z",
    "reference": "Proverbs 14:12",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-18T21:00:00Z",
    "translation": "KJV",
    "n": 454
-  },
-  {
-   "id": "2026-12-18T20:00:00Z",
-   "reference": "Psalm 118:29",
-   "text": "O give thanks unto the LORD; for he is good: for his mercy endureth for ever.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-18T20:00:00Z",
-   "translation": "KJV",
-   "n": 453
   }
  ]
 }
