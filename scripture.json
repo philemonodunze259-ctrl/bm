@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-28T15:52:16Z",
+ "generated": "2026-12-28T16:55:07Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-28T16:00:00Z",
+   "reference": "Psalm 100:3",
+   "text": "Know ye that the LORD he is God: it is he that hath made us, and not we ourselves; we are his people, and the sheep of his pasture.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-28T16:00:00Z",
+   "translation": "KJV",
+   "n": 689
+  },
   {
    "id": "2026-12-28T15:00:00Z",
    "reference": "Psalm 86:15",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-18T17:00:00Z",
    "translation": "KJV",
    "n": 450
-  },
-  {
-   "id": "2026-12-18T16:00:00Z",
-   "reference": "2 Timothy 1:7",
-   "text": "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-18T16:00:00Z",
-   "translation": "KJV",
-   "n": 449
   }
  ]
 }
