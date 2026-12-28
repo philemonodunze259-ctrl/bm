@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-27T23:36:00Z",
+ "generated": "2026-12-28T01:06:43Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-28T01:00:00Z",
+   "reference": "John 16:24",
+   "text": "Hitherto have ye asked nothing in my name: ask, and ye shall receive, that your joy may be full.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-28T01:00:00Z",
+   "translation": "KJV",
+   "n": 674
+  },
+  {
+   "id": "2026-12-28T00:00:00Z",
+   "reference": "Psalm 136:1",
+   "text": "O give thanks unto the LORD; for he is good: for his mercy endureth for ever.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-28T00:00:00Z",
+   "translation": "KJV",
+   "n": 673
+  },
   {
    "id": "2026-12-27T23:00:00Z",
    "reference": "Romans 4:3",
@@ -2417,26 +2437,6 @@
    "date": "2026-12-18T02:00:00Z",
    "translation": "KJV",
    "n": 435
-  },
-  {
-   "id": "2026-12-18T01:00:00Z",
-   "reference": "Hebrews 10:23",
-   "text": "Let us hold fast the profession of our faith without wavering; (for he is faithful that promised;)",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-18T01:00:00Z",
-   "translation": "KJV",
-   "n": 434
-  },
-  {
-   "id": "2026-12-18T00:00:00Z",
-   "reference": "1 John 2:12",
-   "text": "I write unto you, little children, because your sins are forgiven you for his name’s sake.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-18T00:00:00Z",
-   "translation": "KJV",
-   "n": 433
   }
  ]
 }
