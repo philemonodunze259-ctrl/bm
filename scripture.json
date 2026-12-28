@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-28T12:58:39Z",
+ "generated": "2026-12-28T14:09:03Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-28T14:00:00Z",
+   "reference": "Romans 8:24-25",
+   "text": "For we are saved by hope: but hope that is seen is not hope: for what a man seeth, why doth he yet hope for? But if we hope for that we see not, then do we with patience wait for it.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-28T14:00:00Z",
+   "translation": "KJV",
+   "n": 687
+  },
+  {
+   "id": "2026-12-28T13:00:00Z",
+   "reference": "Isaiah 43:25",
+   "text": "I, even I, am he that blotteth out thy transgressions for mine own sake, and will not remember thy sins.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-28T13:00:00Z",
+   "translation": "KJV",
+   "n": 686
+  },
   {
    "id": "2026-12-28T12:00:00Z",
    "reference": "Luke 2:19",
@@ -2417,26 +2437,6 @@
    "date": "2026-12-18T15:00:00Z",
    "translation": "KJV",
    "n": 448
-  },
-  {
-   "id": "2026-12-18T14:00:00Z",
-   "reference": "Philippians 2:10-11",
-   "text": "That at the name of Jesus every knee should bow, of things in heaven, and things in earth, and things under the earth; And that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-18T14:00:00Z",
-   "translation": "KJV",
-   "n": 447
-  },
-  {
-   "id": "2026-12-18T13:00:00Z",
-   "reference": "1 John 4:7",
-   "text": "Beloved, let us love one another: for love is of God; and every one that loveth is born of God, and knoweth God.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-18T13:00:00Z",
-   "translation": "KJV",
-   "n": 446
   }
  ]
 }
