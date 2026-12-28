@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-28T20:43:35Z",
+ "generated": "2026-12-28T21:41:49Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-28T21:00:00Z",
+   "reference": "2 Timothy 4:7",
+   "text": "I have fought a good fight, I have finished my course, I have kept the faith:",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-28T21:00:00Z",
+   "translation": "KJV",
+   "n": 694
+  },
   {
    "id": "2026-12-28T20:00:00Z",
    "reference": "Psalm 37:5",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-18T22:00:00Z",
    "translation": "KJV",
    "n": 455
-  },
-  {
-   "id": "2026-12-18T21:00:00Z",
-   "reference": "Habakkuk 3:18",
-   "text": "Yet I will rejoice in the LORD, I will joy in the God of my salvation.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-18T21:00:00Z",
-   "translation": "KJV",
-   "n": 454
   }
  ]
 }
