@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-29T07:20:03Z",
+ "generated": "2026-12-29T08:56:58Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-29T08:00:00Z",
+   "reference": "1 Peter 1:7",
+   "text": "That the trial of your faith, being much more precious than of gold that perisheth, though it be tried with fire, might be found unto praise and honour and glory at the appearing of Jesus Christ:",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-29T08:00:00Z",
+   "translation": "KJV",
+   "n": 705
+  },
   {
    "id": "2026-12-29T07:00:00Z",
    "reference": "Psalm 32:8",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-19T09:00:00Z",
    "translation": "KJV",
    "n": 466
-  },
-  {
-   "id": "2026-12-19T08:00:00Z",
-   "reference": "Proverbs 15:13",
-   "text": "A merry heart maketh a cheerful countenance: but by sorrow of the heart the spirit is broken.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-19T08:00:00Z",
-   "translation": "KJV",
-   "n": 465
   }
  ]
 }
