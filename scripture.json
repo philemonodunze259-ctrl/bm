@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-29T10:53:25Z",
+ "generated": "2026-12-29T11:47:42Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-29T11:00:00Z",
+   "reference": "Hebrews 8:12",
+   "text": "For I will be merciful to their unrighteousness, and their sins and their iniquities will I remember no more.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-29T11:00:00Z",
+   "translation": "KJV",
+   "n": 708
+  },
   {
    "id": "2026-12-29T10:00:00Z",
    "reference": "Habakkuk 3:18",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-19T12:00:00Z",
    "translation": "KJV",
    "n": 469
-  },
-  {
-   "id": "2026-12-19T11:00:00Z",
-   "reference": "Romans 13:10",
-   "text": "Love worketh no ill to his neighbour: therefore love is the fulfilling of the law.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-19T11:00:00Z",
-   "translation": "KJV",
-   "n": 468
   }
  ]
 }
