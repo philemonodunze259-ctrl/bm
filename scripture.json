@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-29T01:48:58Z",
+ "generated": "2026-12-29T04:03:42Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-29T04:00:00Z",
+   "reference": "Psalm 46:1",
+   "text": "God is our refuge and strength, a very present help in trouble.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-29T04:00:00Z",
+   "translation": "KJV",
+   "n": 701
+  },
+  {
+   "id": "2026-12-29T03:00:00Z",
+   "reference": "Isaiah 40:28",
+   "text": "Hast thou not known? hast thou not heard, that the everlasting God, the LORD, the Creator of the ends of the earth, fainteth not, neither is weary? there is no searching of his understanding.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-29T03:00:00Z",
+   "translation": "KJV",
+   "n": 700
+  },
+  {
+   "id": "2026-12-29T02:00:00Z",
+   "reference": "Ephesians 3:17-19",
+   "text": "That Christ may dwell in your hearts by faith; that ye, being rooted and grounded in love, May be able to comprehend with all saints what is the breadth, and length, and depth, and height; And to know the love of Christ, which passeth knowledge, that ye might be filled with all the fulness of God.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-29T02:00:00Z",
+   "translation": "KJV",
+   "n": 699
+  },
   {
    "id": "2026-12-29T01:00:00Z",
    "reference": "Proverbs 23:18",
@@ -2407,36 +2437,6 @@
    "date": "2026-12-19T05:00:00Z",
    "translation": "KJV",
    "n": 462
-  },
-  {
-   "id": "2026-12-19T04:00:00Z",
-   "reference": "James 1:5",
-   "text": "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-19T04:00:00Z",
-   "translation": "KJV",
-   "n": 461
-  },
-  {
-   "id": "2026-12-19T03:00:00Z",
-   "reference": "Isaiah 51:7",
-   "text": "Hearken unto me, ye that know righteousness, the people in whose heart is my law; fear ye not the reproach of men, neither be ye afraid of their revilings.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-19T03:00:00Z",
-   "translation": "KJV",
-   "n": 460
-  },
-  {
-   "id": "2026-12-19T02:00:00Z",
-   "reference": "Proverbs 18:10",
-   "text": "The name of the LORD is a strong tower: the righteous runneth into it, and is safe.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-19T02:00:00Z",
-   "translation": "KJV",
-   "n": 459
   }
  ]
 }
