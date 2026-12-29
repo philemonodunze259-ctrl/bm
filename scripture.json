@@ -1,8 +1,88 @@
 {
- "generated": "2026-12-29T12:56:30Z",
+ "generated": "2026-12-29T20:44:08Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-29T20:00:00Z",
+   "reference": "Psalm 107:1",
+   "text": "O give thanks unto the LORD, for he is good: for his mercy endureth for ever.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-29T20:00:00Z",
+   "translation": "KJV",
+   "n": 717
+  },
+  {
+   "id": "2026-12-29T19:00:00Z",
+   "reference": "Mark 10:27",
+   "text": "And Jesus looking upon them saith, With men it is impossible, but not with God: for with God all things are possible.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-29T19:00:00Z",
+   "translation": "KJV",
+   "n": 716
+  },
+  {
+   "id": "2026-12-29T18:00:00Z",
+   "reference": "2 Corinthians 9:15",
+   "text": "Thanks be unto God for his unspeakable gift.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-29T18:00:00Z",
+   "translation": "KJV",
+   "n": 715
+  },
+  {
+   "id": "2026-12-29T17:00:00Z",
+   "reference": "Proverbs 16:18",
+   "text": "Pride goeth before destruction, and an haughty spirit before a fall.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-29T17:00:00Z",
+   "translation": "KJV",
+   "n": 714
+  },
+  {
+   "id": "2026-12-29T16:00:00Z",
+   "reference": "Isaiah 54:4",
+   "text": "Fear not; for thou shalt not be ashamed: neither be thou confounded; for thou shalt not be put to shame: for thou shalt forget the shame of thy youth, and shalt not remember the reproach of thy widowhood any more.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-29T16:00:00Z",
+   "translation": "KJV",
+   "n": 713
+  },
+  {
+   "id": "2026-12-29T15:00:00Z",
+   "reference": "1 Chronicles 16:11",
+   "text": "Seek the LORD and his strength, seek his face continually.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-29T15:00:00Z",
+   "translation": "KJV",
+   "n": 712
+  },
+  {
+   "id": "2026-12-29T14:00:00Z",
+   "reference": "Psalm 84:10",
+   "text": "For a day in thy courts is better than a thousand. I had rather be a doorkeeper in the house of my God, than to dwell in the tents of wickedness.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-29T14:00:00Z",
+   "translation": "KJV",
+   "n": 711
+  },
+  {
+   "id": "2026-12-29T13:00:00Z",
+   "reference": "Psalm 103:11",
+   "text": "For as the heaven is high above the earth, so great is his mercy toward them that fear him.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-29T13:00:00Z",
+   "translation": "KJV",
+   "n": 710
+  },
   {
    "id": "2026-12-29T12:00:00Z",
    "reference": "Matthew 2:10-11",
@@ -2357,86 +2437,6 @@
    "date": "2026-12-19T21:00:00Z",
    "translation": "KJV",
    "n": 478
-  },
-  {
-   "id": "2026-12-19T20:00:00Z",
-   "reference": "Romans 8:1",
-   "text": "There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-19T20:00:00Z",
-   "translation": "KJV",
-   "n": 477
-  },
-  {
-   "id": "2026-12-19T19:00:00Z",
-   "reference": "Philippians 4:4",
-   "text": "Rejoice in the Lord alway: and again I say, Rejoice.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-19T19:00:00Z",
-   "translation": "KJV",
-   "n": 476
-  },
-  {
-   "id": "2026-12-19T18:00:00Z",
-   "reference": "Isaiah 7:14",
-   "text": "Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-19T18:00:00Z",
-   "translation": "KJV",
-   "n": 475
-  },
-  {
-   "id": "2026-12-19T17:00:00Z",
-   "reference": "Luke 1:37",
-   "text": "For with God nothing shall be impossible.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-19T17:00:00Z",
-   "translation": "KJV",
-   "n": 474
-  },
-  {
-   "id": "2026-12-19T16:00:00Z",
-   "reference": "Jeremiah 29:11",
-   "text": "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-19T16:00:00Z",
-   "translation": "KJV",
-   "n": 473
-  },
-  {
-   "id": "2026-12-19T15:00:00Z",
-   "reference": "Proverbs 25:11",
-   "text": "A word fitly spoken is like apples of gold in pictures of silver.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-19T15:00:00Z",
-   "translation": "KJV",
-   "n": 472
-  },
-  {
-   "id": "2026-12-19T14:00:00Z",
-   "reference": "Hebrews 13:6",
-   "text": "So that we may boldly say, The Lord is my helper, and I will not fear what man shall do unto me.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-19T14:00:00Z",
-   "translation": "KJV",
-   "n": 471
-  },
-  {
-   "id": "2026-12-19T13:00:00Z",
-   "reference": "Ephesians 3:16",
-   "text": "That he would grant you, according to the riches of his glory, to be strengthened with might by his Spirit in the inner man;",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-19T13:00:00Z",
-   "translation": "KJV",
-   "n": 470
   }
  ]
 }
