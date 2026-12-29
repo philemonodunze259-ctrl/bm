@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-29T08:56:58Z",
+ "generated": "2026-12-29T09:53:51Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-29T09:00:00Z",
+   "reference": "Philippians 1:3",
+   "text": "I thank my God upon every remembrance of you,",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-29T09:00:00Z",
+   "translation": "KJV",
+   "n": 706
+  },
   {
    "id": "2026-12-29T08:00:00Z",
    "reference": "1 Peter 1:7",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-19T10:00:00Z",
    "translation": "KJV",
    "n": 467
-  },
-  {
-   "id": "2026-12-19T09:00:00Z",
-   "reference": "Psalm 86:5",
-   "text": "For thou, Lord, art good, and ready to forgive; and plenteous in mercy unto all them that call upon thee.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-19T09:00:00Z",
-   "translation": "KJV",
-   "n": 466
   }
  ]
 }
