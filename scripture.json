@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-29T04:03:42Z",
+ "generated": "2026-12-29T05:53:49Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-29T05:00:00Z",
+   "reference": "Mark 6:50",
+   "text": "For they all saw him, and were troubled. And immediately he talked with them, and saith unto them, Be of good cheer: it is I; be not afraid.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-29T05:00:00Z",
+   "translation": "KJV",
+   "n": 702
+  },
   {
    "id": "2026-12-29T04:00:00Z",
    "reference": "Psalm 46:1",
@@ -2427,16 +2437,6 @@
    "date": "2026-12-19T06:00:00Z",
    "translation": "KJV",
    "n": 463
-  },
-  {
-   "id": "2026-12-19T05:00:00Z",
-   "reference": "Psalm 119:130",
-   "text": "The entrance of thy words giveth light; it giveth understanding unto the simple.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-19T05:00:00Z",
-   "translation": "KJV",
-   "n": 462
   }
  ]
 }
