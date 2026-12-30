@@ -335,6 +335,19 @@ body.player-on main,body.player-on #feed{scroll-padding-bottom:6rem}
 .rm-row.mine.last .rm-bub{border-bottom-right-radius:5px}
 .rm-name{display:block;font-size:.78rem;font-weight:800;margin-bottom:.1rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .rm-text{margin:0;line-height:1.4;white-space:pre-wrap;overflow-wrap:anywhere;font-size:1rem}
+.rm-rx{display:flex;flex-wrap:wrap;gap:.25rem;margin-top:.3rem}
+.rm-rx:empty{display:none}
+.rm-chip{min-height:0;display:inline-flex;align-items:center;gap:.25rem;padding:.12rem .45rem;border-radius:999px;border:1px solid #cfcfcf;background:#f4f4f4;color:#000;font-size:.82rem;line-height:1.3;font-weight:700}
+.rm-chip small{font-size:.72rem;font-weight:800}
+.rm-chip.me{background:#000;color:#fff;border-color:#000}
+.rm-row.mine .rm-chip{background:#262626;color:#fff;border-color:#555}
+.rm-row.mine .rm-chip.me{background:#fff;color:#000;border-color:#fff}
+.rm-add{min-height:0;padding:.2rem .3rem;margin:-.2rem 0;background:none;border:0;color:inherit;font-size:1.1rem;line-height:1;opacity:.9}
+.rm-pick{position:absolute;z-index:6;bottom:calc(100% + .25rem);display:flex;gap:.1rem;padding:.25rem .35rem;border-radius:999px;background:#fff;color:#000;border:1px solid #cfcfcf;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.rm-row.mine .rm-pick{right:0}
+.rm-row:not(.mine) .rm-pick{left:0}
+.rm-pick button{min-height:0;width:2.2rem;height:2.2rem;padding:0;border:0;border-radius:50%;background:none;font-size:1.35rem;line-height:1;transition:transform .12s}
+.rm-pick button:active,.rm-pick button.on{transform:scale(1.25);background:#eee}
 .rm-meta{display:flex;justify-content:flex-end;align-items:center;gap:.5rem;margin-top:.1rem;font-size:.68rem;opacity:.65}
 .rm-del{min-height:0;padding:0 .1rem;background:none;border:0;color:inherit;font-size:.72rem;font-weight:800;text-decoration:underline;opacity:.9}
 .rm-del[hidden]{display:none}
@@ -3102,6 +3115,7 @@ body.in-bible .top{display:none}
     image: svg('<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.6"/><path d="M21 15l-5-5L5 21"/>'),
     x: svg('<path d="M6 6l12 12M18 6L6 18"/>')
   };
+  const REACTS = ["\u2764\ufe0f", "\ud83d\ude4f", "\ud83d\ude4c", "\ud83d\udc4d", "\ud83d\ude02", "\ud83d\ude2e"];
   const MAX_VOICE_MS = 60000, MAX_BYTES = 700 * 1024, POLL_MS = 3000;
 
   const head = el("header", "rm-head");
@@ -3178,9 +3192,62 @@ body.in-bible .top{display:none}
       });
       meta.prepend(del);
     }
+    const rxBox = el("div", "rm-rx"); bub.append(rxBox);
+    const add = el("button", "rm-add", "\u263a"); add.type = "button"; add.setAttribute("aria-label", "React to this message");
+    add.addEventListener("click", e => { e.stopPropagation(); openPicker(m, bub); });
+    meta.prepend(add);
     bub.append(meta); row.append(bub);
+    paintRx(m, rxBox);
     return row;
   }
+
+  /* ---------- reactions ---------- */
+  function paintRx(m, box) {
+    box = box || (rows.get(m.id) && rows.get(m.id).querySelector(".rm-rx")); if (!box) return;
+    const rx = m.rx || { e: {}, m: "" };
+    box.replaceChildren();
+    Object.keys(rx.e).sort((a, b) => rx.e[b] - rx.e[a]).forEach(k => {
+      if (!(rx.e[k] > 0)) return;
+      const c = el("button", "rm-chip" + (rx.m === k ? " me" : "")); c.type = "button";
+      c.append(document.createTextNode(k), el("small", null, String(rx.e[k])));
+      c.setAttribute("aria-label", k + " " + rx.e[k] + (rx.m === k ? ", yours. Tap to remove" : ". Tap to react the same"));
+      c.addEventListener("click", e => { e.stopPropagation(); react(m, rx.m === k ? "" : k); });
+      box.append(c);
+    });
+  }
+  function applyRx(map, scope) {
+    if (!map) return;
+    const inScope = scope ? new Set(scope) : null;
+    items.forEach(m => {
+      if (inScope && !inScope.has(m.id)) return;
+      const next = map[m.id] || { e: {}, m: "" };
+      if (JSON.stringify(next) !== JSON.stringify(m.rx || { e: {}, m: "" })) { m.rx = next; paintRx(m); }
+    });
+  }
+  async function react(m, emoji) {
+    if (!token()) { toast("Sign in to react."); return; }
+    const old = m.rx; const rx = { e: Object.assign({}, (old && old.e) || {}), m: (old && old.m) || "" };
+    if (rx.m) { rx.e[rx.m] = Math.max(0, (rx.e[rx.m] || 1) - 1); if (!rx.e[rx.m]) delete rx.e[rx.m]; }
+    if (emoji) rx.e[emoji] = (rx.e[emoji] || 0) + 1;
+    rx.m = emoji; m.rx = rx; paintRx(m);                      // show it at once; the server's answer settles it
+    try { const out = await call("/room/react", "POST", { id: m.id, emoji }); m.rx = out.rx; }
+    catch (e) { m.rx = old; toast(e.message); }
+    paintRx(m);
+  }
+  let pickEl = null;
+  function closePicker() { if (pickEl) { pickEl.remove(); pickEl = null; } }
+  function openPicker(m, bub) {
+    const same = pickEl && pickEl.parentNode === bub; closePicker(); if (same) return;
+    if (!token()) { toast("Sign in to react."); return; }
+    const p = el("div", "rm-pick"); p.setAttribute("role", "menu");
+    REACTS.forEach(k => {
+      const b = el("button", (m.rx && m.rx.m === k) ? "on" : "", k); b.type = "button"; b.setAttribute("role", "menuitem"); b.setAttribute("aria-label", "React " + k);
+      b.addEventListener("click", e => { e.stopPropagation(); closePicker(); react(m, m.rx && m.rx.m === k ? "" : k); });
+      p.append(b);
+    });
+    bub.append(p); pickEl = p;
+  }
+  document.addEventListener("click", e => { if (pickEl && !pickEl.contains(e.target)) closePicker(); });
 
   function fullRender(keep) {
     const prevH = list.scrollHeight, prevT = list.scrollTop;
@@ -3237,7 +3304,7 @@ body.in-bible .top{display:none}
     try {
       const out = await call("/room/messages");
       if (g !== gen) return;
-      items = out.messages; ids = new Set(items.map(m => m.id)); more = out.more; loaded = true;
+      items = out.messages; ids = new Set(items.map(m => m.id)); items.forEach(m => { m.rx = (out.rx && out.rx[m.id]) || null; }); more = out.more; loaded = true;
       lastId = items.length ? items[items.length - 1].id : 0; firstId = items.length ? items[0].id : 0;
       fullRender(false); toBottom();
     } catch (e) { if (g === gen) { list.replaceChildren(); const r = el("button", "ghost rm-older", "Could not load the room. Tap to try again."); r.type = "button"; r.addEventListener("click", loadInitial); list.append(el("p", "rm-note", e.message), r); } }
@@ -3246,7 +3313,7 @@ body.in-bible .top{display:none}
     if (!items.length) return;
     try {
       const out = await call("/room/messages?before=" + items[0].id);
-      out.messages.forEach(m => { if (!ids.has(m.id)) ids.add(m.id); });
+      out.messages.forEach(m => { m.rx = (out.rx && out.rx[m.id]) || null; if (!ids.has(m.id)) ids.add(m.id); });
       items = out.messages.filter(m => !items.some(x => x.id === m.id)).concat(items); more = out.more;
       fullRender(true);
     } catch (e) { toast(e.message); }
@@ -3257,7 +3324,9 @@ body.in-bible .top{display:none}
     try {
       const out = await call("/room/messages" + (lastId ? "?after=" + lastId : ""));
       if (g !== gen || !isOpen) return;
+      out.messages.forEach(m => { m.rx = (out.rx && out.rx[m.id]) || null; });
       addNew(out.messages);
+      if (out.rx && out.live) applyRx(out.rx, out.live);
       if (lastId && out.live && out.live.length) {          // messages removed by their sender or a moderator disappear for everyone
         const lo = Math.min(...out.live), hi = Math.max(...out.live), gone = items.filter(m => m.id >= lo && m.id <= hi && !out.live.includes(m.id));
         if (gone.length) { gone.forEach(m => { if (voice.id === m.id) stopVoice(); ids.delete(m.id); }); items = items.filter(m => !gone.some(x => x.id === m.id)); fullRender(true); }
@@ -3500,7 +3569,7 @@ body.in-bible .top{display:none}
   }
   function closeRoom(fromPop) {
     if (!isOpen) return;
-    isOpen = false; gen++; clearTimeout(pollTimer); closeLight();
+    isOpen = false; gen++; clearTimeout(pollTimer); closeLight(); closePicker();
     if (rec) { rec.cancelled = true; endRec(rec); }
     stopVoice();
     box.hidden = true; box.style.top = box.style.height = box.style.bottom = ""; document.body.classList.remove("room-open"); jump.hidden = true;
