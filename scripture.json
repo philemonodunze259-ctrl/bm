@@ -1,8 +1,58 @@
 {
- "generated": "2026-12-29T20:44:08Z",
+ "generated": "2026-12-30T01:51:04Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-30T01:00:00Z",
+   "reference": "Psalm 95:6",
+   "text": "O come, let us worship and bow down: let us kneel before the LORD our maker.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-30T01:00:00Z",
+   "translation": "KJV",
+   "n": 722
+  },
+  {
+   "id": "2026-12-30T00:00:00Z",
+   "reference": "Psalm 36:7",
+   "text": "How excellent is thy lovingkindness, O God! therefore the children of men put their trust under the shadow of thy wings.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-30T00:00:00Z",
+   "translation": "KJV",
+   "n": 721
+  },
+  {
+   "id": "2026-12-29T23:00:00Z",
+   "reference": "Colossians 1:27",
+   "text": "To whom God would make known what is the riches of the glory of this mystery among the Gentiles; which is Christ in you, the hope of glory:",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-29T23:00:00Z",
+   "translation": "KJV",
+   "n": 720
+  },
+  {
+   "id": "2026-12-29T22:00:00Z",
+   "reference": "Romans 4:7",
+   "text": "Saying, Blessed are they whose iniquities are forgiven, and whose sins are covered.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-29T22:00:00Z",
+   "translation": "KJV",
+   "n": 719
+  },
+  {
+   "id": "2026-12-29T21:00:00Z",
+   "reference": "Proverbs 17:22",
+   "text": "A merry heart doeth good like a medicine: but a broken spirit drieth the bones.",
+   "theme": "joy",
+   "season": null,
+   "date": "2026-12-29T21:00:00Z",
+   "translation": "KJV",
+   "n": 718
+  },
   {
    "id": "2026-12-29T20:00:00Z",
    "reference": "Psalm 107:1",
@@ -2387,56 +2437,6 @@
    "date": "2026-12-20T02:00:00Z",
    "translation": "KJV",
    "n": 483
-  },
-  {
-   "id": "2026-12-20T01:00:00Z",
-   "reference": "Isaiah 35:4",
-   "text": "Say to them that are of a fearful heart, Be strong, fear not: behold, your God will come with vengeance, even God with a recompence; he will come and save you.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-20T01:00:00Z",
-   "translation": "KJV",
-   "n": 482
-  },
-  {
-   "id": "2026-12-20T00:00:00Z",
-   "reference": "Psalm 28:7",
-   "text": "The LORD is my strength and my shield; my heart trusted in him, and I am helped: therefore my heart greatly rejoiceth; and with my song will I praise him.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-20T00:00:00Z",
-   "translation": "KJV",
-   "n": 481
-  },
-  {
-   "id": "2026-12-19T23:00:00Z",
-   "reference": "Hebrews 12:28",
-   "text": "Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably with reverence and godly fear:",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-19T23:00:00Z",
-   "translation": "KJV",
-   "n": 480
-  },
-  {
-   "id": "2026-12-19T22:00:00Z",
-   "reference": "1 John 4:8",
-   "text": "He that loveth not knoweth not God; for God is love.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-19T22:00:00Z",
-   "translation": "KJV",
-   "n": 479
-  },
-  {
-   "id": "2026-12-19T21:00:00Z",
-   "reference": "2 Corinthians 4:17",
-   "text": "For our light affliction, which is but for a moment, worketh for us a far more exceeding and eternal weight of glory;",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-19T21:00:00Z",
-   "translation": "KJV",
-   "n": 478
   }
  ]
 }
