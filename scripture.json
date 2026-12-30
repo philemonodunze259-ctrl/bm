@@ -1,8 +1,88 @@
 {
- "generated": "2026-12-30T09:13:49Z",
+ "generated": "2026-12-30T17:38:13Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-30T17:00:00Z",
+   "reference": "Mark 11:22",
+   "text": "And Jesus answering saith unto them, Have faith in God.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-30T17:00:00Z",
+   "translation": "KJV",
+   "n": 738
+  },
+  {
+   "id": "2026-12-30T16:00:00Z",
+   "reference": "John 16:13",
+   "text": "Howbeit when he, the Spirit of truth, is come, he will guide you into all truth: for he shall not speak of himself; but whatsoever he shall hear, that shall he speak: and he will shew you things to come.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-30T16:00:00Z",
+   "translation": "KJV",
+   "n": 737
+  },
+  {
+   "id": "2026-12-30T15:00:00Z",
+   "reference": "Proverbs 12:18",
+   "text": "There is that speaketh like the piercings of a sword: but the tongue of the wise is health.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-30T15:00:00Z",
+   "translation": "KJV",
+   "n": 736
+  },
+  {
+   "id": "2026-12-30T14:00:00Z",
+   "reference": "Psalm 31:24",
+   "text": "Be of good courage, and he shall strengthen your heart, all ye that hope in the LORD.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-30T14:00:00Z",
+   "translation": "KJV",
+   "n": 735
+  },
+  {
+   "id": "2026-12-30T13:00:00Z",
+   "reference": "Deuteronomy 33:25",
+   "text": "Thy shoes shall be iron and brass; and as thy days, so shall thy strength be.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-30T13:00:00Z",
+   "translation": "KJV",
+   "n": 734
+  },
+  {
+   "id": "2026-12-30T12:00:00Z",
+   "reference": "Matthew 2:2",
+   "text": "Saying, Where is he that is born King of the Jews? for we have seen his star in the east, and are come to worship him.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-30T12:00:00Z",
+   "translation": "KJV",
+   "n": 733
+  },
+  {
+   "id": "2026-12-30T11:00:00Z",
+   "reference": "John 3:16",
+   "text": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-30T11:00:00Z",
+   "translation": "KJV",
+   "n": 732
+  },
+  {
+   "id": "2026-12-30T10:00:00Z",
+   "reference": "Psalm 39:7",
+   "text": "And now, Lord, what wait I for? my hope is in thee.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-30T10:00:00Z",
+   "translation": "KJV",
+   "n": 731
+  },
   {
    "id": "2026-12-30T09:00:00Z",
    "reference": "Ephesians 1:7",
@@ -2357,86 +2437,6 @@
    "date": "2026-12-20T18:00:00Z",
    "translation": "KJV",
    "n": 499
-  },
-  {
-   "id": "2026-12-20T17:00:00Z",
-   "reference": "Isaiah 55:12",
-   "text": "For ye shall go out with joy, and be led forth with peace: the mountains and the hills shall break forth before you into singing, and all the trees of the field shall clap their hands.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-20T17:00:00Z",
-   "translation": "KJV",
-   "n": 498
-  },
-  {
-   "id": "2026-12-20T16:00:00Z",
-   "reference": "Colossians 4:2",
-   "text": "Continue in prayer, and watch in the same with thanksgiving;",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-20T16:00:00Z",
-   "translation": "KJV",
-   "n": 497
-  },
-  {
-   "id": "2026-12-20T15:00:00Z",
-   "reference": "Matthew 21:22",
-   "text": "And all things, whatsoever ye shall ask in prayer, believing, ye shall receive.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-20T15:00:00Z",
-   "translation": "KJV",
-   "n": 496
-  },
-  {
-   "id": "2026-12-20T14:00:00Z",
-   "reference": "Psalm 119:105",
-   "text": "Thy word is a lamp unto my feet, and a light unto my path.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-20T14:00:00Z",
-   "translation": "KJV",
-   "n": 495
-  },
-  {
-   "id": "2026-12-20T13:00:00Z",
-   "reference": "Proverbs 27:17",
-   "text": "Iron sharpeneth iron; so a man sharpeneth the countenance of his friend.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-20T13:00:00Z",
-   "translation": "KJV",
-   "n": 494
-  },
-  {
-   "id": "2026-12-20T12:00:00Z",
-   "reference": "Isaiah 11:1-2",
-   "text": "And there shall come forth a rod out of the stem of Jesse, and a Branch shall grow out of his roots: And the spirit of the LORD shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the LORD;",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-20T12:00:00Z",
-   "translation": "KJV",
-   "n": 493
-  },
-  {
-   "id": "2026-12-20T11:00:00Z",
-   "reference": "2 Corinthians 12:9",
-   "text": "And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-20T11:00:00Z",
-   "translation": "KJV",
-   "n": 492
-  },
-  {
-   "id": "2026-12-20T10:00:00Z",
-   "reference": "Revelation 5:12",
-   "text": "Saying with a loud voice, Worthy is the Lamb that was slain to receive power, and riches, and wisdom, and strength, and honour, and glory, and blessing.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-20T10:00:00Z",
-   "translation": "KJV",
-   "n": 491
   }
  ]
 }
