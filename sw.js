@@ -1,5 +1,5 @@
 /* BibleMessage service worker: opens instantly, and keeps the last headlines for offline reading. */
-const SHELL = "biblemessage-shell-v14";
+const SHELL = "biblemessage-shell-v15";
 const FILES = ["./", "index.html", "logo.svg", "logo-white.svg", "favicon.svg", "plane.svg", "manifest.webmanifest", "icons/biblemessage-192.png", "icons/notification-badge.png"];
 
 self.addEventListener("install", e => {

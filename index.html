@@ -124,6 +124,7 @@ html{scroll-behavior:smooth}
 .assist-log{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.75rem;-webkit-overflow-scrolling:touch}
 .bubble{max-width:88%;padding:.7rem 1rem;border-radius:18px;font-size:1rem;line-height:1.55;white-space:pre-line;overflow-wrap:anywhere}
 .bubble p{margin:0 0 .6rem}.bubble p:last-child{margin:0}
+.bubble.bot p{margin:0 0 .6rem}.bubble.bot p:last-child,.bubble.bot ul:last-child,.bubble.bot ol:last-child,.bubble.bot blockquote:last-child{margin-bottom:0}.bubble.bot .md-h{font-weight:800}.bubble.bot ul,.bubble.bot ol{margin:0 0 .6rem;padding-left:1.3rem}.bubble.bot li{margin:.15rem 0}.bubble.bot blockquote{margin:0 0 .6rem;padding-left:.7rem;border-left:3px solid #bbb;font-style:italic}.bubble.bot code{font-family:ui-monospace,Menlo,monospace;font-size:.9em;background:#e4e4e4;padding:0 .25rem;border-radius:4px}
 .bubble.bot{align-self:flex-start;background:#f2f2f2;border-bottom-left-radius:6px}
 .bubble.me{align-self:flex-end;background:#000;color:#fff;border-bottom-right-radius:6px}
 .bubble.typing{color:var(--soft)}
@@ -1812,7 +1813,7 @@ body.in-bible .top{display:none}
   if (sideBtn) sideBtn.addEventListener("click", toggle);
   /* ---------- Listen: read an Ask AI answer or lesson aloud ---------- */
   const spokenText = t => String(t)
-    .replace(/\*\*|__|`/g, "").replace(/^#+\s*/gm, "").replace(/^\s*[-*\u2022]\s+/gm, "")
+    .replace(/\*+|__|`/g, "").replace(/^#+\s*/gm, "").replace(/^\s*[-*\u2022]\s+/gm, "")
     .replace(/\b([123])\s+(?=[A-Z][a-z])/g, (m, n) => ORD[n] + " ")
     .replace(/(\d+):(\d+)/g, "$1 verse $2").replace(/(\d+)[\u2013\u2014-](\d+)/g, "$1 to $2");
   function splitText(text) {
@@ -3619,16 +3620,44 @@ body.in-bible .top{display:none}
   const recall = () => { try { return localStorage.getItem(CONVO_KEY) || ""; } catch (e) { return ""; } };
 
   // Safe formatting: plain text with paragraphs and **bold** only (no HTML is ever inserted).
+  /* Turns the assistant's light Markdown (bold, italic, headings, bullets, numbered lists, quotes, `code`) into plain elements.
+     Nothing is ever inserted as HTML, and any stray asterisks left over are dropped so the chat never shows "**". */
+  function inline(parent, text) {
+    const re = /(\*\*\*|\*\*|__)(?=\S)([\s\S]+?)(?<=\S)\1|(\*|_)(?=[^\s*_])([^*_\n]+?)(?<=[^\s*_])\3(?![A-Za-z0-9])|`([^`\n]+)`/g;
+    let last = 0, m;
+    const plain = t => { t = t.replace(/\*{2,}|__+/g, "").replace(/(^|\s)\*(?=\s|$)/g, "$1"); if (t) parent.append(document.createTextNode(t)); };
+    while ((m = re.exec(text))) {
+      if (m.index > last) plain(text.slice(last, m.index));
+      if (m[5] != null) parent.append(el("code", null, m[5]));
+      else if (m[1]) { const n = el(m[1] === "***" ? "strong" : "strong"); if (m[1] === "***") { const i = el("em"); inline(i, m[2]); n.append(i); } else inline(n, m[2]); parent.append(n); }
+      else { const n = el("em"); inline(n, m[4]); parent.append(n); }
+      last = re.lastIndex;
+    }
+    if (last < text.length) plain(text.slice(last));
+  }
   function formatted(text) {
     const frag = document.createDocumentFragment();
-    text.trim().split(/\n{2,}/).forEach(block => {
-      const p = el("p");
-      block.split(/(\*\*[^*]+\*\*)/).forEach(part => {
-        if (/^\*\*[^*]+\*\*$/.test(part)) p.append(el("strong", null, part.slice(2, -2)));
-        else if (part) p.append(document.createTextNode(part.replace(/^#+\s*/gm, "")));
-      });
-      frag.append(p);
+    const lines = String(text || "").replace(/\r\n?/g, "\n").trim().split("\n");
+    let para = [], list = null, quote = [];
+    const flushPara = () => { if (para.length) { const p = el("p"); inline(p, para.join(" ")); frag.append(p); para = []; } };
+    const flushList = () => { list = null; };
+    const flushQuote = () => { if (quote.length) { const q = el("blockquote"); inline(q, quote.join(" ")); frag.append(q); quote = []; } };
+    lines.forEach(raw => {
+      const line = raw.trim();
+      let m;
+      if (!line) { flushPara(); flushList(); flushQuote(); return; }
+      if ((m = line.match(/^#{1,6}\s+(.*)$/))) { flushPara(); flushList(); flushQuote(); const h = el("p", "md-h"); inline(h, m[1].replace(/\s*#+\s*$/, "")); frag.append(h); return; }
+      if (/^([-*_])(\s*\1){2,}$/.test(line)) { flushPara(); flushList(); flushQuote(); return; }
+      if ((m = line.match(/^>\s?(.*)$/))) { flushPara(); flushList(); quote.push(m[1]); return; }
+      if ((m = line.match(/^(?:[-*\u2022+]\s+|(\d+)[.)]\s+)(.*)$/))) {
+        flushPara(); flushQuote();
+        const kind = m[1] ? "ol" : "ul";
+        if (!list || list.tagName.toLowerCase() !== kind) { list = el(kind); if (m[1] && +m[1] > 1) list.start = +m[1]; frag.append(list); }
+        const li = el("li"); inline(li, m[2]); list.append(li); return;
+      }
+      flushList(); flushQuote(); para.push(line);
     });
+    flushPara(); flushQuote();
     return frag;
   }
   const scrollDown = () => { log.scrollTop = log.scrollHeight; };
