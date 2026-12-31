@@ -1,8 +1,88 @@
 {
- "generated": "2026-12-31T06:03:31Z",
+ "generated": "2026-12-31T14:22:54Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-31T14:00:00Z",
+   "reference": "Isaiah 42:16",
+   "text": "And I will bring the blind by a way that they knew not; I will lead them in paths that they have not known: I will make darkness light before them, and crooked things straight. These things will I do unto them, and not forsake them.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-31T14:00:00Z",
+   "translation": "KJV",
+   "n": 759
+  },
+  {
+   "id": "2026-12-31T13:00:00Z",
+   "reference": "Proverbs 21:23",
+   "text": "Whoso keepeth his mouth and his tongue keepeth his soul from troubles.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-31T13:00:00Z",
+   "translation": "KJV",
+   "n": 758
+  },
+  {
+   "id": "2026-12-31T12:00:00Z",
+   "reference": "Luke 2:14",
+   "text": "Glory to God in the highest, and on earth peace, good will toward men.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-31T12:00:00Z",
+   "translation": "KJV",
+   "n": 757
+  },
+  {
+   "id": "2026-12-31T11:00:00Z",
+   "reference": "Psalm 27:1",
+   "text": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-31T11:00:00Z",
+   "translation": "KJV",
+   "n": 756
+  },
+  {
+   "id": "2026-12-31T10:00:00Z",
+   "reference": "Philippians 2:10-11",
+   "text": "That at the name of Jesus every knee should bow, of things in heaven, and things in earth, and things under the earth; And that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father.",
+   "theme": "worship",
+   "season": null,
+   "date": "2026-12-31T10:00:00Z",
+   "translation": "KJV",
+   "n": 755
+  },
+  {
+   "id": "2026-12-31T09:00:00Z",
+   "reference": "John 13:35",
+   "text": "By this shall all men know that ye are my disciples, if ye have love one to another.",
+   "theme": "love",
+   "season": null,
+   "date": "2026-12-31T09:00:00Z",
+   "translation": "KJV",
+   "n": 754
+  },
+  {
+   "id": "2026-12-31T08:00:00Z",
+   "reference": "Romans 8:18",
+   "text": "For I reckon that the sufferings of this present time are not worthy to be compared with the glory which shall be revealed in us.",
+   "theme": "hope",
+   "season": null,
+   "date": "2026-12-31T08:00:00Z",
+   "translation": "KJV",
+   "n": 753
+  },
+  {
+   "id": "2026-12-31T07:00:00Z",
+   "reference": "1 John 1:9",
+   "text": "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2026-12-31T07:00:00Z",
+   "translation": "KJV",
+   "n": 752
+  },
   {
    "id": "2026-12-31T06:00:00Z",
    "reference": "Luke 2:15",
@@ -2357,86 +2437,6 @@
    "date": "2026-12-21T15:00:00Z",
    "translation": "KJV",
    "n": 520
-  },
-  {
-   "id": "2026-12-21T14:00:00Z",
-   "reference": "Psalm 30:12",
-   "text": "To the end that my glory may sing praise to thee, and not be silent. O LORD my God, I will give thanks unto thee for ever.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-21T14:00:00Z",
-   "translation": "KJV",
-   "n": 519
-  },
-  {
-   "id": "2026-12-21T13:00:00Z",
-   "reference": "1 John 5:4",
-   "text": "For whatsoever is born of God overcometh the world: and this is the victory that overcometh the world, even our faith.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-21T13:00:00Z",
-   "translation": "KJV",
-   "n": 518
-  },
-  {
-   "id": "2026-12-21T12:00:00Z",
-   "reference": "Romans 13:11",
-   "text": "And that, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we believed.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-21T12:00:00Z",
-   "translation": "KJV",
-   "n": 517
-  },
-  {
-   "id": "2026-12-21T11:00:00Z",
-   "reference": "Proverbs 4:23",
-   "text": "Keep thy heart with all diligence; for out of it are the issues of life.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-21T11:00:00Z",
-   "translation": "KJV",
-   "n": 516
-  },
-  {
-   "id": "2026-12-21T10:00:00Z",
-   "reference": "Deuteronomy 31:6",
-   "text": "Be strong and of a good courage, fear not, nor be afraid of them: for the LORD thy God, he it is that doth go with thee; he will not fail thee, nor forsake thee.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-21T10:00:00Z",
-   "translation": "KJV",
-   "n": 515
-  },
-  {
-   "id": "2026-12-21T09:00:00Z",
-   "reference": "Ephesians 6:10",
-   "text": "Finally, my brethren, be strong in the Lord, and in the power of his might.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-21T09:00:00Z",
-   "translation": "KJV",
-   "n": 514
-  },
-  {
-   "id": "2026-12-21T08:00:00Z",
-   "reference": "John 4:24",
-   "text": "God is a Spirit: and they that worship him must worship him in spirit and in truth.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-21T08:00:00Z",
-   "translation": "KJV",
-   "n": 513
-  },
-  {
-   "id": "2026-12-21T07:00:00Z",
-   "reference": "1 John 4:11",
-   "text": "Beloved, if God so loved us, we ought also to love one another.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-21T07:00:00Z",
-   "translation": "KJV",
-   "n": 512
   }
  ]
 }
