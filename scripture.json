@@ -1,8 +1,78 @@
 {
- "generated": "2026-12-30T23:30:37Z",
+ "generated": "2026-12-31T06:03:31Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2026-12-31T06:00:00Z",
+   "reference": "Luke 2:15",
+   "text": "And it came to pass, as the angels were gone away from them into heaven, the shepherds said one to another, Let us now go even unto Bethlehem, and see this thing which is come to pass, which the Lord hath made known unto us.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2026-12-31T06:00:00Z",
+   "translation": "KJV",
+   "n": 751
+  },
+  {
+   "id": "2026-12-31T05:00:00Z",
+   "reference": "Psalm 69:30",
+   "text": "I will praise the name of God with a song, and will magnify him with thanksgiving.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2026-12-31T05:00:00Z",
+   "translation": "KJV",
+   "n": 750
+  },
+  {
+   "id": "2026-12-31T04:00:00Z",
+   "reference": "Matthew 17:20",
+   "text": "And Jesus said unto them, Because of your unbelief: for verily I say unto you, If ye have faith as a grain of mustard seed, ye shall say unto this mountain, Remove hence to yonder place; and it shall remove; and nothing shall be impossible unto you.",
+   "theme": "faith",
+   "season": null,
+   "date": "2026-12-31T04:00:00Z",
+   "translation": "KJV",
+   "n": 749
+  },
+  {
+   "id": "2026-12-31T03:00:00Z",
+   "reference": "Jeremiah 29:11",
+   "text": "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2026-12-31T03:00:00Z",
+   "translation": "KJV",
+   "n": 748
+  },
+  {
+   "id": "2026-12-31T02:00:00Z",
+   "reference": "Proverbs 15:1",
+   "text": "A soft answer turneth away wrath: but grievous words stir up anger.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2026-12-31T02:00:00Z",
+   "translation": "KJV",
+   "n": 747
+  },
+  {
+   "id": "2026-12-31T01:00:00Z",
+   "reference": "Hebrews 13:6",
+   "text": "So that we may boldly say, The Lord is my helper, and I will not fear what man shall do unto me.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-31T01:00:00Z",
+   "translation": "KJV",
+   "n": 746
+  },
+  {
+   "id": "2026-12-31T00:00:00Z",
+   "reference": "Psalm 68:35",
+   "text": "O God, thou art terrible out of thy holy places: the God of Israel is he that giveth strength and power unto his people. Blessed be God.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-31T00:00:00Z",
+   "translation": "KJV",
+   "n": 745
+  },
   {
    "id": "2026-12-30T23:00:00Z",
    "reference": "Psalm 98:1",
@@ -2367,76 +2437,6 @@
    "date": "2026-12-21T07:00:00Z",
    "translation": "KJV",
    "n": 512
-  },
-  {
-   "id": "2026-12-21T06:00:00Z",
-   "reference": "Malachi 3:1",
-   "text": "Behold, I will send my messenger, and he shall prepare the way before me: and the Lord, whom ye seek, shall suddenly come to his temple, even the messenger of the covenant, whom ye delight in: behold, he shall come, saith the LORD of hosts.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-21T06:00:00Z",
-   "translation": "KJV",
-   "n": 511
-  },
-  {
-   "id": "2026-12-21T05:00:00Z",
-   "reference": "Acts 3:19",
-   "text": "Repent ye therefore, and be converted, that your sins may be blotted out, when the times of refreshing shall come from the presence of the Lord;",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-21T05:00:00Z",
-   "translation": "KJV",
-   "n": 510
-  },
-  {
-   "id": "2026-12-21T04:00:00Z",
-   "reference": "Romans 15:13",
-   "text": "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-21T04:00:00Z",
-   "translation": "KJV",
-   "n": 509
-  },
-  {
-   "id": "2026-12-21T03:00:00Z",
-   "reference": "Psalm 100:5",
-   "text": "For the LORD is good; his mercy is everlasting; and his truth endureth to all generations.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-21T03:00:00Z",
-   "translation": "KJV",
-   "n": 508
-  },
-  {
-   "id": "2026-12-21T02:00:00Z",
-   "reference": "Mark 11:24",
-   "text": "Therefore I say unto you, What things soever ye desire, when ye pray, believe that ye receive them, and ye shall havethem.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-21T02:00:00Z",
-   "translation": "KJV",
-   "n": 507
-  },
-  {
-   "id": "2026-12-21T01:00:00Z",
-   "reference": "Isaiah 42:16",
-   "text": "And I will bring the blind by a way that they knew not; I will lead them in paths that they have not known: I will make darkness light before them, and crooked things straight. These things will I do unto them, and not forsake them.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-21T01:00:00Z",
-   "translation": "KJV",
-   "n": 506
-  },
-  {
-   "id": "2026-12-21T00:00:00Z",
-   "reference": "Proverbs 8:11",
-   "text": "For wisdom is better than rubies; and all the things that may be desired are not to be compared to it.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-21T00:00:00Z",
-   "translation": "KJV",
-   "n": 505
   }
  ]
 }
