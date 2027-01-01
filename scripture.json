@@ -1,8 +1,88 @@
 {
- "generated": "2027-01-01T10:55:13Z",
+ "generated": "2027-01-01T18:49:48Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2027-01-01T18:00:00Z",
+   "reference": "Isaiah 9:2",
+   "text": "The people that walked in darkness have seen a great light: they that dwell in the land of the shadow of death, upon them hath the light shined.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2027-01-01T18:00:00Z",
+   "translation": "KJV",
+   "n": 787
+  },
+  {
+   "id": "2027-01-01T17:00:00Z",
+   "reference": "2 Corinthians 4:17",
+   "text": "For our light affliction, which is but for a moment, worketh for us a far more exceeding and eternal weight of glory;",
+   "theme": "hope",
+   "season": null,
+   "date": "2027-01-01T17:00:00Z",
+   "translation": "KJV",
+   "n": 786
+  },
+  {
+   "id": "2027-01-01T16:00:00Z",
+   "reference": "Micah 7:18-19",
+   "text": "Who is a God like unto thee, that pardoneth iniquity, and passeth by the transgression of the remnant of his heritage? he retaineth not his anger for ever, because he delighteth in mercy. He will turn again, he will have compassion upon us; he will subdue our iniquities; and thou wilt cast all their sins into the depths of the sea.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2027-01-01T16:00:00Z",
+   "translation": "KJV",
+   "n": 785
+  },
+  {
+   "id": "2027-01-01T15:00:00Z",
+   "reference": "Romans 15:13",
+   "text": "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost.",
+   "theme": "joy",
+   "season": null,
+   "date": "2027-01-01T15:00:00Z",
+   "translation": "KJV",
+   "n": 784
+  },
+  {
+   "id": "2027-01-01T14:00:00Z",
+   "reference": "Psalm 30:12",
+   "text": "To the end that my glory may sing praise to thee, and not be silent. O LORD my God, I will give thanks unto thee for ever.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2027-01-01T14:00:00Z",
+   "translation": "KJV",
+   "n": 783
+  },
+  {
+   "id": "2027-01-01T13:00:00Z",
+   "reference": "Luke 1:37",
+   "text": "For with God nothing shall be impossible.",
+   "theme": "faith",
+   "season": null,
+   "date": "2027-01-01T13:00:00Z",
+   "translation": "KJV",
+   "n": 782
+  },
+  {
+   "id": "2027-01-01T12:00:00Z",
+   "reference": "Galatians 4:4",
+   "text": "But when the fulness of the time was come, God sent forth his Son, made of a woman, made under the law,",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2027-01-01T12:00:00Z",
+   "translation": "KJV",
+   "n": 781
+  },
+  {
+   "id": "2027-01-01T11:00:00Z",
+   "reference": "Proverbs 2:6",
+   "text": "For the LORD giveth wisdom: out of his mouth cometh knowledge and understanding.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2027-01-01T11:00:00Z",
+   "translation": "KJV",
+   "n": 780
+  },
   {
    "id": "2027-01-01T10:00:00Z",
    "reference": "Joshua 1:9",
@@ -2357,86 +2437,6 @@
    "date": "2026-12-22T19:00:00Z",
    "translation": "KJV",
    "n": 548
-  },
-  {
-   "id": "2026-12-22T18:00:00Z",
-   "reference": "Luke 21:28",
-   "text": "And when these things begin to come to pass, then look up, and lift up your heads; for your redemption draweth nigh.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-22T18:00:00Z",
-   "translation": "KJV",
-   "n": 547
-  },
-  {
-   "id": "2026-12-22T17:00:00Z",
-   "reference": "Psalm 66:1-2",
-   "text": "Make a joyful noise unto God, all ye lands: Sing forth the honour of his name: make his praise glorious.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-22T17:00:00Z",
-   "translation": "KJV",
-   "n": 546
-  },
-  {
-   "id": "2026-12-22T16:00:00Z",
-   "reference": "Matthew 22:37-39",
-   "text": "Jesus said unto him, Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind. This is the first and great commandment. And the second is like unto it, Thou shalt love thy neighbour as thyself.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-22T16:00:00Z",
-   "translation": "KJV",
-   "n": 545
-  },
-  {
-   "id": "2026-12-22T15:00:00Z",
-   "reference": "Romans 12:12",
-   "text": "Rejoicing in hope; patient in tribulation; continuing instant in prayer;",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-22T15:00:00Z",
-   "translation": "KJV",
-   "n": 544
-  },
-  {
-   "id": "2026-12-22T14:00:00Z",
-   "reference": "Colossians 3:13",
-   "text": "Forbearing one another, and forgiving one another, if any man have a quarrel against any: even as Christ forgave you, so also do ye.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-22T14:00:00Z",
-   "translation": "KJV",
-   "n": 543
-  },
-  {
-   "id": "2026-12-22T13:00:00Z",
-   "reference": "Isaiah 35:10",
-   "text": "And the ransomed of the LORD shall return, and come to Zion with songs and everlasting joy upon their heads: they shall obtain joy and gladness, and sorrow and sighing shall flee away.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-22T13:00:00Z",
-   "translation": "KJV",
-   "n": 542
-  },
-  {
-   "id": "2026-12-22T12:00:00Z",
-   "reference": "Zechariah 9:9",
-   "text": "Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-22T12:00:00Z",
-   "translation": "KJV",
-   "n": 541
-  },
-  {
-   "id": "2026-12-22T11:00:00Z",
-   "reference": "Galatians 3:26",
-   "text": "For ye are all the children of God by faith in Christ Jesus.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-22T11:00:00Z",
-   "translation": "KJV",
-   "n": 540
   }
  ]
 }
