@@ -1,8 +1,88 @@
 {
- "generated": "2027-01-01T02:39:43Z",
+ "generated": "2027-01-01T10:55:13Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2027-01-01T10:00:00Z",
+   "reference": "Joshua 1:9",
+   "text": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.",
+   "theme": "courage",
+   "season": null,
+   "date": "2027-01-01T10:00:00Z",
+   "translation": "KJV",
+   "n": 779
+  },
+  {
+   "id": "2027-01-01T09:00:00Z",
+   "reference": "Psalm 62:7",
+   "text": "In God is my salvation and my glory: the rock of my strength, and my refuge, is in God.",
+   "theme": "strength",
+   "season": null,
+   "date": "2027-01-01T09:00:00Z",
+   "translation": "KJV",
+   "n": 778
+  },
+  {
+   "id": "2027-01-01T08:00:00Z",
+   "reference": "Hebrews 12:28",
+   "text": "Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably with reverence and godly fear:",
+   "theme": "worship",
+   "season": null,
+   "date": "2027-01-01T08:00:00Z",
+   "translation": "KJV",
+   "n": 777
+  },
+  {
+   "id": "2027-01-01T07:00:00Z",
+   "reference": "1 John 3:1",
+   "text": "Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: therefore the world knoweth us not, because it knew him not.",
+   "theme": "love",
+   "season": null,
+   "date": "2027-01-01T07:00:00Z",
+   "translation": "KJV",
+   "n": 776
+  },
+  {
+   "id": "2027-01-01T06:00:00Z",
+   "reference": "Titus 3:4-5",
+   "text": "But after that the kindness and love of God our Saviour toward man appeared, Not by works of righteousness which we have done, but according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost;",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2027-01-01T06:00:00Z",
+   "translation": "KJV",
+   "n": 775
+  },
+  {
+   "id": "2027-01-01T05:00:00Z",
+   "reference": "Psalm 103:12",
+   "text": "As far as the east is from the west, so far hath he removed our transgressions from us.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2027-01-01T05:00:00Z",
+   "translation": "KJV",
+   "n": 774
+  },
+  {
+   "id": "2027-01-01T04:00:00Z",
+   "reference": "John 15:11",
+   "text": "These things have I spoken unto you, that my joy might remain in you, and that your joy might be full.",
+   "theme": "joy",
+   "season": null,
+   "date": "2027-01-01T04:00:00Z",
+   "translation": "KJV",
+   "n": 773
+  },
+  {
+   "id": "2027-01-01T03:00:00Z",
+   "reference": "Isaiah 12:4",
+   "text": "And in that day shall ye say, Praise the LORD, call upon his name, declare his doings among the people, make mention that his name is exalted.",
+   "theme": "gratitude",
+   "season": null,
+   "date": "2027-01-01T03:00:00Z",
+   "translation": "KJV",
+   "n": 772
+  },
   {
    "id": "2027-01-01T02:00:00Z",
    "reference": "Matthew 8:13",
@@ -2357,86 +2437,6 @@
    "date": "2026-12-22T11:00:00Z",
    "translation": "KJV",
    "n": 540
-  },
-  {
-   "id": "2026-12-22T10:00:00Z",
-   "reference": "Psalm 31:3",
-   "text": "For thou art my rock and my fortress; therefore for thy name’s sake lead me, and guide me.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-22T10:00:00Z",
-   "translation": "KJV",
-   "n": 539
-  },
-  {
-   "id": "2026-12-22T09:00:00Z",
-   "reference": "Ecclesiastes 12:13",
-   "text": "Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this is the whole duty of man.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-22T09:00:00Z",
-   "translation": "KJV",
-   "n": 538
-  },
-  {
-   "id": "2026-12-22T08:00:00Z",
-   "reference": "Acts 18:9",
-   "text": "Then spake the Lord to Paul in the night by a vision, Be not afraid, but speak, and hold not thy peace:",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-22T08:00:00Z",
-   "translation": "KJV",
-   "n": 537
-  },
-  {
-   "id": "2026-12-22T07:00:00Z",
-   "reference": "Zechariah 4:6",
-   "text": "Then he answered and spake unto me, saying, This is the word of the LORD unto Zerubbabel, saying, Not by might, nor by power, but by my spirit, saith the LORD of hosts.",
-   "theme": "strength",
-   "season": null,
-   "date": "2026-12-22T07:00:00Z",
-   "translation": "KJV",
-   "n": 536
-  },
-  {
-   "id": "2026-12-22T06:00:00Z",
-   "reference": "Isaiah 60:1",
-   "text": "Arise, shine; for thy light is come, and the glory of the LORD is risen upon thee.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-22T06:00:00Z",
-   "translation": "KJV",
-   "n": 535
-  },
-  {
-   "id": "2026-12-22T05:00:00Z",
-   "reference": "Romans 12:10",
-   "text": "Be kindly affectioned one to another with brotherly love; in honour preferring one another;",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-22T05:00:00Z",
-   "translation": "KJV",
-   "n": 534
-  },
-  {
-   "id": "2026-12-22T04:00:00Z",
-   "reference": "1 Timothy 4:10",
-   "text": "For therefore we both labour and suffer reproach, because we trust in the living God, who is the Saviour of all men, specially of those that believe.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-22T04:00:00Z",
-   "translation": "KJV",
-   "n": 533
-  },
-  {
-   "id": "2026-12-22T03:00:00Z",
-   "reference": "Psalm 103:10",
-   "text": "He hath not dealt with us after our sins; nor rewarded us according to our iniquities.",
-   "theme": "forgiveness",
-   "season": null,
-   "date": "2026-12-22T03:00:00Z",
-   "translation": "KJV",
-   "n": 532
   }
  ]
 }
