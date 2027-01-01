@@ -1,8 +1,58 @@
 {
- "generated": "2026-12-31T21:19:57Z",
+ "generated": "2027-01-01T02:39:43Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2027-01-01T02:00:00Z",
+   "reference": "Matthew 8:13",
+   "text": "And Jesus said unto the centurion, Go thy way; and as thou hast believed, so be it done unto thee. And his servant was healed in the selfsame hour.",
+   "theme": "faith",
+   "season": null,
+   "date": "2027-01-01T02:00:00Z",
+   "translation": "KJV",
+   "n": 771
+  },
+  {
+   "id": "2027-01-01T01:00:00Z",
+   "reference": "Psalm 143:8",
+   "text": "Cause me to hear thy lovingkindness in the morning; for in thee do I trust: cause me to know the way wherein I should walk; for I lift up my soul unto thee.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2027-01-01T01:00:00Z",
+   "translation": "KJV",
+   "n": 770
+  },
+  {
+   "id": "2027-01-01T00:00:00Z",
+   "reference": "James 1:5",
+   "text": "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2027-01-01T00:00:00Z",
+   "translation": "KJV",
+   "n": 769
+  },
+  {
+   "id": "2026-12-31T23:00:00Z",
+   "reference": "Isaiah 35:4",
+   "text": "Say to them that are of a fearful heart, Be strong, fear not: behold, your God will come with vengeance, even God with a recompence; he will come and save you.",
+   "theme": "courage",
+   "season": null,
+   "date": "2026-12-31T23:00:00Z",
+   "translation": "KJV",
+   "n": 768
+  },
+  {
+   "id": "2026-12-31T22:00:00Z",
+   "reference": "Proverbs 18:10",
+   "text": "The name of the LORD is a strong tower: the righteous runneth into it, and is safe.",
+   "theme": "strength",
+   "season": null,
+   "date": "2026-12-31T22:00:00Z",
+   "translation": "KJV",
+   "n": 767
+  },
   {
    "id": "2026-12-31T21:00:00Z",
    "reference": "Psalm 63:1",
@@ -2387,56 +2437,6 @@
    "date": "2026-12-22T03:00:00Z",
    "translation": "KJV",
    "n": 532
-  },
-  {
-   "id": "2026-12-22T02:00:00Z",
-   "reference": "Acts 13:52",
-   "text": "And the disciples were filled with joy, and with the Holy Ghost.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-22T02:00:00Z",
-   "translation": "KJV",
-   "n": 531
-  },
-  {
-   "id": "2026-12-22T01:00:00Z",
-   "reference": "Colossians 3:15",
-   "text": "And let the peace of God rule in your hearts, to the which also ye are called in one body; and be ye thankful.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-22T01:00:00Z",
-   "translation": "KJV",
-   "n": 530
-  },
-  {
-   "id": "2026-12-22T00:00:00Z",
-   "reference": "Ephesians 2:8",
-   "text": "For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-22T00:00:00Z",
-   "translation": "KJV",
-   "n": 529
-  },
-  {
-   "id": "2026-12-21T23:00:00Z",
-   "reference": "Psalm 37:23",
-   "text": "The steps of a good man are ordered by the LORD: and he delighteth in his way.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-21T23:00:00Z",
-   "translation": "KJV",
-   "n": 528
-  },
-  {
-   "id": "2026-12-21T22:00:00Z",
-   "reference": "Proverbs 1:7",
-   "text": "The fear of the LORD is the beginning of knowledge: but fools despise wisdom and instruction.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-21T22:00:00Z",
-   "translation": "KJV",
-   "n": 527
   }
  ]
 }
