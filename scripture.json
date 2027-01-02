@@ -1,8 +1,68 @@
 {
- "generated": "2027-01-01T18:49:48Z",
+ "generated": "2027-01-02T00:37:30Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2027-01-02T00:00:00Z",
+   "reference": "Hebrews 11:8",
+   "text": "By faith Abraham, when he was called to go out into a place which he should after receive for an inheritance, obeyed; and he went out, not knowing whither he went.",
+   "theme": "faith",
+   "season": null,
+   "date": "2027-01-02T00:00:00Z",
+   "translation": "KJV",
+   "n": 793
+  },
+  {
+   "id": "2027-01-01T23:00:00Z",
+   "reference": "Psalm 119:105",
+   "text": "Thy word is a lamp unto my feet, and a light unto my path.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2027-01-01T23:00:00Z",
+   "translation": "KJV",
+   "n": 792
+  },
+  {
+   "id": "2027-01-01T22:00:00Z",
+   "reference": "Proverbs 25:11",
+   "text": "A word fitly spoken is like apples of gold in pictures of silver.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2027-01-01T22:00:00Z",
+   "translation": "KJV",
+   "n": 791
+  },
+  {
+   "id": "2027-01-01T21:00:00Z",
+   "reference": "Romans 8:31",
+   "text": "What shall we then say to these things? If God be for us, who can be against us?",
+   "theme": "courage",
+   "season": null,
+   "date": "2027-01-01T21:00:00Z",
+   "translation": "KJV",
+   "n": 790
+  },
+  {
+   "id": "2027-01-01T20:00:00Z",
+   "reference": "Ephesians 3:16",
+   "text": "That he would grant you, according to the riches of his glory, to be strengthened with might by his Spirit in the inner man;",
+   "theme": "strength",
+   "season": null,
+   "date": "2027-01-01T20:00:00Z",
+   "translation": "KJV",
+   "n": 789
+  },
+  {
+   "id": "2027-01-01T19:00:00Z",
+   "reference": "Psalm 139:14",
+   "text": "I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works; and that my soul knoweth right well.",
+   "theme": "worship",
+   "season": null,
+   "date": "2027-01-01T19:00:00Z",
+   "translation": "KJV",
+   "n": 788
+  },
   {
    "id": "2027-01-01T18:00:00Z",
    "reference": "Isaiah 9:2",
@@ -2377,66 +2437,6 @@
    "date": "2026-12-23T01:00:00Z",
    "translation": "KJV",
    "n": 554
-  },
-  {
-   "id": "2026-12-23T00:00:00Z",
-   "reference": "1 Thessalonians 5:16",
-   "text": "Rejoice evermore.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-23T00:00:00Z",
-   "translation": "KJV",
-   "n": 553
-  },
-  {
-   "id": "2026-12-22T23:00:00Z",
-   "reference": "Ephesians 5:20",
-   "text": "Giving thanks always for all things unto God and the Father in the name of our Lord Jesus Christ;",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-22T23:00:00Z",
-   "translation": "KJV",
-   "n": 552
-  },
-  {
-   "id": "2026-12-22T22:00:00Z",
-   "reference": "Habakkuk 2:4",
-   "text": "Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-22T22:00:00Z",
-   "translation": "KJV",
-   "n": 551
-  },
-  {
-   "id": "2026-12-22T21:00:00Z",
-   "reference": "Psalm 119:133",
-   "text": "Order my steps in thy word: and let not any iniquity have dominion over me.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-22T21:00:00Z",
-   "translation": "KJV",
-   "n": 550
-  },
-  {
-   "id": "2026-12-22T20:00:00Z",
-   "reference": "Proverbs 3:13",
-   "text": "Happy is the man that findeth wisdom, and the man that getteth understanding.",
-   "theme": "wisdom",
-   "season": null,
-   "date": "2026-12-22T20:00:00Z",
-   "translation": "KJV",
-   "n": 549
-  },
-  {
-   "id": "2026-12-22T19:00:00Z",
-   "reference": "Proverbs 3:25-26",
-   "text": "Be not afraid of sudden fear, neither of the desolation of the wicked, when it cometh. For the LORD shall be thy confidence, and shall keep thy foot from being taken.",
-   "theme": "courage",
-   "season": null,
-   "date": "2026-12-22T19:00:00Z",
-   "translation": "KJV",
-   "n": 548
   }
  ]
 }
