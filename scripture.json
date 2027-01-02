@@ -1,8 +1,88 @@
 {
- "generated": "2027-01-02T07:40:24Z",
+ "generated": "2027-01-02T15:15:52Z",
  "translation": "KJV",
  "count": 240,
  "items": [
+  {
+   "id": "2027-01-02T15:00:00Z",
+   "reference": "Psalm 119:114",
+   "text": "Thou art my hiding place and my shield: I hope in thy word.",
+   "theme": "hope",
+   "season": null,
+   "date": "2027-01-02T15:00:00Z",
+   "translation": "KJV",
+   "n": 808
+  },
+  {
+   "id": "2027-01-02T14:00:00Z",
+   "reference": "Mark 11:25",
+   "text": "And when ye stand praying, forgive, if ye have ought against any: that your Father also which is in heaven may forgive you your trespasses.",
+   "theme": "forgiveness",
+   "season": null,
+   "date": "2027-01-02T14:00:00Z",
+   "translation": "KJV",
+   "n": 807
+  },
+  {
+   "id": "2027-01-02T13:00:00Z",
+   "reference": "Isaiah 35:10",
+   "text": "And the ransomed of the LORD shall return, and come to Zion with songs and everlasting joy upon their heads: they shall obtain joy and gladness, and sorrow and sighing shall flee away.",
+   "theme": "joy",
+   "season": null,
+   "date": "2027-01-02T13:00:00Z",
+   "translation": "KJV",
+   "n": 806
+  },
+  {
+   "id": "2027-01-02T12:00:00Z",
+   "reference": "Luke 2:7",
+   "text": "And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn.",
+   "theme": "christmas",
+   "season": "christmas",
+   "date": "2027-01-02T12:00:00Z",
+   "translation": "KJV",
+   "n": 805
+  },
+  {
+   "id": "2027-01-02T11:00:00Z",
+   "reference": "2 Corinthians 5:7",
+   "text": "(For we walk by faith, not by sight:)",
+   "theme": "faith",
+   "season": null,
+   "date": "2027-01-02T11:00:00Z",
+   "translation": "KJV",
+   "n": 804
+  },
+  {
+   "id": "2027-01-02T10:00:00Z",
+   "reference": "Psalm 119:133",
+   "text": "Order my steps in thy word: and let not any iniquity have dominion over me.",
+   "theme": "guidance",
+   "season": null,
+   "date": "2027-01-02T10:00:00Z",
+   "translation": "KJV",
+   "n": 803
+  },
+  {
+   "id": "2027-01-02T09:00:00Z",
+   "reference": "Proverbs 22:6",
+   "text": "Train up a child in the way he should go: and when he is old, he will not depart from it.",
+   "theme": "wisdom",
+   "season": null,
+   "date": "2027-01-02T09:00:00Z",
+   "translation": "KJV",
+   "n": 802
+  },
+  {
+   "id": "2027-01-02T08:00:00Z",
+   "reference": "Isaiah 51:7",
+   "text": "Hearken unto me, ye that know righteousness, the people in whose heart is my law; fear ye not the reproach of men, neither be ye afraid of their revilings.",
+   "theme": "courage",
+   "season": null,
+   "date": "2027-01-02T08:00:00Z",
+   "translation": "KJV",
+   "n": 801
+  },
   {
    "id": "2027-01-02T07:00:00Z",
    "reference": "Psalm 144:1",
@@ -2322,93 +2402,6 @@
    "date": "2026-12-23T16:00:00Z",
    "translation": "KJV",
    "n": 569
-  },
-  {
-   "id": "2026-12-23T15:00:00Z",
-   "reference": "Psalm 150:6",
-   "text": "Let every thing that hath breath praise the LORD. Praise ye the LORD.",
-   "theme": "worship",
-   "season": null,
-   "date": "2026-12-23T15:00:00Z",
-   "translation": "KJV",
-   "n": 568
-  },
-  {
-   "id": "2026-12-23T14:00:00Z",
-   "reference": "1 John 4:18",
-   "text": "There is no fear in love; but perfect love casteth out fear: because fear hath torment. He that feareth is not made perfect in love.",
-   "theme": "love",
-   "season": null,
-   "date": "2026-12-23T14:00:00Z",
-   "translation": "KJV",
-   "n": 567
-  },
-  {
-   "id": "2026-12-23T13:00:00Z",
-   "reference": "Lamentations 3:24",
-   "text": "The LORD is my portion, saith my soul; therefore will I hope in him.",
-   "theme": "hope",
-   "season": null,
-   "date": "2026-12-23T13:00:00Z",
-   "translation": "KJV",
-   "n": 566
-  },
-  {
-   "id": "2026-12-23T12:00:00Z",
-   "reference": "Luke 1:46-47",
-   "text": "And Mary said, My soul doth magnify the Lord, And my spirit hath rejoiced in God my Saviour.",
-   "theme": "advent",
-   "season": "advent",
-   "date": "2026-12-23T12:00:00Z",
-   "translation": "KJV",
-   "n": 565
-  },
-  {
-   "id": "2026-12-23T11:00:00Z",
-   "reference": "Galatians 5:22-23",
-   "text": "But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, Meekness, temperance: against such there is no law.",
-   "theme": "joy",
-   "season": null,
-   "date": "2026-12-23T11:00:00Z",
-   "translation": "KJV",
-   "n": 564
-  },
-  {
-   "id": "2026-12-23T10:00:00Z",
-   "reference": "1 Thessalonians 5:18",
-   "text": "In every thing give thanks: for this is the will of God in Christ Jesus concerning you.",
-   "theme": "gratitude",
-   "season": null,
-   "date": "2026-12-23T10:00:00Z",
-   "translation": "KJV",
-   "n": 563
-  },
-  {
-   "id": "2026-12-23T09:00:00Z",
-   "reference": "Romans 1:17",
-   "text": "For therein is the righteousness of God revealed from faith to faith: as it is written, The just shall live by faith.",
-   "theme": "faith",
-   "season": null,
-   "date": "2026-12-23T09:00:00Z",
-   "translation": "KJV",
-   "n": 562,
-   "image": {
-    "src": "images/dae2681a-03b1-4370-abd1-57c976a24b05.jpg",
-    "credit": "aparlette",
-    "license": "CC BY 2.0",
-    "link": "https://www.flickr.com/photos/9297241@N02/51479595115",
-    "alt": "Photo to go with Romans 1:17: sunrise over mountains"
-   }
-  },
-  {
-   "id": "2026-12-23T08:00:00Z",
-   "reference": "Psalm 119:11",
-   "text": "Thy word have I hid in mine heart, that I might not sin against thee.",
-   "theme": "guidance",
-   "season": null,
-   "date": "2026-12-23T08:00:00Z",
-   "translation": "KJV",
-   "n": 561
   }
  ]
 }
